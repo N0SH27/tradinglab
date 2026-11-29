@@ -103,11 +103,8 @@ export default function Cycle() {
             </article>
           ))}
         </div>
-        <div className="grid lg:grid-cols-12 gap-5 mt-6">
-          <p className="lg:col-span-9 text-sm leading-loose ink-2">{TRADING_CYCLE.boundary}</p>
-          <p className="lg:col-span-3 text-xs leading-relaxed ink-3">
-            方法层消化自《周期论》《牵牛哥语录》；不表示当前市场已被判定到某一位置。
-          </p>
+        <div className="mt-6">
+          <p className="max-w-5xl text-sm leading-loose ink-2">{TRADING_CYCLE.boundary}</p>
         </div>
       </section>
 
