@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import {
   CYCLE_STAGES, CYCLE_INDUSTRIES, CYCLE_NOTE,
+  TRADING_CYCLE, EXPECTATION_REALITY, CYCLE_REVIEW,
   CYCLE_RESONANCE, THEME_LIFECYCLE, THEME_LEVELS, FACE_WEIGHTS,
 } from '../data/content'
 import { Label, PageHead, SectionHead, Taiji } from '../components/Bits'
@@ -10,7 +11,17 @@ import { Label, PageHead, SectionHead, Taiji } from '../components/Bits'
    单段短结论原样展示。 */
 function StageItem({ name, note }: { name: string; note: string }) {
   const [expanded, setExpanded] = useState(false)
-  const segs = note.split('；')
+  const segs = (() => {
+    const parts: string[] = []
+    let start = 0
+    for (let i = 0; i <= note.length; i++) {
+      if (i === note.length || note[i] === '；') {
+        parts.push(note.slice(start, i))
+        start = i + 1
+      }
+    }
+    return parts
+  })()
   const truncated = segs.length > 1
   const latest = truncated ? segs[segs.length - 1].trim() : note
   const firstSentence = (t: string) => {
@@ -38,18 +49,112 @@ export default function Cycle() {
     <div className="max-w-[1400px] mx-auto px-5 md:px-10">
       <PageHead no="06" zh="周期" en="CYCLE" intro={CYCLE_NOTE} />
 
-      {/* ── 七阶段谱系 ───────────────────── */}
+      {/* ── 交易周期：价格 × 情绪 ───────────── */}
       <section className="hairline-t pt-14 md:pt-20 pb-20 md:pb-28">
-        <SectionHead no="Ⅰ" zh="七阶段" en="SEVEN STAGES" note="盛极而衰，否极泰来" />
+        <SectionHead no="Ⅰ" zh={TRADING_CYCLE.title} en={TRADING_CYCLE.en} note="位置看价格，逻辑看大众认知" />
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mb-14 md:mb-20 items-start">
+          <p className="lg:col-span-5 font-serif-sc font-black text-3xl md:text-5xl leading-snug tracking-tight">
+            {TRADING_CYCLE.core}
+          </p>
+          <p className="lg:col-span-7 text-base md:text-lg leading-loose ink-2">
+            {TRADING_CYCLE.lead}
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10 md:mb-14">
+          {TRADING_CYCLE.duals.map((d) => (
+            <div key={d.name} className="bg-paper p-6 md:p-10">
+              <div className="flex items-baseline justify-between gap-4 mb-5">
+                <h3 className="font-serif-sc font-bold text-2xl">{d.name}</h3>
+                <Label>{d.en}</Label>
+              </div>
+              <p className="font-serif-sc font-bold text-lg mb-4 water">{d.question}</p>
+              <p className="text-sm leading-loose ink-2">{d.desc}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+          {TRADING_CYCLE.stages.map((s, i) => (
+            <article key={`${s.alias}-${i}`} className="bg-paper p-5 md:p-6 flex flex-col">
+              <div className="hairline-b pb-4 mb-5">
+                <span className="font-mono-num tnum text-[10px] ink-3 block mb-2">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <div className="flex items-baseline gap-3">
+                  <h3 className="font-serif-sc font-black text-4xl">{s.name}</h3>
+                  <span className="text-xs ink-3">{s.alias}</span>
+                </div>
+              </div>
+              <div className="space-y-5 flex-1">
+                <div>
+                  <Label className="block mb-2">价格 · 现实</Label>
+                  <p className="text-xs leading-relaxed ink-2">{s.price}</p>
+                </div>
+                <div>
+                  <Label className="block mb-2">情绪 · 预期</Label>
+                  <p className="text-xs leading-relaxed ink-2">{s.emotion}</p>
+                </div>
+                <div className="pt-4 hairline-t">
+                  <Label className="block mb-2">应对</Label>
+                  <p className="text-xs leading-relaxed ink-2">{s.action}</p>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="grid lg:grid-cols-12 gap-5 mt-6">
+          <p className="lg:col-span-9 text-sm leading-loose ink-2">{TRADING_CYCLE.boundary}</p>
+          <p className="lg:col-span-3 text-xs leading-relaxed ink-3">
+            方法层消化自《周期论》《牵牛哥语录》；不表示当前市场已被判定到某一位置。
+          </p>
+        </div>
+      </section>
+
+      {/* ── 预期 × 现实 ────────────────────── */}
+      <section className="pb-20 md:pb-28">
+        <SectionHead no="Ⅱ" zh={EXPECTATION_REALITY.title} en={EXPECTATION_REALITY.en} note="把错位看清楚，再决定有没有行动授权" />
+        <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-8">
+          {EXPECTATION_REALITY.cells.map((c) => (
+            <article key={`${c.expectation}-${c.reality}`} className="bg-paper p-6 md:p-10">
+              <div className="flex items-baseline justify-between gap-4 mb-5">
+                <Label>{c.expectation} × {c.reality}</Label>
+                <span className="font-serif-sc font-bold text-xl water">{c.name}</span>
+              </div>
+              <p className="text-sm leading-loose ink-2 mb-5">{c.reading}</p>
+              <p className="pt-4 hairline-t text-sm font-medium leading-relaxed">{c.action}</p>
+            </article>
+          ))}
+        </div>
+        <p className="max-w-4xl text-sm leading-loose ink-3 mb-14 md:mb-20">{EXPECTATION_REALITY.note}</p>
+
+        <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+          {EXPECTATION_REALITY.philosophies.map((p, i) => (
+            <article key={p.name} className="bg-paper p-6 md:p-10">
+              <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')} · {p.position}</span>
+              <h3 className="font-serif-sc font-bold text-2xl mb-4">{p.name}</h3>
+              <p className="text-sm leading-loose ink-2">{p.desc}</p>
+            </article>
+          ))}
+        </div>
+        <div className="border-l-2 border-[rgb(var(--cinnabar))] pl-6 md:pl-8 max-w-4xl">
+          <h3 className="font-serif-sc font-bold text-xl md:text-2xl mb-3">{EXPECTATION_REALITY.node.title}</h3>
+          <p className="text-sm md:text-base leading-loose ink-2">{EXPECTATION_REALITY.node.body}</p>
+        </div>
+      </section>
+
+      {/* ── 产业七阶段谱系 ──────────────────── */}
+      <section className="pb-20 md:pb-28">
+        <SectionHead no="Ⅲ" zh="产业七阶段" en="SEVEN INDUSTRY STAGES" note="产业位置，不是交易买卖点" />
         <div className="flex flex-col md:flex-row items-center gap-10 md:gap-20 mb-16 md:mb-20">
           <Taiji size={150} slow />
           <div className="max-w-xl text-center md:text-left">
             <p className="font-serif-sc text-xl md:text-2xl font-bold leading-relaxed">
               盛极而衰，否极泰来。
             </p>
-            {/* 2026-10-27 Human 裁决：主题解释只留最关键一句 */}
             <p className="mt-4 text-sm md:text-base leading-loose ink-2">
               圆环上的七个位置没有好坏之分——处于出清期的行业可能比处于狂热期的行业更接近机会。
+              但产业进入新阶段，与价格完成交易周期确认，是两件事。
             </p>
           </div>
         </div>
@@ -82,27 +187,40 @@ export default function Cycle() {
           <div className="bg-paper md:hidden" aria-hidden="true" />
         </div>
         <p className="mt-4 text-xs ink-3 tracking-widest">
-          读法：从左到右是一次完整的阴阳循环。「空」意味着当前没有行业处于该阶段——这本身值得思考。
+          读法：从左到右是一次完整的产业阴阳循环。「空」意味着当前没有行业处于该阶段——这本身值得思考。
         </p>
       </section>
 
-      {/* ── 三层共振 ─────────────────────── */}
+      {/* ── 三层共振与复盘 ──────────────────── */}
       <section className="pb-20 md:pb-28">
-        <SectionHead no="Ⅱ" zh="三层共振" en="TRIPLE RESONANCE" note="必须 ≥2 层共振，禁止 3 层逆向" />
-        <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+        <SectionHead no="Ⅳ" zh="三层共振" en="TRIPLE RESONANCE" note="先大盘，后板块，再个股；必须 ≥2 层共振，禁止 3 层逆向" />
+        <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-14 md:mb-20">
           {CYCLE_RESONANCE.map((r, i) => (
             <div key={r.level} className="bg-paper p-6 md:p-10">
               <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')} · {r.role}</span>
               <h3 className="font-serif-sc font-bold text-2xl mb-3">{r.level}</h3>
-              <p className="text-sm ink-2">{r.question}</p>
+              <p className="text-sm leading-loose ink-2">{r.question}</p>
             </div>
           ))}
+        </div>
+
+        <div className="max-w-5xl">
+          <h3 className="font-serif-sc font-bold text-xl md:text-2xl leading-snug mb-10">{CYCLE_REVIEW.title}</h3>
+          <ol className="grid md:grid-cols-2 gap-x-10">
+            {CYCLE_REVIEW.checks.map((c, i) => (
+              <li key={i} className="flex gap-5 items-baseline hairline-t py-5">
+                <span className="font-mono-num tnum text-xs ink-3 shrink-0">{String(i + 1).padStart(2, '0')}</span>
+                <span className="text-sm leading-loose ink-2">{c}</span>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-8 text-sm md:text-base leading-loose ink-2">{CYCLE_REVIEW.note}</p>
         </div>
       </section>
 
       {/* ── 题材生命周期 ──────────────────── */}
       <section className="pb-20 md:pb-28">
-        <SectionHead no="Ⅲ" zh="题材的生命" en="LIFECYCLE OF A THEME" note="在启动点抓住机会，在退潮期规避风险" />
+        <SectionHead no="Ⅴ" zh="题材的生命" en="LIFECYCLE OF A THEME" note="在启动点抓住机会，在退潮期规避风险" />
         <div className="grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7">
             <div className="border border-[rgb(var(--line))]">
@@ -137,7 +255,7 @@ export default function Cycle() {
 
       {/* ── 四面权重 ─────────────────────── */}
       <section className="pb-8">
-        <SectionHead no="Ⅳ" zh="四面权重" en="FOUR FACES, WEIGHTED" note="按市场状态分配四面的权重" />
+        <SectionHead no="Ⅵ" zh="四面权重" en="FOUR FACES, WEIGHTED" note="按市场状态分配四面的权重" />
         <div className="border border-[rgb(var(--line))] overflow-x-auto">
           <div className="min-w-[640px]">
             <div className="grid grid-cols-5 hairline-b">
@@ -163,7 +281,7 @@ export default function Cycle() {
         </div>
         <p className="mt-6 text-sm leading-loose ink-2 max-w-3xl">
           墨色加粗为该市场状态下权重最高的一面。趋势市里技术面的权重最高，熊市反弹里情绪面占一半——
-          在不同的市场里用同一把尺子，是多数分析失效的原因。
+          在不同的市场里用同一把尺子，是多数分析失效的原因。权重是研究注意力的分配，不是跳过价格事实与风险纪律的理由。
         </p>
       </section>
     </div>
