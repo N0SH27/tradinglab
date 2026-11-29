@@ -35,7 +35,7 @@ export const RESEARCH_ARTICLES = [
     title: '中国 AI：更多增长，更少再通胀',
     summary: 'AI 的增长红利主要来自出口而非投资；就业与再通胀并未同步出现。',
     source: 'Barclays', date: '2026.10', version: '导读 v1.0', kind: 'report',
-    tags: ['中国宏观', 'AI 产业', '汇率与利率'], href: '#/after-hours/report/report-7', image: '/hidden/research/report-7.svg', featuredOrder: 1,
+    tags: ['中国宏观', 'AI 产业', '汇率与利率'], href: '#/after-hours/report/report-7', image: '/hidden/research/report-7.svg', featuredOrder: 2,
   },
   {
     id: 'report-8', topic: 'company-business', archiveId: 'RC-008',
@@ -43,6 +43,13 @@ export const RESEARCH_ARTICLES = [
     summary: '初级技术招聘占比降至 9% 的另一面，是人的注意力与判断力成为新瓶颈。',
     source: 'The Anthropic Institute', date: '2026.10', version: '导读 v1.0', kind: 'report',
     tags: ['AI 原生组织', '劳动与招聘', '组织协作'], href: '#/after-hours/report/report-8', image: '/hidden/research/report-8.svg', featuredOrder: 1,
+  },
+  {
+    id: 'report-9', topic: 'industry-macro', archiveId: 'RC-009',
+    title: '困惑度与智能：预训练进展的共同标尺',
+    summary: '从压缩与下一 token 预测理解能力涌现，并讨论前沿实验室如何建立共同安全上限。',
+    source: 'OpenAI', date: '2026.11', version: '导读 v1.0', kind: 'essay',
+    tags: ['AI 产业', '模型评测', 'AI 安全'], href: '#/after-hours/report/report-9', image: '/hidden/research/report-9.svg', featuredOrder: 1,
   },
 ]
 

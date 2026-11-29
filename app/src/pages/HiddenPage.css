@@ -946,7 +946,7 @@
 .ah-media-masonry[data-active-group='1'] .masonry__item[data-id='media-1'] .masonry__card,
 .ah-media-masonry[data-active-group='2'] .masonry__item[data-id='media-2'] .masonry__card { outline: 1px solid var(--ah-text); outline-offset: -1px; }
 
-.ah-tool-folders { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid rgb(247 247 247 / .2); }
+.ah-tool-folders { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid rgb(247 247 247 / .2); }
 .ah-tool-folder { position: relative; min-width: 0; min-height: 350px; padding: 86px 24px 26px; border-right: 1px solid rgb(247 247 247 / .2); text-align: center; }
 .ah-tool-folder:last-child { border-right: 0; }
 .ah-tool-folder[data-active] { z-index: 2; background: #141414; box-shadow: inset 0 2px 0 var(--ah-text); }
@@ -978,6 +978,13 @@
 .ah-investor-dome .item__image::after { content: attr(aria-label); position: absolute; inset: auto 0 0; padding: 26px 8px 8px; background: linear-gradient(transparent, rgb(0 0 0 / .78)); color: #fff; font-size: 9px; line-height: 1.4; text-align: center; }
 .ah-investor-dome .item__image:focus-visible { outline: 1px solid var(--ah-text); outline-offset: -3px; }
 .ah-investor-dome .viewer .enlarge::after { content: 'FRAMEWORK ARCHIVE / 00'; position: absolute; right: 0; bottom: 0; left: 0; padding: 42px 18px 18px; background: linear-gradient(transparent, rgb(0 0 0 / .78)); color: #fff; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .12em; }
+
+@media (max-width: 1100px) and (min-width: 701px) {
+  .ah-tool-folders { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ah-tool-folder { border-bottom: 1px solid rgb(247 247 247 / .2); }
+  .ah-tool-folder:nth-child(even) { border-right: 0; }
+  .ah-tool-folder:nth-last-child(-n+2) { border-bottom: 0; }
+}
 
 @media (max-width: 800px) {
   .ah-research-layout { grid-template-columns: 1fr; }
@@ -1210,27 +1217,238 @@
   .ah-carousel-stage .circular-carousel__caption { bottom: 4px; }
 }
 
-/* 真实网站目录：文件夹负责分类，完整链接目录负责查找和访问。 */
-.ah-tool-directory { margin-top: 36px; border-top: 1px solid var(--ah-text); border-bottom: 1px solid var(--ah-text); }
-.ah-tool-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid rgb(247 247 247 / .2); }
-.ah-tool-tabs button { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 18px; border: 0; border-right: 1px solid rgb(247 247 247 / .2); background: transparent; color: var(--ah-muted); font-size: 12px; text-align: left; cursor: pointer; }
-.ah-tool-tabs button:last-child { border-right: 0; }
-.ah-tool-tabs button > span, .ah-tool-tabs button > small { color: var(--ah-muted); font-family: 'IBM Plex Mono', monospace; font-size: 9px; }
-.ah-tool-tabs button > small { margin-left: auto; }
-.ah-tool-tabs button.is-active { background: var(--ah-text); color: var(--ah-bg); }
-.ah-tool-tabs button.is-active :is(span, small) { color: rgb(16 16 16 / .58); }
-.ah-tool-directory-heading { display: grid; grid-template-columns: minmax(230px, .8fr) minmax(0, 1.2fr); gap: 24px; padding: 24px 0; border-bottom: 1px solid rgb(247 247 247 / .2); }
-.ah-tool-directory-heading > span, .ah-tool-source-note { color: var(--ah-muted); font-family: 'IBM Plex Mono', 'Noto Sans SC', monospace; font-size: 9px; line-height: 1.8; letter-spacing: .08em; }
-.ah-tool-directory-heading p { margin: 0; color: var(--ah-muted); font-size: 12px; line-height: 1.8; }
-.ah-tool-links > a { display: grid; grid-template-columns: 36px minmax(190px, .8fr) minmax(0, 1.2fr) 18px; align-items: center; gap: 20px; padding: 20px 0; border-bottom: 1px solid rgb(247 247 247 / .15); color: inherit; text-decoration: none; transition: background .18s ease, padding .18s ease; }
-.ah-tool-links > a:last-child { border-bottom: 0; }
-.ah-tool-links > a:hover { padding-right: 12px; padding-left: 12px; background: #181818; }
-.ah-tool-link-index, .ah-tool-link-title small { color: var(--ah-muted); font-family: 'IBM Plex Mono', 'Noto Sans SC', monospace; font-size: 9px; line-height: 1.7; }
-.ah-tool-link-title strong { display: block; font-size: 14px; font-weight: 400; line-height: 1.6; }
-.ah-tool-link-title small { display: block; margin-top: 5px; }
-.ah-tool-link-description { color: var(--ah-muted); font-size: 12px; line-height: 1.85; }
-.ah-tool-link-arrow { justify-self: end; font-size: 17px; }
-.ah-tool-source-note { margin: 0; padding: 20px 0; border-top: 1px solid rgb(247 247 247 / .2); }
+/* 真实网站目录：单击文件夹打开沉浸式索引，分类、搜索和访问在同一层完成。 */
+.ah-tool-overlay {
+  --ah-bg: #101010;
+  --ah-text: #f7f7f7;
+  --ah-muted: #a3a3a3;
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: grid;
+  place-items: center;
+  padding: 40px;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(5 5 5 / .72);
+  color: var(--ah-text);
+  font-family: 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-backdrop-filter: blur(22px) saturate(.35);
+  backdrop-filter: blur(22px) saturate(.35);
+  animation: ah-tool-overlay-in .2s ease both;
+}
+.ah-tool-overlay ::selection { background: var(--ah-text); color: var(--ah-bg); }
+.ah-tool-overlay .ah-tool-directory {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  width: min(1400px, 100%);
+  height: min(900px, calc(100dvh - 80px));
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgb(247 247 247 / .34);
+  border-radius: 2px;
+  background: rgb(16 16 16 / .97);
+  box-shadow: 0 32px 100px rgb(0 0 0 / .5);
+  animation: ah-tool-dialog-in .22s ease both;
+}
+.ah-tool-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  min-width: 0;
+  padding: 24px 28px;
+  border-bottom: 1px solid rgb(247 247 247 / .2);
+}
+.ah-tool-dialog-header > div:first-child { min-width: 0; }
+.ah-tool-dialog-header > div:first-child > span,
+.ah-tool-dialog-actions > span,
+.ah-tool-sidebar-label {
+  color: var(--ah-muted);
+  font-family: 'IBM Plex Mono', 'Noto Sans SC', monospace;
+  font-size: 8px;
+  letter-spacing: .13em;
+}
+.ah-tool-dialog-header h2 { margin: 8px 0 0; font-size: 30px; font-weight: 400; line-height: 1.2; letter-spacing: -.04em; }
+.ah-tool-dialog-header p { margin: 9px 0 0; color: var(--ah-muted); font-size: 11px; line-height: 1.7; }
+.ah-tool-dialog-actions { display: flex; flex: 0 0 auto; align-items: center; gap: 28px; }
+.ah-tool-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px 0 4px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--ah-text);
+  cursor: pointer;
+}
+.ah-tool-close span { color: var(--ah-muted); font-size: 10px; }
+.ah-tool-close b { font-size: 30px; font-weight: 200; line-height: 1; }
+.ah-tool-close:hover span { color: var(--ah-text); }
+.ah-tool-dialog-body { display: grid; grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.ah-tool-overlay .ah-tool-directory:focus { outline: none; }
+.ah-tool-sidebar { display: flex; flex-direction: column; min-height: 0; padding-top: 22px; border-right: 1px solid rgb(247 247 247 / .2); }
+.ah-tool-sidebar-label { margin: 0 18px 18px; line-height: 1.7; }
+.ah-tool-overlay .ah-tool-tabs { display: flex; flex-direction: column; border-top: 1px solid rgb(247 247 247 / .16); border-bottom: 1px solid rgb(247 247 247 / .16); }
+.ah-tool-overlay .ah-tool-tabs button {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 66px;
+  padding: 14px 18px;
+  border: 0;
+  border-bottom: 1px solid rgb(247 247 247 / .14);
+  background: transparent;
+  color: var(--ah-muted);
+  text-align: left;
+  cursor: pointer;
+  transition: background .18s ease, color .18s ease;
+}
+.ah-tool-overlay .ah-tool-tabs button:last-child { border-bottom: 0; }
+.ah-tool-overlay .ah-tool-tabs button > span,
+.ah-tool-overlay .ah-tool-tabs button > small { color: var(--ah-muted); font-family: 'IBM Plex Mono', monospace; font-size: 9px; }
+.ah-tool-overlay .ah-tool-tabs button > strong { overflow: hidden; font-size: 12px; font-weight: 400; line-height: 1.55; text-overflow: ellipsis; }
+.ah-tool-overlay .ah-tool-tabs button > small { margin-left: auto; }
+.ah-tool-overlay .ah-tool-tabs button:hover { background: #191919; color: var(--ah-text); }
+.ah-tool-overlay .ah-tool-tabs button.is-active { background: var(--ah-text); color: var(--ah-bg); }
+.ah-tool-overlay .ah-tool-tabs button.is-active :is(span, small) { color: rgb(16 16 16 / .58); }
+.ah-tool-sidebar > p { margin: auto 18px 22px; color: var(--ah-muted); font-family: 'IBM Plex Mono', 'Noto Sans SC', monospace; font-size: 8px; line-height: 1.9; letter-spacing: .06em; }
+.ah-tool-results { display: grid; grid-template-rows: auto auto minmax(0, 1fr); min-width: 0; min-height: 0; }
+.ah-tool-overlay .ah-tool-directory-heading {
+  display: grid;
+  grid-template-columns: minmax(220px, .85fr) minmax(0, 1.15fr);
+  align-items: end;
+  gap: 28px;
+  padding: 22px 26px;
+  border-bottom: 1px solid rgb(247 247 247 / .18);
+}
+.ah-tool-directory-heading > div > span { color: var(--ah-muted); font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: .11em; }
+.ah-tool-directory-heading h3 { margin: 8px 0 0; font-size: 23px; font-weight: 400; line-height: 1.35; letter-spacing: -.025em; }
+.ah-tool-overlay .ah-tool-directory-heading > p { margin: 0; color: var(--ah-muted); font-size: 11px; line-height: 1.8; }
+.ah-tool-search {
+  display: grid;
+  grid-template-columns: auto minmax(180px, 420px) auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px 26px;
+  border-bottom: 1px solid rgb(247 247 247 / .18);
+}
+.ah-tool-search > label,
+.ah-tool-search > span { color: var(--ah-muted); font-family: 'IBM Plex Mono', 'Noto Sans SC', monospace; font-size: 9px; white-space: nowrap; }
+.ah-tool-search > div { display: flex; align-items: center; gap: 9px; min-width: 0; min-height: 38px; padding: 0 11px; border: 1px solid rgb(247 247 247 / .26); background: #141414; }
+.ah-tool-search > div > span { color: var(--ah-muted); font-size: 19px; line-height: 1; }
+.ah-tool-search input { width: 100%; min-width: 0; padding: 8px 0; border: 0; outline: 0; background: transparent; color: var(--ah-text); font: inherit; font-size: 12px; }
+.ah-tool-search input::placeholder { color: #777; }
+.ah-tool-search > div:focus-within { border-color: var(--ah-text); }
+.ah-tool-search > div > button { flex: 0 0 auto; padding: 4px 0 4px 8px; border: 0; background: transparent; color: var(--ah-muted); font-size: 10px; cursor: pointer; }
+.ah-tool-search > div > button:hover { color: var(--ah-text); }
+.ah-tool-results-scroll { min-height: 0; padding: 0 26px; overflow-y: auto; overscroll-behavior: contain; scrollbar-color: #555 #151515; scrollbar-width: thin; }
+.ah-tool-overlay .ah-tool-links > a {
+  display: grid;
+  grid-template-columns: 36px minmax(190px, .8fr) minmax(0, 1.2fr) 18px;
+  align-items: center;
+  gap: 20px;
+  min-height: 86px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgb(247 247 247 / .15);
+  color: inherit;
+  text-decoration: none;
+  transition: background .18s ease, padding .18s ease;
+}
+.ah-tool-overlay .ah-tool-links > a:last-child { border-bottom: 0; }
+.ah-tool-overlay .ah-tool-links > a:hover { padding-right: 12px; padding-left: 12px; background: #181818; }
+.ah-tool-overlay :is(button, a):focus-visible { outline: 1px solid var(--ah-text); outline-offset: -3px; }
+.ah-tool-overlay .ah-tool-link-index,
+.ah-tool-overlay .ah-tool-link-title small { color: var(--ah-muted); font-family: 'IBM Plex Mono', 'Noto Sans SC', monospace; font-size: 9px; line-height: 1.7; }
+.ah-tool-overlay .ah-tool-link-title strong { display: block; font-size: 14px; font-weight: 400; line-height: 1.6; }
+.ah-tool-overlay .ah-tool-link-title small { display: block; margin-top: 5px; }
+.ah-tool-overlay .ah-tool-link-description { color: var(--ah-muted); font-size: 12px; line-height: 1.85; }
+.ah-tool-overlay .ah-tool-link-arrow { justify-self: end; font-size: 17px; }
+.ah-tool-search-empty { display: grid; justify-items: start; align-content: center; min-height: 280px; padding: 40px 0; }
+.ah-tool-search-empty > span { color: var(--ah-muted); font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .12em; }
+.ah-tool-search-empty h3 { margin: 16px 0 0; font-size: 23px; font-weight: 400; }
+.ah-tool-search-empty p { margin: 12px 0 24px; color: var(--ah-muted); font-size: 12px; line-height: 1.8; }
+.ah-tool-search-empty button { padding: 10px 0; border: 0; border-bottom: 1px solid var(--ah-text); background: transparent; color: var(--ah-text); font-size: 12px; cursor: pointer; }
+.ah-tool-overlay .ah-tool-source-note { margin: 0; padding: 20px 0 24px; border-top: 1px solid rgb(247 247 247 / .2); color: var(--ah-muted); font-family: 'IBM Plex Mono', 'Noto Sans SC', monospace; font-size: 9px; line-height: 1.8; letter-spacing: .04em; }
+
+@keyframes ah-tool-overlay-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ah-tool-dialog-in { from { opacity: 0; transform: translateY(10px) scale(.992); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+@media (max-width: 1100px) {
+  .ah-tool-overlay { padding: 24px; }
+  .ah-tool-overlay .ah-tool-directory { height: calc(100dvh - 48px); }
+  .ah-tool-dialog-body { grid-template-columns: minmax(0, 1fr); }
+  .ah-tool-dialog-header { padding: 20px 22px; }
+  .ah-tool-overlay .ah-tool-tabs button { padding-right: 14px; padding-left: 14px; }
+  .ah-tool-overlay .ah-tool-links > a { grid-template-columns: 30px minmax(150px, .8fr) minmax(0, 1.2fr) 16px; gap: 14px; }
+}
+
+@media (max-width: 900px) {
+  .ah-tool-overlay .ah-tool-links > a { grid-template-columns: 28px minmax(0, 1fr) 16px; gap: 8px 12px; }
+  .ah-tool-overlay .ah-tool-link-description { grid-column: 2; }
+  .ah-tool-overlay .ah-tool-link-arrow { grid-column: 3; grid-row: 1; }
+  .ah-tool-search { grid-template-columns: minmax(0, 1fr) auto; }
+  .ah-tool-search > label { display: none; }
+}
+
+@media (max-width: 700px) {
+  .ah-tool-overlay { padding: 0; -webkit-backdrop-filter: blur(16px) saturate(.35); backdrop-filter: blur(16px) saturate(.35); }
+  .ah-tool-overlay .ah-tool-directory { width: 100%; height: 100dvh; border: 0; border-radius: 0; }
+  .ah-tool-dialog-header { gap: 16px; padding: 14px 16px; }
+  .ah-tool-dialog-header h2 { margin-top: 6px; font-size: 25px; }
+  .ah-tool-dialog-header p { max-width: 265px; font-size: 10px; }
+  .ah-tool-dialog-actions > span { display: none; }
+  .ah-tool-close { padding-left: 8px; }
+  .ah-tool-dialog-body { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); }
+  .ah-tool-sidebar { display: block; padding: 0; border-right: 0; border-bottom: 1px solid rgb(247 247 247 / .2); }
+  .ah-tool-sidebar-label, .ah-tool-sidebar > p { display: none; }
+  .ah-tool-overlay .ah-tool-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 0; }
+  .ah-tool-overlay .ah-tool-tabs button {
+    grid-template-columns: 20px minmax(0, 1fr) auto;
+    gap: 7px;
+    min-height: 64px;
+    padding: 10px 12px;
+    border-right: 1px solid rgb(247 247 247 / .16);
+    border-bottom: 1px solid rgb(247 247 247 / .16);
+  }
+  .ah-tool-overlay .ah-tool-tabs button:nth-child(even) { border-right: 0; }
+  .ah-tool-overlay .ah-tool-tabs button:nth-last-child(-n+2) { border-bottom: 0; }
+  .ah-tool-overlay .ah-tool-tabs button > strong { font-size: 11px; }
+  .ah-tool-overlay .ah-tool-tabs button > small { margin-left: 0; }
+  .ah-tool-overlay .ah-tool-directory-heading { grid-template-columns: 1fr; gap: 8px; padding: 15px 16px; }
+  .ah-tool-directory-heading h3 { margin-top: 5px; font-size: 20px; }
+  .ah-tool-overlay .ah-tool-directory-heading > p { font-size: 11px; line-height: 1.7; }
+  .ah-tool-search { gap: 10px; padding: 12px 16px; }
+  .ah-tool-search > div { min-height: 42px; }
+  .ah-tool-search input { font-size: 16px; }
+  .ah-tool-search > span { font-size: 8px; }
+  .ah-tool-results-scroll { padding: 0 16px; }
+  .ah-tool-overlay .ah-tool-links > a { grid-template-columns: 24px minmax(0, 1fr) 16px; gap: 8px 12px; min-height: 0; padding: 18px 0; }
+  .ah-tool-overlay .ah-tool-link-description { grid-column: 2; font-size: 11px; }
+  .ah-tool-overlay .ah-tool-link-arrow { grid-column: 3; grid-row: 1; }
+  .ah-tool-search-empty { min-height: 250px; }
+}
+
+@media (max-width: 380px) {
+  .ah-tool-dialog-header p { display: none; }
+  .ah-tool-overlay .ah-tool-tabs button > strong { font-size: 10px; }
+  .ah-tool-search > span { display: none; }
+  .ah-tool-search { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ah-tool-overlay,
+  .ah-tool-overlay * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
 
 /* 人物图廊是路由入口，完整文字索引保证小屏和键盘都能抵达。 */
 .ah-investor-dome .item__image { cursor: pointer; }
@@ -1345,7 +1563,10 @@
 
 @media (max-width: 700px) {
   .ah-tool-directory { margin-top: 28px; }
-  .ah-tool-tabs button { align-items: flex-start; flex-direction: column; gap: 6px; padding: 14px 10px; font-size: 11px; }
+  .ah-tool-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ah-tool-tabs button { align-items: flex-start; flex-direction: column; gap: 6px; min-height: 88px; padding: 14px 10px; border-bottom: 1px solid rgb(247 247 247 / .2); font-size: 11px; }
+  .ah-tool-tabs button:nth-child(even) { border-right: 0; }
+  .ah-tool-tabs button:nth-last-child(-n+2) { border-bottom: 0; }
   .ah-tool-tabs button > small { margin-left: 0; }
   .ah-tool-directory-heading, .ah-investor-directory-heading { grid-template-columns: 1fr; gap: 12px; padding: 20px 0; }
   .ah-tool-links > a { grid-template-columns: 24px minmax(0, 1fr) 16px; gap: 8px 12px; padding: 18px 0; }

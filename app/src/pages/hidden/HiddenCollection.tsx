@@ -23,7 +23,7 @@ type Props = {
 const STAGE_HELP: Partial<Record<HiddenCollectionId, string>> = {
   research: '点击或拖出最上方卷宗，切换研究分类。',
   media: '单击书脊预览封面；再次单击封面进入书籍介绍。',
-  tools: '打开文件夹，或在下方按分类访问真实网站。',
+  tools: '点击文件夹，直接进入该分类的真实网站目录。',
   dashboards: '指数主源不可用时自动切换备用源；其他模块接入真实数据前保持空白。',
   conversations: '点击选择分类，也可聚焦列表后使用方向键。',
   investors: '拖动旋转图廊，点击人物进入独立档案；下方也可直接查找。',
@@ -32,6 +32,16 @@ const STAGE_HELP: Partial<Record<HiddenCollectionId, string>> = {
 export default function HiddenCollection({ collection, investors, toolGroups, onGoHome, onOpenLibrary, onOpenInvestor, onOpenResearchTopic }: Props) {
   const [activeGroup, setActiveGroup] = useState(0)
   const [openFolder, setOpenFolder] = useState<number | null>(null)
+  const [toolDirectoryOpen, setToolDirectoryOpen] = useState(false)
+  const enterToolGroup = (index: number) => {
+    setActiveGroup(index)
+    setOpenFolder(index)
+    setToolDirectoryOpen(true)
+  }
+  const closeToolDirectory = () => {
+    setToolDirectoryOpen(false)
+    setOpenFolder(null)
+  }
   const active = collection.groups[activeGroup] ?? { title: collection.title, description: collection.summary }
   const researchCount = collection.groups.reduce((total, group) => total + (group.count ?? 0), 0)
 
@@ -147,10 +157,10 @@ export default function HiddenCollection({ collection, investors, toolGroups, on
                   label={group.title}
                   open={openFolder === index}
                   onOpenChange={open => {
-                    setOpenFolder(open ? index : null)
-                    if (open) setActiveGroup(index)
+                    if (open) enterToolGroup(index)
+                    else setOpenFolder(null)
                   }}
-                  onItemClick={() => setActiveGroup(index)}
+                  onItemClick={() => enterToolGroup(index)}
                   draggable={false}
                   zoomOnClick={false}
                   layout="stack"
@@ -224,7 +234,7 @@ export default function HiddenCollection({ collection, investors, toolGroups, on
           <h1>{collection.title}</h1>
         </div>
         <div className="ah-collection-header-meta">
-          <span>{collection.id === 'investors' ? `${investors.length} / PROFILES` : collection.id === 'research' ? `${String(researchCount).padStart(2, '0')} / ENTRIES` : collection.id === 'tools' ? '21 / LINKS' : collection.id === 'dashboards' ? '06 / INDICES' : collection.id === 'media' && activeGroup === 0 ? `${String(HIDDEN_BOOKS.length).padStart(2, '0')} / BOOKS` : '00 / ENTRIES'}</span>
+          <span>{collection.id === 'investors' ? `${investors.length} / PROFILES` : collection.id === 'research' ? `${String(researchCount).padStart(2, '0')} / ENTRIES` : collection.id === 'tools' ? `${toolGroups.reduce((total, group) => total + group.links.length, 0)} / LINKS` : collection.id === 'dashboards' ? '06 / INDICES' : collection.id === 'media' && activeGroup === 0 ? `${String(HIDDEN_BOOKS.length).padStart(2, '0')} / BOOKS` : '00 / ENTRIES'}</span>
           <span>DIRECTORY READY</span>
         </div>
       </header>
@@ -242,7 +252,13 @@ export default function HiddenCollection({ collection, investors, toolGroups, on
         {renderStage()}
       </section>
 
-      {collection.id === 'tools' && <HiddenToolDirectory groups={toolGroups} activeGroup={activeGroup} onSelect={index => { setActiveGroup(index); setOpenFolder(null) }} />}
+      {collection.id === 'tools' && toolDirectoryOpen && (
+        <HiddenToolDirectory
+          groups={toolGroups}
+          activeGroup={activeGroup}
+          onClose={closeToolDirectory}
+        />
+      )}
       {collection.id === 'investors' && (
         <section className="ah-investor-directory" aria-label="全部投资者档案">
           <div className="ah-investor-directory-heading"><span>20 / PROFILE INDEX</span><p>姓名字卡代表论坛 ID，不代表已核实的真实身份或公开照片。</p></div>

@@ -1,4 +1,4 @@
-/* 从用户提供的《美国数据常用的 60 个网站》清单筛选；访问时以来源机构最新页面为准。 */
+/* 数据网站选自用户提供的《美国数据常用的 60 个网站》，机构研究入口按用户清单补全；访问时以官网最新页面为准。 */
 export const TOOL_GROUPS = [
   {
     id: 'macro',
@@ -40,6 +40,29 @@ export const TOOL_GROUPS = [
       { title: 'Oil Market Report', institution: '国际能源署', url: 'https://www.iea.org/reports/oil-market-report', description: '全球石油供需、库存与炼厂观察，部分内容可能有访问限制。' },
       { title: 'Commitments of Traders', institution: '美国商品期货交易委员会', url: 'https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm', description: '期货与期权持仓分类报告；持仓方向不等于交易建议。' },
       { title: 'JODI Oil', institution: 'Joint Organisations Data Initiative', url: 'https://www.jodidata.org/oil/', description: '多国石油供需和库存数据，核对国家覆盖、缺失值和提交时间。' },
+    ],
+  },
+  {
+    id: 'institutional-research',
+    title: '投行与机构研究',
+    description: '汇集投行与独立研究机构的公开入口；免费文章、注册内容与客户权限内容可能并存。',
+    links: [
+      { title: '高盛研究报告', institution: 'Goldman Sachs', url: 'https://www.goldmansachs.com/insights/reports', description: '全球经济、市场展望与策略报告；公开范围以官网当前页面为准。' },
+      { title: '摩根大通全球研究', institution: 'J.P. Morgan', url: 'https://www.jpmorgan.com/insights/global-research', description: '全球经济预测、市场展望、行业深度与专题研究。' },
+      { title: '摩根士丹利观点', institution: 'Morgan Stanley', url: 'https://www.morganstanley.com/insights', description: '市场、经济、科技与可持续主题观点，包含文章和播客。' },
+      { title: '美国银行市场策略', institution: 'Bank of America', url: 'https://business.bofa.com/en-us/content/market-strategies-insights.html', description: '全球市场策略、经济展望与跨资产研究入口。' },
+      { title: '花旗研究', institution: 'Citi Research', url: 'https://www.citigroup.com/global/insights/tags/citi-research', description: '全球研究、市场观点，以及相关文章、视频与播客。' },
+      { title: '瑞银全球研究', institution: 'UBS Investment Bank', url: 'https://www.ubs.com/global/en/investment-bank/insights-and-data.html', description: '全球研究、市场评论、Evidence Lab 与量化工具介绍。' },
+      { title: '巴克莱研究观点', institution: 'Barclays Investment Bank', url: 'https://www.ib.barclays/our-insights.html', description: '宏观、行业与市场主题观点；完整研究可能需要客户权限。' },
+      { title: '德意志银行研究', institution: 'Deutsche Bank Research', url: 'https://www.dbresearch.com/', description: '宏观经济、市场、主题研究与播客；部分内容可能需要注册。' },
+      { title: '汇丰全球投资研究', institution: 'HSBC', url: 'https://www.business.hsbc.com/en-gb/products/global-investment-research', description: '全球经济、宏观策略、股票研究及部分公开内容。' },
+      { title: 'Aurelion Research', institution: 'Aurelion Research', url: 'https://read.aurelionresearch.com/', description: '独立股票、主题与商品研究；免费文章与付费内容并存。' },
+      { title: '杰富瑞观点', institution: 'Jefferies', url: 'https://www.jefferies.com/insights/', description: '市场、政策、行业与资本市场观点；完整研报访问以官网为准。' },
+      { title: '野村全球研究', institution: 'Nomura', url: 'https://www.nomuraholdings.com/en/services/global_research.html', description: '经济、行业、金融市场及制度研究，覆盖日本与全球市场。' },
+      { title: '法国兴业银行公开研究', institution: 'Societe Generale · SG Markets', url: 'https://insight-public.sgmarkets.com/', description: '跨资产公开研究摘要与市场策略；网站面向机构与专业客户。' },
+      { title: '法国巴黎银行 Markets 360', institution: 'BNP Paribas', url: 'https://globalmarkets.cib.bnpparibas/markets-360/', description: '经济、策略、量化、新兴市场、可持续与衍生品研究。' },
+      { title: '加拿大皇家银行资本市场观点', institution: 'RBC Capital Markets', url: 'https://www.rbccm.com/en/insights.page', description: '行业、地缘、宏观策略与音视频观点；研究门户另需登录。' },
+      { title: '富国银行投资研究', institution: 'Wells Fargo Investment Institute', url: 'https://www.wellsfargoadvisors.com/research-analysis.htm', description: '市场评论、投资洞察、专题报告与投资策略。' },
     ],
   },
 ]

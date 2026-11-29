@@ -1,5 +1,6 @@
 import Report7 from '../research/Report7'
 import Report8 from '../research/Report8'
+import Report9 from '../research/Report9'
 
 export const HIDDEN_REPORTS = {
   'report-7': {
@@ -13,6 +14,12 @@ export const HIDDEN_REPORTS = {
     component: Report8,
     backHref: '#/after-hours/research/company-business',
     backLabel: '返回公司与商业模式',
+  },
+  'report-9': {
+    title: '困惑度与智能：预训练进展的共同标尺',
+    component: Report9,
+    backHref: '#/after-hours/research/industry-macro',
+    backLabel: '返回产业与宏观',
   },
 } as const
 

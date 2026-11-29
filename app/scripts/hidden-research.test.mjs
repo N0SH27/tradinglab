@@ -39,11 +39,11 @@ function response() {
   }
 }
 
-test('阴页仅保留两篇外部研报，编号、黑页路由与专题归属唯一', () => {
-  assert.equal(RESEARCH_ARTICLES.length, 2)
-  assert.deepEqual(RESEARCH_ARTICLES.map(article => article.id), ['report-7', 'report-8'])
-  assert.equal(new Set(RESEARCH_ARTICLES.map(article => article.archiveId)).size, 2)
-  assert.equal(new Set(RESEARCH_ARTICLES.map(article => article.href)).size, 2)
+test('阴页三篇外部内容编号、黑页路由与专题归属唯一', () => {
+  assert.equal(RESEARCH_ARTICLES.length, 3)
+  assert.deepEqual(RESEARCH_ARTICLES.map(article => article.id), ['report-7', 'report-8', 'report-9'])
+  assert.equal(new Set(RESEARCH_ARTICLES.map(article => article.archiveId)).size, 3)
+  assert.equal(new Set(RESEARCH_ARTICLES.map(article => article.href)).size, 3)
   for (const article of RESEARCH_ARTICLES) {
     assert.equal(article.href, `#/after-hours/report/${article.id}`)
     assert.equal(article.topic, article.id === 'report-8' ? 'company-business' : 'industry-macro')
@@ -52,15 +52,15 @@ test('阴页仅保留两篇外部研报，编号、黑页路由与专题归属�
   }
 })
 
-test('三个专题计数真实，默认索引只显示黑页新增研报', () => {
+test('三个专题计数真实，默认索引按日期与精选顺序展示', () => {
   const counts = RESEARCH_TOPICS.map(topic => queryResearch({ topic: topic.id }).topic.count)
-  assert.deepEqual(counts, [1, 1, 0])
+  assert.deepEqual(counts, [2, 1, 0])
   const result = queryResearch({ topic: 'industry-macro' })
-  assert.equal(result.total, 1)
+  assert.equal(result.total, 2)
   assert.equal(result.pageSize, 15)
   assert.equal(result.pageCount, 1)
-  assert.deepEqual(result.articles.map(article => article.id), ['report-7'])
-  assert.deepEqual(result.featured.map(article => article.id), ['report-7'])
+  assert.deepEqual(result.articles.map(article => article.id), ['report-9', 'report-7'])
+  assert.deepEqual(result.featured.map(article => article.id), ['report-9', 'report-7'])
   const company = queryResearch({ topic: 'company-business' })
   assert.equal(company.total, 1)
   assert.deepEqual(company.articles.map(article => article.id), ['report-8'])
@@ -72,15 +72,18 @@ test('搜索、标签、类型与排序均在服务端执行，阳页重复内�
   assert.equal(queryResearch({ topic: 'industry-macro', q: 'rc-001' }).total, 0)
   assert.equal(queryResearch({ topic: 'industry-macro', q: 'rc-007' }).articles[0].id, 'report-7')
   assert.equal(queryResearch({ topic: 'industry-macro', q: '再通胀' }).articles[0].id, 'report-7')
+  assert.equal(queryResearch({ topic: 'industry-macro', q: '困惑度' }).articles[0].id, 'report-9')
   assert.equal(queryResearch({ topic: 'company-business', q: '注意力' }).articles[0].id, 'report-8')
-  assert.equal(queryResearch({ topic: 'industry-macro', tag: 'AI 产业' }).total, 1)
+  assert.equal(queryResearch({ topic: 'industry-macro', tag: 'AI 产业' }).total, 2)
   assert.equal(queryResearch({ topic: 'industry-macro', tag: '中国宏观' }).total, 1)
+  assert.equal(queryResearch({ topic: 'industry-macro', tag: 'AI 安全' }).total, 1)
   assert.equal(queryResearch({ topic: 'industry-macro', kind: 'report' }).total, 1)
-  assert.equal(queryResearch({ topic: 'industry-macro', kind: 'essay' }).total, 1, '不可用类型回退为全部')
+  assert.equal(queryResearch({ topic: 'industry-macro', kind: 'essay' }).total, 1)
+  assert.equal(queryResearch({ topic: 'industry-macro', kind: 'video' }).total, 2, '不可用类型回退为全部')
   const oldest = queryResearch({ topic: 'industry-macro', sort: 'oldest' })
   assert.equal(oldest.articles[0].id, 'report-7')
   const titled = queryResearch({ topic: 'industry-macro', sort: 'title' })
-  assert.deepEqual(titled.articles.map(article => article.id), ['report-7'])
+  assert.deepEqual(titled.articles.map(article => article.id), [...titled.articles].sort((left, right) => left.title.localeCompare(right.title, 'zh-CN')).map(article => article.id))
 })
 
 test('十五篇一页，超过后分页不遗漏不重复，越界页自动收敛', () => {
@@ -170,7 +173,7 @@ test('总内容接口只暴露专题元数据与真实计数，不回传整份�
   assert.equal(res.statusCode, 200)
   const research = res.body.collections.find(collection => collection.id === 'research')
   assert.deepEqual(research.groups.map(group => [group.id, group.count]), [
-    ['industry-macro', 1], ['company-business', 1], ['cross-asset', 0],
+    ['industry-macro', 2], ['company-business', 1], ['cross-asset', 0],
   ])
   assert.equal('articles' in research, false)
   assert.equal('researchArticles' in res.body, false)

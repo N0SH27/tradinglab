@@ -386,15 +386,66 @@ try {
       await evaluate(`document.querySelectorAll('.ah-media-tab')[1].click()`)
       await waitFor(`document.querySelectorAll('.ah-media-single .masonry__card').length === 1 && document.querySelector('.ah-media-single .masonry__image')?.hasAttribute('data-loaded')`)
     } else if (id === 'tools') {
-      assert.equal(await evaluate(`document.querySelectorAll('.folder-stage').length`), 3)
-      await evaluate(`document.querySelectorAll('.folder-stage')[1].click()`)
-      await waitFor(`document.querySelectorAll('.folder-root')[1].hasAttribute('data-open')`)
-      for (let group = 0; group < 3; group += 1) {
-        await evaluate(`document.querySelectorAll('.ah-tool-tabs button')[${group}].click()`)
-        await waitFor(`document.querySelectorAll('.ah-tool-tabs button')[${group}].getAttribute('aria-selected') === 'true'`)
-        assert.equal(await evaluate(`document.querySelectorAll('.ah-tool-links > a').length`), 7)
+      assert.equal(await evaluate(`document.querySelectorAll('.folder-stage').length`), 4)
+      assert.equal(await evaluate(`document.querySelector('.ah-collection-header-meta').textContent.includes('37 / LINKS')`), true)
+      assert.equal(await evaluate(`!!document.querySelector('.ah-tool-overlay')`), false)
+      const groupCounts = [7, 7, 7, 16]
+      const groupTitles = ['宏观与流动性', '房地产与利率', '能源与商品', '投行与机构研究']
+      for (let group = 0; group < groupCounts.length; group += 1) {
+        await evaluate(`(() => { const trigger = document.querySelectorAll('.folder-stage')[${group}]; trigger.focus(); trigger.click() })()`)
+        await waitFor(`document.querySelector('.ah-tool-overlay [role="dialog"][aria-modal="true"]') && document.querySelector('#ah-tool-active-title')?.textContent === ${JSON.stringify(groupTitles[group])}`)
+        await waitFor(`document.activeElement === document.querySelector('.ah-tool-directory') && document.body.style.overflow === 'hidden'`)
+        assert.equal(await evaluate(`!!document.querySelector('.ah-tool-tabs, .ah-tool-sidebar')`), false)
+        assert.equal(await evaluate(`document.querySelectorAll('.ah-tool-links > a').length`), groupCounts[group])
         assert.equal(await evaluate(`[...document.querySelectorAll('.ah-tool-links > a')].every(link => link.href.startsWith('https://') && link.target === '_blank' && link.rel.includes('noreferrer'))`), true)
+        if (group < groupCounts.length - 1) {
+          await evaluate(`document.querySelector('.ah-tool-close').click()`)
+          await waitFor(`!document.querySelector('.ah-tool-overlay') && document.activeElement === document.querySelectorAll('.folder-stage')[${group}]`)
+        }
       }
+      assert.equal(await evaluate(`getComputedStyle(document.querySelector('.ah-tool-overlay')).backdropFilter.includes('blur')`), true)
+      assert.equal(await evaluate(`document.querySelector('.ah-tool-links').textContent.includes('高盛研究报告') && document.querySelector('.ah-tool-links').textContent.includes('富国银行投资研究')`), true)
+      assert.equal(await evaluate(`document.querySelector('.ah-tool-links > a')?.href === 'https://www.goldmansachs.com/insights/reports'`), true)
+
+      await evaluate(`(() => {
+        const input = document.querySelector('#ah-tool-search-input');
+        Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(input, '富国');
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      })()`)
+      await waitFor(`document.querySelectorAll('.ah-tool-links > a').length === 1 && document.querySelector('.ah-tool-links').textContent.includes('富国银行投资研究')`)
+      await evaluate(`(() => {
+        const input = document.querySelector('#ah-tool-search-input');
+        Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(input, '绝不存在的工具');
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      })()`)
+      await waitFor(`document.querySelectorAll('.ah-tool-links > a').length === 0 && !!document.querySelector('.ah-tool-search-empty')`)
+      await evaluate(`document.querySelector('.ah-tool-search-empty button').click()`)
+      await waitFor(`document.querySelectorAll('.ah-tool-links > a').length === 16 && document.querySelector('#ah-tool-search-input').value === ''`)
+      await screenshot('desktop-tools-overlay.png')
+
+      /* 真实鼠标点击高盛入口，确认官网在新的浏览器标签页打开。 */
+      const existingTargetIds = new Set((await (await fetch('http://127.0.0.1:9339/json/list')).json()).map(target => target.id))
+      await evaluate(`document.querySelector('.ah-tool-links > a').scrollIntoView({ block: 'center' })`)
+      await sleep(250)
+      const linkPoint = await evaluate(`(() => { const rect = document.querySelector('.ah-tool-links > a').getBoundingClientRect(); return { x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 } })()`)
+      await send('Input.dispatchMouseEvent', { type: 'mousePressed', ...linkPoint, button: 'left', clickCount: 1 })
+      await send('Input.dispatchMouseEvent', { type: 'mouseReleased', ...linkPoint, button: 'left', clickCount: 1 })
+      let externalTarget
+      const externalDeadline = Date.now() + 20000
+      while (Date.now() < externalDeadline && !externalTarget) {
+        const targets = await (await fetch('http://127.0.0.1:9339/json/list')).json()
+        externalTarget = targets.find(target => target.type === 'page' && !existingTargetIds.has(target.id) && target.url.startsWith('https://www.goldmansachs.com/insights/reports'))
+        if (!externalTarget) await sleep(200)
+      }
+      assert.ok(externalTarget, '点击高盛研究报告后未打开对应官网标签页')
+      await fetch(`http://127.0.0.1:9339/json/close/${externalTarget.id}`)
+
+      await evaluate(`window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))`)
+      await waitFor(`!document.querySelector('.ah-tool-overlay') && document.body.style.overflow !== 'hidden' && document.activeElement === document.querySelectorAll('.folder-stage')[3]`)
+      await evaluate(`(() => { const trigger = document.querySelectorAll('.folder-stage')[3]; trigger.focus(); trigger.click() })()`)
+      await waitFor(`document.querySelector('.ah-tool-overlay') && document.querySelector('#ah-tool-active-title')?.textContent === '投行与机构研究'`)
+      await evaluate(`document.querySelector('.ah-tool-close').click()`)
+      await waitFor(`!document.querySelector('.ah-tool-overlay') && document.activeElement === document.querySelectorAll('.folder-stage')[3]`)
     } else if (id === 'dashboards') {
       assert.equal(await evaluate(`document.querySelectorAll('.magic-bento__card').length`), 5)
       await waitFor(`document.querySelector('.ah-market-status')?.classList.contains('is-ready') || document.querySelector('.ah-market-status')?.classList.contains('is-error')`)
@@ -467,24 +518,38 @@ try {
     await waitFor(`!!document.querySelector('.ah-research-topic-enter')`)
     assert.match(await evaluate(`document.querySelector('.ah-research-current').textContent`), /01.*真实研究已归档/s)
     await evaluate(`document.querySelector('.ah-research-topic-enter').click()`)
-    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 1`)
+    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 2`)
     await sleep(500)
-    assert.equal(await evaluate(`document.querySelectorAll('.ah-research-featured .chroma-card').length`), 1)
+    assert.equal(await evaluate(`document.querySelectorAll('.ah-research-featured .chroma-card').length`), 2)
     await waitFor(`(() => {
       const grid = document.querySelector('.ah-research-featured .chroma-grid');
-      const card = document.querySelector('.ah-research-featured .chroma-card');
-      const image = card.querySelector('.chroma-mono');
-      return getComputedStyle(grid).opacity === '1' && card.getBoundingClientRect().height > 200 && card.querySelector('.chroma-title').getBoundingClientRect().height > 20 && image.complete && image.naturalWidth > 0;
+      const cards = [...document.querySelectorAll('.ah-research-featured .chroma-card')];
+      return getComputedStyle(grid).opacity === '1' && cards.length === 2 && cards.every(card => {
+        const image = card.querySelector('.chroma-mono');
+        return card.getBoundingClientRect().height > 200 && card.querySelector('.chroma-title').getBoundingClientRect().height > 20 && image.complete && image.naturalWidth > 0;
+      });
     })()`)
     assert.equal(await evaluate(`document.querySelectorAll('.ah-research-topic-sidebar .line-sidebar__button').length`), 3)
-    assert.equal(await evaluate(`document.querySelector('.ah-research-topic-header-meta').textContent.includes('01 / ENTRIES')`), true)
-    assert.deepEqual(await evaluate(`[...document.querySelectorAll('.ah-research-article-row')].map(row => row.getAttribute('href'))`), ['#/after-hours/report/report-7'])
+    assert.equal(await evaluate(`document.querySelector('.ah-research-topic-header-meta').textContent.includes('02 / ENTRIES')`), true)
+    assert.deepEqual(await evaluate(`[...document.querySelectorAll('.ah-research-article-row')].map(row => row.getAttribute('href'))`), ['#/after-hours/report/report-9', '#/after-hours/report/report-7'])
     assert.equal(await evaluate(`[...document.querySelectorAll('.ah-research-featured a.chroma-card, .ah-research-article-row')].every(link => link.target !== '_blank' && link.getAttribute('href').startsWith('#/after-hours/report/'))`), true)
     await evaluate(`window.scrollTo(0, 0)`)
     await screenshot('desktop-research-topic.png')
 
+    /* 新文章只在阴页阅读：无公开导航、无虚构 PDF，原文入口新窗口打开。 */
+    await evaluate(`document.querySelector('a.chroma-card[href="#/after-hours/report/report-9"]').click()`)
+    await waitFor(`location.hash === '#/after-hours/report/report-9' && document.querySelector('h1')?.textContent.includes('困惑度')`)
+    assert.equal(await evaluate(`document.querySelectorAll('section').length >= 6 && document.body.innerText.includes('0.76') && document.body.innerText.includes('2027')`), true)
+    assert.equal(await evaluate(`!!document.querySelector('.after-hours.ah-view-report .ah-report-page') && !document.querySelector('header.fixed') && getComputedStyle(document.querySelector('.after-hours')).backgroundColor === 'rgb(16, 16, 16)'`), true)
+    assert.equal(await evaluate(`document.querySelector('a[href="https://openai.com/index/perplexity-and-intelligence/"]')?.target === '_blank'`), true)
+    assert.equal(await evaluate(`document.querySelectorAll('a[download]').length`), 0)
+    assert.equal(await evaluate(`document.documentElement.scrollWidth <= window.innerWidth`), true)
+    await screenshot('desktop-report-9.png')
+    await evaluate(`document.querySelector('a[href="#/after-hours/research/industry-macro"]').click()`)
+    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 2`)
+
     /* 阴页只保留外部新增研报，从索引到详情都不挂载公开 Layout。 */
-    await evaluate(`document.querySelector('.ah-research-featured a.chroma-card').click()`)
+    await evaluate(`document.querySelector('a.chroma-card[href="#/after-hours/report/report-7"]').click()`)
     await waitFor(`location.hash === '#/after-hours/report/report-7' && document.querySelector('h1')?.textContent.includes('更多增长')`)
     assert.equal(await evaluate(`document.querySelectorAll('section').length >= 6 && document.body.innerText.includes('2026 年前八个月同比 +52%')`), true)
     assert.equal(await evaluate(`!!document.querySelector('.after-hours.ah-view-report .ah-report-page') && !document.querySelector('header.fixed') && getComputedStyle(document.querySelector('.after-hours')).backgroundColor === 'rgb(16, 16, 16)'`), true)
@@ -492,7 +557,7 @@ try {
     assert.equal(await evaluate(`document.documentElement.scrollWidth <= window.innerWidth`), true)
     await screenshot('desktop-report-7.png')
     await evaluate(`document.querySelector('a[href="#/after-hours/research/industry-macro"]').click()`)
-    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 1`)
+    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 2`)
 
     await evaluate(`(() => {
       const input = document.querySelector('#research-index-search');
@@ -505,10 +570,10 @@ try {
     assert.equal(await evaluate(`document.querySelectorAll('.ah-research-article-row').length`), 0)
     assert.equal(await evaluate(`!!document.querySelector('.ah-research-featured')`), false)
     await evaluate(`document.querySelector('.ah-research-clear').click()`)
-    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 1`)
+    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 2`)
     await evaluate(`[...document.querySelectorAll('.ah-research-tags button')].find(button => button.textContent.startsWith('AI 产业')).click()`)
-    await waitFor(`new URLSearchParams(location.hash.split('?')[1]).get('tag') === 'AI 产业' && document.querySelectorAll('.ah-research-article-row').length === 1`)
-    assert.equal(await evaluate(`document.querySelector('.ah-research-article-row').getAttribute('href')`), '#/after-hours/report/report-7')
+    await waitFor(`new URLSearchParams(location.hash.split('?')[1]).get('tag') === 'AI 产业' && document.querySelectorAll('.ah-research-article-row').length === 2`)
+    assert.deepEqual(await evaluate(`[...document.querySelectorAll('.ah-research-article-row')].map(row => row.getAttribute('href'))`), ['#/after-hours/report/report-9', '#/after-hours/report/report-7'])
 
     await send('Page.navigate', { url: `${BASE}/#/after-hours/research/industry-macro?q=${encodeURIComponent('再通胀')}&sort=oldest&page=99` })
     await waitFor(`document.querySelectorAll('.ah-research-article-row').length === 1`)
@@ -532,7 +597,7 @@ try {
     await evaluate(`document.querySelectorAll('.ah-research-topic-sidebar .line-sidebar__button')[2].click()`)
     await waitFor(`location.hash === '#/after-hours/research/cross-asset' && !!document.querySelector('.ah-research-topic-empty')`)
     await evaluate(`document.querySelectorAll('.ah-research-topic-sidebar .line-sidebar__button')[0].click()`)
-    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 1`)
+    await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 2`)
   }
 
   if (!COLLECTIONS_ONLY && !MOBILE_ONLY) {
@@ -716,11 +781,37 @@ try {
       await evaluate(`document.querySelectorAll('.ah-media-tab')[1].click()`)
       await waitFor(`document.querySelectorAll('.ah-media-single .masonry__card').length === 1`)
     } else if (id === 'tools') {
-      await evaluate(`document.querySelectorAll('.folder-stage')[1].click()`)
-      await waitFor(`document.querySelectorAll('.folder-root')[1].hasAttribute('data-open')`)
-      await evaluate(`document.querySelectorAll('.ah-tool-tabs button')[2].click()`)
-      await waitFor(`document.querySelector('.ah-tool-links').textContent.includes('JODI Oil')`)
+      assert.equal(await evaluate(`document.querySelectorAll('.folder-stage').length`), 4)
+      assert.equal(await evaluate(`!!document.querySelector('.ah-tool-overlay')`), false)
+      await evaluate(`(() => { const trigger = document.querySelectorAll('.folder-stage')[1]; trigger.focus(); trigger.click() })()`)
+      await waitFor(`document.querySelector('.ah-tool-overlay [role="dialog"][aria-modal="true"]') && document.querySelector('#ah-tool-active-title')?.textContent === '房地产与利率'`)
+      await waitFor(`document.activeElement === document.querySelector('.ah-tool-directory') && document.body.style.overflow === 'hidden'`)
+      assert.equal(await evaluate(`!!document.querySelector('.ah-tool-tabs, .ah-tool-sidebar')`), false)
       assert.equal(await evaluate(`document.querySelectorAll('.ah-tool-links > a').length`), 7)
+      assert.equal(await evaluate(`getComputedStyle(document.querySelector('#ah-tool-search-input')).fontSize`), '16px')
+      await sleep(350)
+      assert.equal(await evaluate(`(() => { const rect = document.querySelector('.ah-tool-directory').getBoundingClientRect(); return Math.abs(rect.width - 390) <= 1 && Math.abs(rect.height - window.innerHeight) <= 1 })()`), true)
+      await evaluate(`document.querySelector('.ah-tool-close').click()`)
+      await waitFor(`!document.querySelector('.ah-tool-overlay') && document.activeElement === document.querySelectorAll('.folder-stage')[1]`)
+      await evaluate(`(() => { const trigger = document.querySelectorAll('.folder-stage')[2]; trigger.focus(); trigger.click() })()`)
+      await waitFor(`document.querySelector('#ah-tool-active-title')?.textContent === '能源与商品' && document.querySelector('.ah-tool-links').textContent.includes('JODI Oil')`)
+      assert.equal(await evaluate(`document.querySelectorAll('.ah-tool-links > a').length`), 7)
+      await evaluate(`document.querySelector('.ah-tool-close').click()`)
+      await waitFor(`!document.querySelector('.ah-tool-overlay') && document.activeElement === document.querySelectorAll('.folder-stage')[2]`)
+      await evaluate(`(() => { const trigger = document.querySelectorAll('.folder-stage')[3]; trigger.focus(); trigger.click() })()`)
+      await waitFor(`document.querySelector('#ah-tool-active-title')?.textContent === '投行与机构研究' && document.querySelectorAll('.ah-tool-links > a').length === 16`)
+      const researchLinks = await evaluate(`[...document.querySelectorAll('.ah-tool-links > a')].map(link => ({ title: link.querySelector('strong').textContent, institution: link.querySelector('small').textContent, href: link.href, target: link.target, rel: link.rel }))`)
+      assert.equal(researchLinks.length, 16)
+      assert.equal(researchLinks[0].title, '高盛研究报告')
+      assert.equal(researchLinks[0].institution, 'Goldman Sachs')
+      assert.equal(researchLinks[0].href, 'https://www.goldmansachs.com/insights/reports')
+      assert.equal(researchLinks.at(-1).title, '富国银行投资研究')
+      assert.equal(researchLinks.at(-1).institution, 'Wells Fargo Investment Institute')
+      assert.equal(researchLinks.every(link => link.href.startsWith('https://') && link.target === '_blank' && link.rel.includes('noreferrer')), true)
+      assert.equal(await evaluate(`document.documentElement.scrollWidth <= window.innerWidth`), true)
+      await screenshot('mobile-tools-overlay.png')
+      await evaluate(`document.querySelector('.ah-tool-close').click()`)
+      await waitFor(`!document.querySelector('.ah-tool-overlay') && document.body.style.overflow !== 'hidden' && document.activeElement === document.querySelectorAll('.folder-stage')[3]`)
     } else if (id === 'dashboards') {
       await waitFor(`document.querySelector('.ah-market-status')?.classList.contains('is-ready') || document.querySelector('.ah-market-status')?.classList.contains('is-error')`)
       assert.equal(await evaluate(`document.querySelectorAll('.magic-bento__card').length`), 5)
@@ -739,7 +830,7 @@ try {
     assert.equal(await evaluate(`window.innerWidth === 390 && document.documentElement.scrollWidth <= window.innerWidth`), true)
     const captureTarget = {
       media: `document.querySelector('.ah-media-single .masonry__card')`,
-      tools: `document.querySelector('.ah-tool-directory')`,
+      tools: `document.querySelector('.ah-collection-interactive--tools')`,
       dashboards: `document.querySelectorAll('.magic-bento__card')[1]`,
       conversations: `document.querySelectorAll('.animated-list__item')[1]`,
     }[id] ?? `document.querySelector('.ah-collection-interactive')`
@@ -754,20 +845,29 @@ try {
 
   console.log('CHECK mobile research topic')
   await send('Page.navigate', { url: `${BASE}/#/after-hours/research/industry-macro` })
-  await waitFor(`document.querySelectorAll('.ah-research-article-row').length === 1`)
+  await waitFor(`document.querySelectorAll('.ah-research-article-row').length === 2`)
   await sleep(500)
-  assert.equal(await evaluate(`document.querySelectorAll('.ah-research-featured .chroma-card').length`), 1)
+  assert.equal(await evaluate(`document.querySelectorAll('.ah-research-featured .chroma-card').length`), 2)
   await waitFor(`(() => {
     const grid = document.querySelector('.ah-research-featured .chroma-grid');
-    const card = document.querySelector('.ah-research-featured .chroma-card');
-    const image = card.querySelector('.chroma-mono');
-    return getComputedStyle(grid).opacity === '1' && card.getBoundingClientRect().height > 200 && card.querySelector('.chroma-title').getBoundingClientRect().height > 20 && image.complete && image.naturalWidth > 0;
+    const cards = [...document.querySelectorAll('.ah-research-featured .chroma-card')];
+    return getComputedStyle(grid).opacity === '1' && cards.length === 2 && cards.every(card => {
+      const image = card.querySelector('.chroma-mono');
+      return card.getBoundingClientRect().height > 200 && card.querySelector('.chroma-title').getBoundingClientRect().height > 20 && image.complete && image.naturalWidth > 0;
+    });
   })()`)
   assert.equal(await evaluate(`getComputedStyle(document.querySelector('.ah-research-topic-mobile-nav')).display`), 'grid')
   assert.equal(await evaluate(`getComputedStyle(document.querySelector('.ah-research-topic-sidebar')).display`), 'none')
   assert.equal(await evaluate(`window.innerWidth === 390 && document.documentElement.scrollWidth <= window.innerWidth`), true)
   await evaluate(`window.scrollTo(0, 0)`)
   await screenshot('mobile-research-topic.png')
+  await evaluate(`document.querySelector('a.chroma-card[href="#/after-hours/report/report-9"]').click()`)
+  await waitFor(`location.hash === '#/after-hours/report/report-9' && document.querySelector('h1')?.textContent.includes('困惑度')`)
+  assert.equal(await evaluate(`document.body.innerText.includes('0.76') && document.body.innerText.includes('2027') && !document.querySelector('header.fixed') && document.querySelectorAll('a[download]').length === 0`), true)
+  assert.equal(await evaluate(`document.documentElement.scrollWidth <= window.innerWidth`), true)
+  await screenshot('mobile-report-9.png')
+  await evaluate(`document.querySelector('a[href="#/after-hours/research/industry-macro"]').click()`)
+  await waitFor(`location.hash === '#/after-hours/research/industry-macro' && document.querySelectorAll('.ah-research-article-row').length === 2`)
   await evaluate(`(() => {
     const select = document.querySelector('#research-topic-select');
     const setter = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set;
