@@ -5,6 +5,15 @@
 
 ---
 
+## 2026-11-29 · W48 证据入账：消化批 + 地图 2 节点 + 12 项裁决落账 + WATCH_DATES 2 锚新增 / 1 锚回填
+
+**Decision**：`now.ts` +4 Observation（黄仁勋复职与治理折价换名「+31.48% / +9,520 亿纪录与两天吐回、折价从人事换名合规」/ 国常会盘中明牌与政策底三档「国家队首次进新闻稿、沪指 +3.73%、三档分级入附录候选」/ 双层出清「仓位出清了信用还没有、Burry 25% 现金、两融 2.16 万亿 vs CDS 新高」/ 双轨定价「三连下调 vs 高端仍紧、按规格分层读数」）+ 2 条目注记（管制「租给谁」并 political-regulatory-switch / 黎曼拆两条命题 + Rust 迁移并 agent-sandbox-cpu-cost）+ 头注释更新；WATCH_DATES +2 锚（2026.12.01 黄仁勋参议院听证「预计」/ 2026.12.01 MSCI 纳入 Anthropic「预计、素材仅预期侧」）+ 2026.12.15 Anthropic 解禁锚 note 回填约 3 亿股口径；`map.ts` 2 节点 observation 补证据（dram 双轨定价 / cloud AI 债务危机升正式 + 信用密集定价周，valuation 全部维持不动）；`thesis.ts` 3 命题各 +1 evidence（compute 黄仁勋复职与 AI 债务危机升正式 / memory-cycle 双轨定价 / ai-app 黎曼拆命题与验证器升方法层，probability 全部不动）；`journal.ts` 新增 2026.11.29 条目（入库消化批 + 裁决 12 项 + 双周三层判定顺延 + WATCH_DATES 运维）；context-history 新增 `ctx-20261129` + initial 快照 re-baseline（78 → 82 条）。
+**Why**：48 周消化批（34 篇 + 总纲 v26 九组）经网站更新裁决清单逐项裁决——研究层 12 项（AI 债务危机升正式 L4-C10 且政治-监管开关附挂不并入 / M-09·M-10·M-08 打包落账 / Anthropic 字段维持终裁 + 加息环拆两命题 / 黄金框架不修订 + 三层校核固化 / 双层出清挂信用侧不独立升 L4 / 政策底三档入附录候选 / 验证器升 L3 / 黎曼拆两条命题 / 三档利润口径回填 + 版本差并列 / 12-09 双事件分两行 / v26 错配标注台账 5 处 / 瑞银 3,900 亿同值异主体待核）全部按建议采纳，Ledger 零变更（验证不是变化）；双周三层判定顺延 W49（缺 W46/W47 输入、宁可缓入）。
+**Impact**：Observation 78 → 82 条；WATCH_DATES 17 → 19 锚（新增 2、均标「预计」并附来源口径；12-15 既有锚 note 回填）；check 503/0、build ✓（489/0 基线之上新增 14 项数据断言，含 §33 内部编号扫描——本批公共文本编号已按 E-01 出清）；Commit 见 git log。
+**Not Changed**：ledger.ts（本周零 conviction 变更，请确认）/ map 节点 valuation 与 state / 全部命题 probability / essays.ts（Essay 候选 ×2 缓议）/ Report 页（#5 等 12-16 美光 FQ1 锚到点一并 review）/ framework.ts·method.ts（LOCKED）/ Cycle.tsx·cycle.ts（工作区本人未提交改动，非本批引入、不随本批提交）。
+
+---
+
 ## 2026-11-22 · W47 证据入账：消化批 + 地图 3 节点 + 11 项裁决落账 + WATCH_DATES 6 锚核销 / 6 锚新增
 
 **Decision**：`now.ts` +2 Observation（治理三级递进「超预期定价需求、暴跌定价信用：英伟达 11-17 全面超预期、11-20 SEC 会计调查 −14.01%、11-22 州刑事调查」/ 五资产同跌与加息环自限「11-20 全亚太暴跌、VIX 触 40、黄金连破四关、11-21 交易员不再完全定价 12 月加息」）+ 4 条目注记（Anthropic 终裁 83 美元/9.8 亿股/813.4 亿/首日 97.17/次日 88.91、旧 904 亿并列标时点 / 腾讯 capex 见顶第四版挂 42 周双坐标不新增编号 / 存储涨崩并存 + 价格条款三档并 46 周双轴 / 黄金失效项成组、判定窗口 12-09 FOMC）+ 头注释更新；WATCH_DATES 6 锚到点核销注记（11-16 华为 / 11-16 沃什 / 11-17 英伟达 / 11-18 Anthropic / 11-19 三方会晤部分落地 / 11-20 LPR）+ 12-09 FOMC 锚补自限段验证点 + 新增 6 锚（2026.11.23 首批主动 ETF 上市 / 2026.11.24 华为 Mate X8 定档 / 2026.11.30 融资保证金 80% / 2026.12.06 纳斯达克 23/5 / 2026.12.07 恒生科技扩容生效 / 2026.12.15 Anthropic 解禁「预计」）；`map.ts` 3 节点 observation 补证据（gpu / cloud / dram，valuation 全部维持不动）；`thesis.ts` 2 命题各 +1 evidence（compute 信用侧量化与治理三级 / memory-cycle 涨崩并存与价格条款三档，probability 全部不动）；`journal.ts` 新增 2026.11.22 条目（入库消化批 + 裁决 11 项 + 双周三层判定 + WATCH_DATES 运维）；context-history 新增 `ctx-20261122` + initial 快照 re-baseline（76 → 78 条）。
