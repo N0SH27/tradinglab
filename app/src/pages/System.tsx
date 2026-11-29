@@ -165,6 +165,20 @@ export default function System() {
             </div>
           ))}
         </div>
+        <div className="mt-16 max-w-4xl">
+          <Label className="block mb-2">{TAPE_SIGNALS.capitalStructure.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl mb-4">{TAPE_SIGNALS.capitalStructure.title}</h3>
+          <p className="text-base leading-loose ink-2">{TAPE_SIGNALS.capitalStructure.note}</p>
+        </div>
+        <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mt-10">
+          {TAPE_SIGNALS.capitalStructure.items.map((item) => (
+            <div key={item.name} className="bg-paper p-6 md:p-8">
+              <Label className="block mb-4">{item.question}</Label>
+              <h4 className="font-serif-sc font-bold text-xl mb-4">{item.name}</h4>
+              <p className="text-sm leading-loose ink-2">{item.reading}</p>
+            </div>
+          ))}
+        </div>
       </section>
 
       {/* ── Ⅵ · 触发器规格与预案 ────────────── */}
