@@ -5,6 +5,42 @@
 
 ---
 
+## 2026-11-30 · 首批作品发布：Essay ×2 + Report #7 / #8
+
+**Decision**：文集新增《关键人物风险：当治理进入估值》（012）与《数字的三重身份》（011），并分别追加 append-only 初始版本；两篇显式配置开放叙事／编号研究两种呈现。公开研报新增 Report #7《AI 债务危机：从资本开支到信用定价》与 Report #8《物理 AI：从硬件量产到泛化闭环》，使用语义化页面组件、独立路由与 Research 索引，版本均为 v1.0.0。
+**Why**：把既有口径纪律、关键人物事件链、AI 融资结构与物理 AI 有效数据框架沉淀为完整作品。#7 专责融资结构、现金转化与信用传导，与 #6 的资产单位经济学分工；#8 分开硬件可制造、单场景可用、跨场景迁移与规模化自改进，不以出货量替代泛化和商业验证。
+**Impact**：ESSAYS 9 → 11 篇，ESSAY_VERSIONS 9 → 11 条，公开 REPORTS 6 → 8 份；新增 `#/essays/key-person-risk`、`#/essays/number-three-identities`、`#/research/report-7`、`#/research/report-8` 四个内容落点。报告不设单一外部来源，因为它们是基于站内多批已消化材料形成的原创研究，而非外部报告导读。
+**Not Changed**：NOW、THESES、LEDGER、Journal、Map `state` / `valuation`、产业 `stage` 与 Context History 均不因作品发布改变；首页研报推荐、隐藏研究区、既有报告与文章历史保持不动。未新增市场位置判定、外部独立核验声明、依赖或交易建议，同日其他未提交修改原样保留，未 commit、未 push。
+
+---
+
+## 2026-11-30 · 评分与报告审计：Map 概率归一 + 双命题复审 + Report ×5 口径升级
+
+**Decision**：`IndustryMap.tsx` 关联命题概率改由 `deriveCurrentBelief(t, LEDGER)` 派生，消除直读 `t.probability` 的遗留旁路；`ledger.ts` 新增 `rev-memory-cycle-20261130`（68 → 68，confirm）与 `rev-optical-module-20261130`（60 → 60，confirm）；`thesis.ts` 两命题更新至 2026.11.30，存储正式证伪条件澄清为持续、同步、广泛上调且盈利与估值重新同向，光模块将 FCC 政策事件与估值压缩机制分轨；`journal.ts` 同日追加两条复审叙事及命题链接。Report #1 / #2 / #3 / #5 / #6 分别升级至 v1.1.4 / v1.1.3 / v1.1.3 / v1.0.2 / v1.0.1，正文、页头与修订记录同步；Home #1 / #5 / #6 卡片同步交叉验证、2027Q1 分产品实价与早期样本／融资回款口径。
+**Why**：把既有证据转化为可复核的观察条件，而不是借复审改分：Report #1 补信用、治理、订单—融资—回款与系统有效算力；#2 区分盈利上修和估值下修、高低端定价双轨；#3 分海外／中国机制及总装机、区域接入、货币化三层；#5 拆分产品 ASP、合约条款与估值压缩；#6 将 13.1 个月标为早期单一样本，并补信用市场、预付款、现金转化链与利用率分层。旧证伪文本和既有版本历史保留，以新增澄清和 Revision 记录演进。
+**Impact**：`npm run check` 523/523 通过，`npm run build` 通过，`git diff --check` 通过。内置浏览器逐项核验首页三卡片、研究目录、五份报告、Map 光模块／HBM 节点、Thesis 列表与两详情、Journal Q4 卷宗；Map 实显 60%／68%，两条复审及链接可见，捕获请求无 404、未收集到运行时错误。另以无头 Chrome 1440×1100 截图复核 10 个相关页面，未见新增布局异常；临时服务与验证文件均已清理。未 commit、未 push。
+**Not Changed**：全部命题概率、Map `state` / `valuation`、产业 `stage`、既有路由和 Report #4（v0.2）均未改变；未新增市场位置判定，未改写 Ledger 历史，Journal 不承担 conviction；同日其他既有未提交修改原样保留。
+
+---
+
+## 2026-11-30 · 十三份周期与量化材料消化：位置 × 逻辑 + 反馈分层 + 策略适配
+
+**Decision**：`cycle.ts` 与 Cycle 页新增 `CYCLE_DYNAMICS`，固化预期—行为—价格—再预期反馈环、暂定／确认／透支／回溯改判、多尺度嵌套、新旧重叠、载体迁移与末段四项检查；`method.ts` 与 Method 页新增 `METHOD_ATTRIBUTION`，分开事实、市场解释、传导链与价格反馈，补持币／持筹代理边界、注意力校正、参与者异质性与官方规则核验；`system.ts` 与 System 页新增 `SYSTEM_ADAPTATION`，分开早期试错与确认跟随的风险预算，补环境失配暂停、成本锚复核、规则核验和运气／认知／执行分账；`wuwei.ts` 补暂停约束。
+**Why**：完整消化周期论一至九、量化两期、股市底层逻辑与养家心法解读，只迁移可复用的研究顺序、反馈框架与执行纪律，不把材料中的行情判断、主体动机或收益话术写成网站事实。
+**Impact**：更新 4 个内容域与 3 个既有页面，保留路由、组件体系与纸墨视觉；同步清理价格／情绪、固定天数、固定仓位、固定阈值等绝对化或机械化表述，统一改为待检验关系、个人参数或预案结构示例。
+**Not Changed**：NOW、THESES、LEDGER、Map `state` / `valuation`、产业 `stage` 与 Context History 全部不变；没有新路由、新实体、新依赖、市场位置判定或收益承诺；同日既有未提交改动原样保留，未 commit、未 push。
+
+---
+
+## 2026-11-30 · 七份框架材料消化：制度坐标 + 异象标准 + 周期双情景 + 行为约束 + 地图 4 节点
+
+**Decision**：`framework.ts` 与 Framework 页新增「制度与产业坐标」，把时代制度、资源禀赋、有效市场与有为政府接入研究总图；`method.ts` 与 Method 页新增「异象研究标准」，固化机制、样本外、成本、稳健与衰减五道检验；`cycle.ts` 与 Cycle 页新增成长行业顶部五坐标、正常状态／尾部风险双情景及共识边界，并扩充 AIDC、储能、AI for Science 结构观察；`system.ts` 补尾部风险隔离、模糊区间仓位折让、事前承诺与单偏差纠偏；`wuwei.ts` 补损失厌恶、处置效应、过度自信、可得性与规则化纠偏；`map.ts` 仅更新 gpu / idc / power / operator 四节点 observation；context-history 追加 `ctx-20261130-2`。
+**Why**：消化有为政府与有效市场、行为金融、AIDC、算力系统效率、储能场景、科技股周期及 AI for Science 七份材料，把可复用思考框架写回既有栏目，而不是另建知识库或只做更新清单。
+**Impact**：修改 9 个内容／页面文件并追加 1 条 Context History；`npm run check` 512/512 通过，`npm run build` 通过，`git diff --check` 通过。未 commit、未 push。
+**Not Changed**：NOW / THESES / LEDGER 零变更；产业七阶段、Map `state` / `valuation`、命题概率、导航、路由与视觉系统全部不动；同日既有 `ctx-20261130` 与其他未提交修改原样保留。
+
+---
+
 ## 2026-11-29 · W48 证据入账：消化批 + 地图 2 节点 + 12 项裁决落账 + WATCH_DATES 2 锚新增 / 1 锚回填
 
 **Decision**：`now.ts` +4 Observation（黄仁勋复职与治理折价换名「+31.48% / +9,520 亿纪录与两天吐回、折价从人事换名合规」/ 国常会盘中明牌与政策底三档「国家队首次进新闻稿、沪指 +3.73%、三档分级入附录候选」/ 双层出清「仓位出清了信用还没有、Burry 25% 现金、两融 2.16 万亿 vs CDS 新高」/ 双轨定价「三连下调 vs 高端仍紧、按规格分层读数」）+ 2 条目注记（管制「租给谁」并 political-regulatory-switch / 黎曼拆两条命题 + Rust 迁移并 agent-sandbox-cpu-cost）+ 头注释更新；WATCH_DATES +2 锚（2026.12.01 黄仁勋参议院听证「预计」/ 2026.12.01 MSCI 纳入 Anthropic「预计、素材仅预期侧」）+ 2026.12.15 Anthropic 解禁锚 note 回填约 3 亿股口径；`map.ts` 2 节点 observation 补证据（dram 双轨定价 / cloud AI 债务危机升正式 + 信用密集定价周，valuation 全部维持不动）；`thesis.ts` 3 命题各 +1 evidence（compute 黄仁勋复职与 AI 债务危机升正式 / memory-cycle 双轨定价 / ai-app 黎曼拆命题与验证器升方法层，probability 全部不动）；`journal.ts` 新增 2026.11.29 条目（入库消化批 + 裁决 12 项 + 双周三层判定顺延 + WATCH_DATES 运维）；context-history 新增 `ctx-20261129` + initial 快照 re-baseline（78 → 82 条）。

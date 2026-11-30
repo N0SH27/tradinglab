@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { INDUSTRY_MAP, MAP_EDGES, MAP_ESSAY, MAP_ERA, THESES, type MapNode } from '../data/content'
+import { INDUSTRY_MAP, LEDGER, MAP_EDGES, MAP_ESSAY, MAP_ERA, THESES, type MapNode } from '../data/content'
+import { deriveCurrentBelief } from '../data/ledger'
 import { Label, PageHead, PolarityTag } from '../components/Bits'
 
 const NODE_R: Record<number, number> = { 3: 4.6, 2: 3.4, 1: 2.5 }
@@ -237,7 +238,7 @@ function NodeDetail({ node, linkedNodes }: { node: MapNode; linkedNodes: MapNode
                   <span className="text-sm ink-2 group-hover:opacity-70 transition-opacity">
                     {t.no} · {t.title}
                   </span>
-                  <span className="font-mono-num tnum text-xs ink-3 shrink-0">{t.probability}%</span>
+                  <span className="font-mono-num tnum text-xs ink-3 shrink-0">{deriveCurrentBelief(t, LEDGER)}%</span>
                 </a>
               )
             })}

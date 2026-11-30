@@ -1,8 +1,8 @@
 import { PageHead } from '../../components/Bits'
 import { useRevealRoot } from '../../hooks/useReveal'
 
-/* ── 研报索引（RC-4 选项 b）：三份固定内容报告页的导航落点 ─────────────
- * 不是 Research Center：无筛选、无分类侧栏、无搜索——内容规模的函数，等 ≥6 份再议。 */
+/* ── 研报索引：固定内容报告页的导航落点 ─────────────────────
+ * 保持直接索引，不在内容规模尚未要求时引入筛选、分类侧栏与搜索。 */
 
 const REPORTS = [
   {
@@ -10,21 +10,21 @@ const REPORTS = [
     no: 'REPORT #1',
     title: '中国 AI 算力基础设施产业链研究',
     meta: 'INDUSTRY · 2026.08 · RESEARCH',
-    review: 'v1.1.2',
+    review: 'v1.1.4',
   },
   {
     href: '#/research/report-2',
     no: 'REPORT #2',
     title: '存储周期：价格上涨失效的周期解剖',
     meta: 'INDUSTRY · 2026.08 · RESEARCH',
-    review: 'v1.1.2',
+    review: 'v1.1.3',
   },
   {
     href: '#/research/report-3',
     no: 'REPORT #3',
     title: '电力约束：从判断到可跟踪结构',
     meta: 'INDUSTRY · 2026.08 · RESEARCH',
-    review: 'v1.1.2',
+    review: 'v1.1.3',
   },
   {
     href: '#/research/report-4',
@@ -38,13 +38,27 @@ const REPORTS = [
     no: 'REPORT #5',
     title: '存储：紧缺与斜率的分离',
     meta: 'INDUSTRY · 2026.09 · RESEARCH',
-    review: 'v1.0.0',
+    review: 'v1.0.2',
   },
   {
     href: '#/research/report-6',
     no: 'REPORT #6',
     title: '算力租赁的单位经济学',
     meta: 'INDUSTRY · 2026.09 · RESEARCH',
+    review: 'v1.0.1',
+  },
+  {
+    href: '#/research/report-7',
+    no: 'REPORT #7',
+    title: 'AI 债务危机：从资本开支到信用定价',
+    meta: 'CREDIT · 2026.11 · RESEARCH',
+    review: 'v1.0.0',
+  },
+  {
+    href: '#/research/report-8',
+    no: 'REPORT #8',
+    title: '物理 AI：从硬件量产到泛化闭环',
+    meta: 'INDUSTRY · 2026.11 · RESEARCH',
     review: 'v1.0.0',
   },
 ]

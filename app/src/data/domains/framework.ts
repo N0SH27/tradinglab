@@ -17,6 +17,19 @@ export const FRAMEWORK_CHAIN = [
   { key: 'REVISION', zh: '修正', desc: '只有经过研究与判断，才允许修改信念与方法。然后，更好地观察。', href: '#/journal', hrefLabel: '修正记录' },
 ]
 
+export const FRAMEWORK_CONTEXT = {
+  title: '制度与产业坐标',
+  en: 'INSTITUTIONS × INDUSTRY',
+  note: '研究企业之前，先定位它所处的制度、资源与产业结构。政策可以改变变化的斜率，但不能替代商业验证。',
+  items: [
+    { name: '时代与制度', en: 'REGIME', reading: '技术革命、宏观制度、监管与市场机制共同决定什么行为被鼓励、什么成本由谁承担。先识别制度约束和激励，再讨论公司选择。' },
+    { name: '禀赋与比较优势', en: 'ENDOWMENT', reading: '劳动力、资本、能源、土地、数据、工程能力与产业集群构成起点。比较优势会随技术、价格和积累变化，不能把昨天的优势当成永久护城河。' },
+    { name: '有效市场', en: 'PRICE SIGNAL', reading: '价格与竞争帮助分散的信息被发现，让要素流向更高回报的用途。有效不是完美，而是研究政策与企业效率时必须保留的基准。' },
+    { name: '有为政府', en: 'PUBLIC ACTION', reading: '基础设施、外部性与协调失灵可能需要公共行动；边界由财政能力、执行成本与退出机制共同限定。成效看配置效率，不看投资规模本身。' },
+  ],
+  rule: '政策支持 ≠ 企业利润 ≠ 股东回报。三者依次需要竞争格局、商业模式、估值与治理验证；政策保护也可能削弱价格信号与退出机制。',
+}
+
 export const FRAMEWORK_LOOPS = [
   {
     name: '研究循环', en: 'RESEARCH LOOP v1.0', tempo: '慢回路 · 信念如何形成与修正',

@@ -30,6 +30,8 @@ const Report3 = lazy(() => import('./pages/research/Report3'))
 const Report4 = lazy(() => import('./pages/research/Report4'))
 const Report5 = lazy(() => import('./pages/research/Report5'))
 const Report6 = lazy(() => import('./pages/research/Report6'))
+const ReportAICredit = lazy(() => import('./pages/research/ReportAICredit'))
+const ReportPhysicalAI = lazy(() => import('./pages/research/ReportPhysicalAI'))
 const HiddenPage = lazy(() => import('./pages/HiddenPage'))
 
 function route(path: string): React.ReactNode {
@@ -44,6 +46,8 @@ function route(path: string): React.ReactNode {
   if (path.startsWith('/research/report-4')) return <Report4 />
   if (path.startsWith('/research/report-5')) return <Report5 />
   if (path.startsWith('/research/report-6')) return <Report6 />
+  if (path.startsWith('/research/report-7')) return <ReportAICredit />
+  if (path.startsWith('/research/report-8')) return <ReportPhysicalAI />
   switch (path) {
     case '/manifesto': return <Manifesto />
     case '/system': return <System />

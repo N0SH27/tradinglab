@@ -2,7 +2,8 @@ import { useState } from 'react'
 import {
   CYCLE_STAGES, CYCLE_INDUSTRIES, CYCLE_NOTE,
   TRADING_CYCLE, EXPECTATION_REALITY, CYCLE_REVIEW,
-  CYCLE_RESONANCE, THEME_LIFECYCLE, THEME_LEVELS, FACE_WEIGHTS,
+  CYCLE_RESONANCE, CYCLE_VERIFICATION, STRUCTURAL_WATCH, CYCLE_DYNAMICS,
+  THEME_LIFECYCLE, THEME_LEVELS, FACE_WEIGHTS,
 } from '../data/content'
 import { Label, PageHead, SectionHead, Taiji } from '../components/Bits'
 
@@ -106,6 +107,62 @@ export default function Cycle() {
         <div className="mt-6">
           <p className="max-w-5xl text-sm leading-loose ink-2">{TRADING_CYCLE.boundary}</p>
         </div>
+
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{CYCLE_DYNAMICS.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{CYCLE_DYNAMICS.title}</h3>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{CYCLE_DYNAMICS.note}</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {CYCLE_DYNAMICS.feedback.map((item, i) => (
+              <article key={item.name} className="bg-paper p-5 md:p-6">
+                <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')}</span>
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-xs leading-relaxed ink-2">{item.desc}</p>
+              </article>
+            ))}
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {CYCLE_DYNAMICS.states.map((item) => (
+              <article key={item.name} className="bg-paper p-5 md:p-6">
+                <Label className="block mb-4">{item.tag}</Label>
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-sm leading-loose ink-2 mb-5">{item.reading}</p>
+                <p className="pt-4 hairline-t text-xs leading-relaxed ink-3">{item.check}</p>
+              </article>
+            ))}
+          </div>
+          <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {CYCLE_DYNAMICS.structures.map((item) => (
+              <article key={item.name} className="bg-paper p-6 md:p-8">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-sm leading-loose ink-2">{item.reading}</p>
+              </article>
+            ))}
+          </div>
+          <ol className="grid md:grid-cols-2 gap-x-10 mt-8">
+            {CYCLE_DYNAMICS.lateChecks.map((check, i) => (
+              <li key={check} className="flex gap-4 items-baseline hairline-t py-4 text-sm leading-relaxed ink-2">
+                <span className="font-mono-num tnum text-xs ink-3 shrink-0">{String(i + 1).padStart(2, '0')}</span>
+                <span>{check}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">FIVE COORDINATES · NOT A DATE</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{TRADING_CYCLE.maturity.title}</h3>
+          <p className="max-w-4xl text-sm leading-loose ink-3 mb-8">{TRADING_CYCLE.maturity.note}</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {TRADING_CYCLE.maturity.items.map((item) => (
+              <article key={item.name} className="bg-paper p-5 md:p-6">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{item.question}</p>
+                <p className="text-xs leading-relaxed ink-2">{item.reading}</p>
+              </article>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* ── 预期 × 现实 ────────────────────── */}
@@ -188,9 +245,62 @@ export default function Cycle() {
         </p>
       </section>
 
+      {/* ── 从产业事实到交易确认 ────────────── */}
+      <section className="pb-20 md:pb-28">
+        <SectionHead no="Ⅳ" zh={CYCLE_VERIFICATION.title} en={CYCLE_VERIFICATION.en} note="每一级只回答自己能够回答的问题" />
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mb-10 md:mb-14 items-start">
+          <p className="lg:col-span-5 font-serif-sc font-black text-2xl md:text-4xl leading-snug tracking-tight">
+            {CYCLE_VERIFICATION.core}
+          </p>
+          <p className="lg:col-span-7 text-sm md:text-base leading-loose ink-2">{CYCLE_VERIFICATION.note}</p>
+        </div>
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-8">
+          {CYCLE_VERIFICATION.steps.map((s, i) => (
+            <article key={s.en} className="bg-paper p-6 md:p-8">
+              <div className="flex items-baseline justify-between gap-4 hairline-b pb-4 mb-5">
+                <h3 className="font-serif-sc font-bold text-xl">{s.name}</h3>
+                <Label>{String(i + 1).padStart(2, '0')} · {s.en}</Label>
+              </div>
+              <div className="space-y-4">
+                <p className="text-sm leading-loose ink-2"><span className="font-medium ink">能证明：</span>{s.proves}</p>
+                <p className="text-sm leading-loose ink-2"><span className="font-medium ink">不能证明：</span>{s.notProves}</p>
+                <p className="pt-4 hairline-t text-xs leading-relaxed ink-3">下一验证锚：{s.next}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="mb-14 md:mb-20">
+          <Label className="block mb-4">订单质量 · 六项必查</Label>
+          <ol className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8">
+            {CYCLE_VERIFICATION.orderChecks.map((check, i) => (
+              <li key={check} className="flex gap-4 items-baseline hairline-t py-4 text-sm leading-relaxed ink-2">
+                <span className="font-mono-num tnum text-xs ink-3 shrink-0">{String(i + 1).padStart(2, '0')}</span>
+                <span>{check}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div className="hairline-t pt-12 md:pt-16">
+          <Label className="block mb-3">{STRUCTURAL_WATCH.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{STRUCTURAL_WATCH.title}</h3>
+          <p className="max-w-4xl text-sm leading-loose ink-3 mb-8">{STRUCTURAL_WATCH.note}</p>
+          <div className="grid lg:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {STRUCTURAL_WATCH.items.map((item) => (
+              <article key={item.name} className="bg-paper p-6 md:p-8">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{item.question}</p>
+                <p className="text-sm leading-loose ink-2 mb-6">{item.reading}</p>
+                <p className="pt-4 hairline-t text-xs leading-relaxed ink-3">{item.anchors}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ── 三层共振与复盘 ──────────────────── */}
       <section className="pb-20 md:pb-28">
-        <SectionHead no="Ⅳ" zh="三层共振" en="TRIPLE RESONANCE" note="先大盘，后板块，再个股；必须 ≥2 层共振，禁止 3 层逆向" />
+        <SectionHead no="Ⅴ" zh="三层共振" en="TRIPLE RESONANCE" note="先大盘，后板块，再个股；必须 ≥2 层共振，禁止 3 层逆向" />
         <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-14 md:mb-20">
           {CYCLE_RESONANCE.map((r, i) => (
             <div key={r.level} className="bg-paper p-6 md:p-10">
@@ -203,6 +313,18 @@ export default function Cycle() {
 
         <div className="max-w-5xl">
           <h3 className="font-serif-sc font-bold text-xl md:text-2xl leading-snug mb-10">{CYCLE_REVIEW.title}</h3>
+          <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-6">
+            {CYCLE_REVIEW.scenarios.map((scenario) => (
+              <article key={scenario.en} className="bg-paper p-6 md:p-8">
+                <Label className="block mb-4">{scenario.en}</Label>
+                <h4 className="font-serif-sc font-bold text-2xl mb-3">{scenario.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{scenario.question}</p>
+                <p className="text-sm leading-loose ink-2 mb-5">{scenario.reading}</p>
+                <p className="pt-4 hairline-t text-xs leading-relaxed ink-3">{scenario.action}</p>
+              </article>
+            ))}
+          </div>
+          <p className="text-sm leading-loose ink-3 mb-12">{CYCLE_REVIEW.scenarioNote}</p>
           <ol className="grid md:grid-cols-2 gap-x-10">
             {CYCLE_REVIEW.checks.map((c, i) => (
               <li key={i} className="flex gap-5 items-baseline hairline-t py-5">
@@ -217,7 +339,7 @@ export default function Cycle() {
 
       {/* ── 题材生命周期 ──────────────────── */}
       <section className="pb-20 md:pb-28">
-        <SectionHead no="Ⅴ" zh="题材的生命" en="LIFECYCLE OF A THEME" note="在启动点抓住机会，在退潮期规避风险" />
+        <SectionHead no="Ⅵ" zh="题材的生命" en="LIFECYCLE OF A THEME" note="在启动点抓住机会，在退潮期规避风险" />
         <div className="grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7">
             <div className="border border-[rgb(var(--line))]">
@@ -252,7 +374,7 @@ export default function Cycle() {
 
       {/* ── 四面权重 ─────────────────────── */}
       <section className="pb-8">
-        <SectionHead no="Ⅵ" zh="四面权重" en="FOUR FACES, WEIGHTED" note="按市场状态分配四面的权重" />
+        <SectionHead no="Ⅶ" zh="四面权重" en="FOUR FACES, WEIGHTED" note="按市场状态分配四面的权重" />
         <div className="border border-[rgb(var(--line))] overflow-x-auto">
           <div className="min-w-[640px]">
             <div className="grid grid-cols-5 hairline-b">
@@ -277,8 +399,8 @@ export default function Cycle() {
           </div>
         </div>
         <p className="mt-6 text-sm leading-loose ink-2 max-w-3xl">
-          墨色加粗为该市场状态下权重最高的一面。趋势市里技术面的权重最高，熊市反弹里情绪面占一半——
-          在不同的市场里用同一把尺子，是多数分析失效的原因。权重是研究注意力的分配，不是跳过价格事实与风险纪律的理由。
+          墨色加粗为该示例中权重最高的一面。数字只表示一种个人研究注意力的分配示例，不是跨市场通用配比，更不是仓位指令。
+          环境变化时，因子与权重都可以变化；任何权重都不能跳过价格事实、样本验证与风险纪律。
         </p>
       </section>
     </div>

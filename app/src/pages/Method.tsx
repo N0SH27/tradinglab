@@ -1,5 +1,5 @@
 import {
-  METHOD_LOOP, METHOD_GATE, METHOD_TIMING, METHOD_EVIDENCE, METHOD_REVISION, METHOD_CONSTRAINT,
+  METHOD_LOOP, METHOD_GATE, METHOD_TIMING, METHOD_ATTRIBUTION, METHOD_EVIDENCE, METHOD_ANOMALY, METHOD_REVISION, METHOD_CONSTRAINT,
 } from '../data/content'
 import { Label, PageHead, SectionHead } from '../components/Bits'
 
@@ -97,6 +97,21 @@ export default function Method() {
             ))}
           </ol>
         </div>
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{METHOD_ATTRIBUTION.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{METHOD_ATTRIBUTION.title}</h3>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{METHOD_ATTRIBUTION.note}</p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {METHOD_ATTRIBUTION.items.map((item) => (
+              <article key={item.name} className="bg-paper p-5 md:p-6">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{item.question}</p>
+                <p className="text-xs leading-relaxed ink-2">{item.reading}</p>
+              </article>
+            ))}
+          </div>
+          <p className="max-w-4xl mt-8 text-sm leading-loose ink-2">{METHOD_ATTRIBUTION.proxies}</p>
+        </div>
       </section>
 
       {/* ── Ⅳ · 证据与证伪 ─────────────────── */}
@@ -111,6 +126,20 @@ export default function Method() {
               </li>
             ))}
           </ol>
+        </div>
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{METHOD_ANOMALY.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{METHOD_ANOMALY.title}</h3>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{METHOD_ANOMALY.note}</p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {METHOD_ANOMALY.checks.map((check) => (
+              <article key={check.name} className="bg-paper p-5 md:p-6">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{check.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{check.question}</p>
+                <p className="text-xs leading-relaxed ink-2">{check.reading}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -18,6 +18,8 @@ interface EssayPresentation {
 /* 每篇明确记录进入与收束方式；变化服务于文章语气，而非随机换皮。
    新文章默认开放叙事，只有真正需要检索的研究长文才使用编号目录。 */
 const ESSAY_PRESENTATION: Record<string, EssayPresentation> = {
+  'key-person-risk': { format: 'open', lead: 'narrative', ending: 'colophon' },
+  'number-three-identities': { format: 'sectioned', lead: 'assertive', ending: 'maxim' },
   'params-not-better': { format: 'sectioned', lead: 'assertive', ending: 'maxim' },
   'brick-to-gold': { format: 'open', lead: 'narrative', ending: 'coda' },
   'super-signal': { format: 'sectioned', lead: 'narrative', ending: 'colophon' },

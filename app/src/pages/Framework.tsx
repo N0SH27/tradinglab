@@ -1,5 +1,5 @@
 import {
-  FRAMEWORK_CHAIN, FRAMEWORK_LOOPS, FRAMEWORK_CONSTRAINT,
+  FRAMEWORK_CHAIN, FRAMEWORK_CONTEXT, FRAMEWORK_LOOPS, FRAMEWORK_CONSTRAINT,
   FRAMEWORK_DECISION, FRAMEWORK_INTERFACE, FRAMEWORK_REVIEW,
 } from '../data/content'
 import { Label, PageHead, SectionHead } from '../components/Bits'
@@ -40,6 +40,21 @@ export default function Framework() {
               </div>
             </div>
           ))}
+        </div>
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{FRAMEWORK_CONTEXT.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{FRAMEWORK_CONTEXT.title}</h3>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{FRAMEWORK_CONTEXT.note}</p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-8">
+            {FRAMEWORK_CONTEXT.items.map((item) => (
+              <article key={item.en} className="bg-paper p-6 md:p-8">
+                <Label className="block mb-4">{item.en}</Label>
+                <h4 className="font-serif-sc font-bold text-xl mb-4">{item.name}</h4>
+                <p className="text-sm leading-loose ink-2">{item.reading}</p>
+              </article>
+            ))}
+          </div>
+          <p className="max-w-4xl font-serif-sc text-lg font-bold leading-relaxed">{FRAMEWORK_CONTEXT.rule}</p>
         </div>
       </section>
 

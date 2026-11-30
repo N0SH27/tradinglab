@@ -1,4 +1,4 @@
-import { THESES, INDUSTRY_MAP, LEDGER, type Thesis } from '../data/content'
+import { THESES, INDUSTRY_MAP, LEDGER, NEXT_REVIEW, type Thesis } from '../data/content'
 import { deriveThesisPolarity, formatPolarity } from '../data/polarity'
 import {
   revisionsOf,
@@ -9,6 +9,7 @@ import {
 } from '../data/ledger'
 import type { Revision } from '../data/domains/ledger'
 import { Label, PolarityTag } from '../components/Bits'
+import { NextReview } from '../components/NextReview'
 import { BackNav } from '../ink/BackNav'
 import { InkDivider, Anno } from '../ink/brush'
 
@@ -222,7 +223,10 @@ export default function ThesisDetail({ id }: { id: string }) {
         </section>
       )}
 
-      {/* 5 · REVISION HISTORY：单一 canonical 呈现（Ledger 事实 + legacy 叙事去重合并） */}
+      {/* 5 · NEXT REVIEW：把当前风险转成下一次可观察、可证伪的任务 */}
+      <NextReview items={NEXT_REVIEW[thesis.id] ?? []} />
+
+      {/* 6 · REVISION HISTORY：单一 canonical 呈现（Ledger 事实 + legacy 叙事去重合并） */}
       <section className="hairline-t pt-12 md:pt-16 pb-14 max-w-3xl">
         <Label className="block mb-6">REVISION HISTORY · 修正留痕</Label>
         <ul className="space-y-8">

@@ -2,7 +2,7 @@ import {
   SYSTEM_PYRAMID, SYSTEM_THREE, SYSTEM_CASINO, SYSTEM_EVOLUTION,
   SYSTEM_PRINCIPLES, MARKET_STATES, SITE,
   SYSTEM_ESSENTIALS, TREND_LIFECYCLE, TAPE_SIGNALS, TRIGGER_SPECS, IF_THEN,
-  EXECUTION_RESONANCE, POSITION_DISCIPLINE, TRADING_REVIEW,
+  EXECUTION_RESONANCE, POSITION_DISCIPLINE, SYSTEM_ADAPTATION, TRADING_REVIEW,
 } from '../data/content'
 import { Label, PageHead, SectionHead } from '../components/Bits'
 
@@ -112,6 +112,23 @@ export default function System() {
               <div className="md:col-span-2 md:text-right font-mono-num tnum text-lg">{s.position}</div>
             </div>
           ))}
+        </div>
+        <p className="max-w-4xl mt-6 text-sm leading-loose ink-3">
+          表中阈值与仓位是个人系统的参数示例，不是普适答案。实际使用须按策略样本、资金性质、流动性与最大可承受损失重新标定；状态模糊时降低暴露或暂停。
+        </p>
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{SYSTEM_ADAPTATION.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{SYSTEM_ADAPTATION.title}</h3>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{SYSTEM_ADAPTATION.note}</p>
+          <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {SYSTEM_ADAPTATION.items.map((item) => (
+              <article key={item.name} className="bg-paper p-6 md:p-8">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{item.question}</p>
+                <p className="text-sm leading-loose ink-2">{item.reading}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -64,7 +64,7 @@ const RESEARCH_CARDS: {
     backBody: (
       <>
         瓶颈每迁移一次，价值就重新定价一次。现在的咽喉是封装：扩产要 18 个月。
-        <strong className="block mt-3 font-bold">跟踪设备交期，比跟踪订单更领先。</strong>
+        <strong className="block mt-3 font-bold">设备交期、订单、产能与通电进度，必须交叉验证。</strong>
       </>
     ),
     href: '#/research/report-1',
@@ -108,7 +108,7 @@ const RESEARCH_CARDS: {
         铠侠第一次说「涨够了」，闪迪说「紧张到 2028」——上下游公开吵架的一周，分歧本身就是数据。
         <strong className="block mt-3 font-bold">紧缺延续，不等于价格斜率延续。</strong>
         <span className="block mt-2 text-sm text-[rgb(var(--paper))]/60">
-          下一个关口：Q4 合约价谈判。
+          下一验证点：2027Q1 分产品实价。
         </span>
       </>
     ),
@@ -118,10 +118,10 @@ const RESEARCH_CARDS: {
     name: '算力租赁',
     type: 'REPORT · 2026.09',
     frontTitle: 'GPU 租金半年涨了五成。',
-    frontBody: '13.1 个月回本——利率上升，为什么还没有杀死 AI 基建。',
+    frontBody: '早期样本：13.1 个月回本——利率上升，为什么还没有杀死 AI 基建。',
     backBody: (
       <>
-        涨价的另一面是兜底：英伟达表外担保 5300 亿美元。单位经济学成立的命门只有一个——利用率不掉。
+        涨价的另一面是兜底：英伟达表外担保 5300 亿美元。单位经济学须由利用率、融资成本、合同条款与回款共同验证。
         <strong className="block mt-3 font-bold">现货价掉头向下，才是真正的压力测试。</strong>
       </>
     ),
@@ -421,7 +421,7 @@ export default function Home() {
                           style={{ height: cellSize, width: cellSize }}
                           className={`${
                             cell.watch > 0
-                              ? `ring-1 ring-[rgb(var(--cinnabar))] ${
+                              ? `border border-[rgb(var(--cinnabar))] ${
                                   selectedDay === cell.key
                                     ? 'bg-[rgb(var(--cinnabar))]/25'
                                     : 'bg-[rgb(var(--cinnabar))]/[0.07] hover:bg-[rgb(var(--cinnabar))]/20'
