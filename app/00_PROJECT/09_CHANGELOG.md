@@ -4,6 +4,15 @@
 > 新条目加在最上方。格式：Decision / Why / Impact / Not Changed。
 
 ---
+## 2026-12-20 · W51 证据入账：消化批 + 地图 3 节点 + 40 项裁决落账 + WATCH_DATES 7 锚核销 / 5 锚新增 + memory-cycle 68→71 + Report #1/#5/#7 review + 双周三层判定（W50+W51 合并）
+
+**Decision**：`now.ts` +3 Observation（非金融企业充当最后贷款人「AI 信用链第五读数：364 天账期 / 担保 1,180 亿 / 利息补贴、金融工具六要素」/ 存储周期顶三件套「业绩新高＋股价跌＋卖方抢先下调」/ 护盘日常化「地量 1.4 万亿、判据改中断 3 日」）+ 7 条目注记（信用链并现金流瀑布 / 卢特尼克听证并治理第四级 / 三件套并双轨定价 / 哑铃 6:4 并确定性溢价 / 判据改写并护盘第四级 / 业绩验证期并国产算力硬化 / 2 万亿并 Anthropic 条目）+ 头注释更新；WATCH_DATES 7 锚到点核销注记（12-14 逆回购 ⚠️ / 12-14 双财报 ✅ / 12-14 物价 ⚠️ / 12-15 解禁 ✅ / 12-17 卢特尼克 ✅ / 12-17 日央行 ✅ / 12-18 富时 ⚠️）+ 5 锚新增（12-21 纳指 100 预计 / 12-21 芯片管制法案快速审议预计 / 12-22 圣诞流动性 / 12-29 单抗集采预计 / 12 月底一号文件预计）；`map.ts` 3 节点 observation 补证据（gpu 最后贷款人第五读数＋业绩验证期 / dram 三件套兑现 / cloud 信用工具自营档，valuation 全部维持不动）；`thesis.ts` compute +1 evidence +1 阴面维度（金融工具六要素）、memory-cycle +1 evidence +1 假设（三件套判据）且 probability 68 → 71、`updated` 同步 2026.12.20；`ledger.ts` 新增 `rev-memory-cycle-20261220`（68 → 71，三件套完整兑现、反例封顶 +3pp）；`journal.ts` 新增 2026.12.20 条目（入库消化批 + 40 项裁决 + conviction 审议 + 双周三层判定 + WATCH_DATES 运维）；Report #1 v1.1.4→v1.1.5 / Report #5 v1.0.2→v1.0.3 / Report #7 v1.0.0→v1.0.1 review 补记（修订即登记、不覆盖前态）；context-history 新增 `ctx-20261220` + initial 快照 re-baseline（90 → 93 条）。
+**Why**：51 周消化批（35 篇 + 总纲 v29 + 物理 AI 课程转写）经网站更新裁决清单逐项裁决——研究层 40 项（「叙述强度与承诺强度不同源」「量纲与比较基准串台」升正式 + 口径纪律细则 / 护盘判据改写 / 哑铃 6:4 状态变化 / 三件套三轨同向 / 第 7 处错配计台账 / 公开不可得不判错等）全部按建议采纳；conviction 审议 memory-cycle 上调 71% 入账（三件套三项公开回填全成立＋现货 −40%，反例封顶 +3pp），其余 8 命题维持、逐条理由入账；双周三层判定（W50+W51 合并）——Thesis 层 compute / memory-cycle 内容层补维度主张进、robot 缓登记候选，Essay 层两候选缓，Report 层 #1 / #5 / #7 review 主张进。
+**Impact**：Observation 90 → 93 条；WATCH_DATES 29 → 34 锚（7 锚注记核销 + 5 锚新增）；check / build 见下方运行结果；Commit 见 git log。
+**Not Changed**：其余 8 命题 probability（审议维持：AI 应用 / 机器人 / 新能源 / 光模块 / 稀土 / 创新药 ×2 / AI 债务危机——逐条理由见 journal 2026.12.20）/ map 节点 valuation 与 state / 产业 stage / essays.ts（《当数字本身不可信》维持缓 + 审计师条件、《如何识别一个周期顶》登记缓 + 第二行业样本条件）/ Report 其余页（#2/#3/#4/#6/#8 静默）/ framework.ts·method.ts（LOCKED，方法层升格以 Journal 叙事入账）。
+
+---
+
 ## 2026-12-13 · W50 证据入账：消化批 + 地图 3 节点 + 30 项裁决落账 + WATCH_DATES 5 锚核销 / 6 锚新增 + conviction 9 命题审议维持
 
 **Decision**：`now.ts` +3 Observation（政策底第四级「制度性宽松确认、切换锚未至：12-07 政治局 + 12-09~10 中央经济工作会议两独立文本、四档＝资格非信号」/ 护盘第四级「科创50ETF 举牌 4 家成分股、从应急买盘到锁仓承诺」/ 后量子「公告证伪期第三例东信和平」）+ 6 条目注记（Nscale 具名停工并现金流瀑布 / 10-Q 三阶段验收并治理第四级 / FOMC 部分证伪并加息顶部 / 哑铃化并确定性溢价 / 杠杆出清完成等效口径并双层出清 / 存储结构 α + MFlashKV 拆命题并双轨定价）+ 头注释更新；WATCH_DATES 5 锚到点核销注记（12-08→实际 12-07 ✅ / 12-09 10-Q ✅ / 12-09 FOMC ✅ / 12-10 听证 ⚠️ / 12-12→实际 12-09~10 ✅）+ 6 锚新增（12-14 逆回购 / 12-14 甲骨文 + 美光财报 / 12-14 美 PPI / 12-17 卢特尼克作证 / 12-17 日央行 / 12-18 富时 A50）；`map.ts` 3 节点 observation 补证据（gpu 10-Q 形式解除实质未解 + Nscale 停工 / dram 结构 α 四轨 + MFlashKV 拆命题 / cloud Nscale 融资断裂 + 融资闸门量化，valuation 全部维持不动）；`thesis.ts` 3 命题 +1 evidence 各（compute / memory-cycle / optical-module，probability 全部不动）；`journal.ts` 新增 2026.12.13 条目（入库消化批 + 30 项裁决 + conviction 审议 + 双周判定顺延 + WATCH_DATES 运维）；context-history 新增 `ctx-20261213` + initial 快照 re-baseline（87 → 90 条）。
