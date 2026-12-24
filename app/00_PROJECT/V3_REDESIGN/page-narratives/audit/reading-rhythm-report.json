@@ -1,0 +1,1141 @@
+{
+  "checks": [
+    {
+      "name": "home",
+      "width": 320,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 8150,
+      "afterHeight": 8150,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 375,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 8147,
+      "afterHeight": 8147,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 390,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 8149,
+      "afterHeight": 8149,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 768,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 6801,
+      "afterHeight": 6801,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 1024,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 6400,
+      "afterHeight": 6400,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 6268,
+      "afterHeight": 6268,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "world",
+      "width": 320,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4582,
+      "afterHeight": 4582,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "world",
+      "width": 375,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4370,
+      "afterHeight": 4370,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "world",
+      "width": 390,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4327,
+      "afterHeight": 4327,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "world",
+      "width": 768,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4219,
+      "afterHeight": 4219,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "world",
+      "width": 1024,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 3260,
+      "afterHeight": 3260,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "world",
+      "width": 1440,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 3089,
+      "afterHeight": 3089,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "research",
+      "width": 320,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 19428,
+      "afterHeight": 19428,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "research",
+      "width": 375,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 17866,
+      "afterHeight": 17866,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "research",
+      "width": 390,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 17207,
+      "afterHeight": 17207,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "research",
+      "width": 768,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 15082,
+      "afterHeight": 14874,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 26
+    },
+    {
+      "name": "research",
+      "width": 1024,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 12737,
+      "afterHeight": 12529,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 26
+    },
+    {
+      "name": "research",
+      "width": 1440,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 11906,
+      "afterHeight": 11698,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 26
+    },
+    {
+      "name": "thesis",
+      "width": 320,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 17100,
+      "afterHeight": 17100,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "thesis",
+      "width": 375,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 14745,
+      "afterHeight": 14745,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "thesis",
+      "width": 390,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 14410,
+      "afterHeight": 14410,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "thesis",
+      "width": 768,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 9592,
+      "afterHeight": 9484,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 27
+    },
+    {
+      "name": "thesis",
+      "width": 1024,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 8744,
+      "afterHeight": 8636,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 27
+    },
+    {
+      "name": "thesis",
+      "width": 1440,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 8744,
+      "afterHeight": 8636,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 27
+    },
+    {
+      "name": "system",
+      "width": 320,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 25157,
+      "afterHeight": 25157,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "system",
+      "width": 375,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 23249,
+      "afterHeight": 23249,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "system",
+      "width": 390,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 22691,
+      "afterHeight": 22691,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "system",
+      "width": 768,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 16731,
+      "afterHeight": 16515,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 18
+    },
+    {
+      "name": "system",
+      "width": 1024,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 14399,
+      "afterHeight": 14183,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 18
+    },
+    {
+      "name": "system",
+      "width": 1440,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 13826,
+      "afterHeight": 13610,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 18
+    },
+    {
+      "name": "journal",
+      "width": 320,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4928,
+      "afterHeight": 4928,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "journal",
+      "width": 375,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4733,
+      "afterHeight": 4733,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "journal",
+      "width": 390,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4645,
+      "afterHeight": 4645,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "journal",
+      "width": 768,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 4084,
+      "afterHeight": 4084,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "journal",
+      "width": 1024,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 3405,
+      "afterHeight": 3405,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "journal",
+      "width": 1440,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 3264,
+      "afterHeight": 3264,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 320,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 9469,
+      "afterHeight": 9469,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 375,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 8718,
+      "afterHeight": 8718,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 390,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 8576,
+      "afterHeight": 8576,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 768,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 6362,
+      "afterHeight": 6362,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 1024,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 5411,
+      "afterHeight": 5411,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 1440,
+      "textEqual": true,
+      "linksEqual": true,
+      "countsEqual": true,
+      "titleEqual": true,
+      "beforeHeight": 5233,
+      "afterHeight": 5233,
+      "originalErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "tunedErrors": {
+        "console": [],
+        "page": [],
+        "notFound": []
+      },
+      "overflowOriginal": 0,
+      "overflowTuned": 0,
+      "brokenImages": [],
+      "unexpectedStyleChanges": [],
+      "horizontalChanges": [],
+      "intendedChanges": 0
+    }
+  ],
+  "failures": [],
+  "intendedChanges": {
+    "home-320": 0,
+    "home-375": 0,
+    "home-390": 0,
+    "home-768": 0,
+    "home-1024": 0,
+    "home-1440": 0,
+    "world-320": 0,
+    "world-375": 0,
+    "world-390": 0,
+    "world-768": 0,
+    "world-1024": 0,
+    "world-1440": 0,
+    "research-320": 0,
+    "research-375": 0,
+    "research-390": 0,
+    "research-768": 26,
+    "research-1024": 26,
+    "research-1440": 26,
+    "thesis-320": 0,
+    "thesis-375": 0,
+    "thesis-390": 0,
+    "thesis-768": 27,
+    "thesis-1024": 27,
+    "thesis-1440": 27,
+    "system-320": 0,
+    "system-375": 0,
+    "system-390": 0,
+    "system-768": 18,
+    "system-1024": 18,
+    "system-1440": 18,
+    "journal-320": 0,
+    "journal-375": 0,
+    "journal-390": 0,
+    "journal-768": 0,
+    "journal-1024": 0,
+    "journal-1440": 0,
+    "wuwei-320": 0,
+    "wuwei-375": 0,
+    "wuwei-390": 0,
+    "wuwei-768": 0,
+    "wuwei-1024": 0,
+    "wuwei-1440": 0
+  }
+}

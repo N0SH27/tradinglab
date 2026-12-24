@@ -1,0 +1,645 @@
+{
+  "checks": [
+    {
+      "name": "home",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "home",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "home",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "map",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "map",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "map",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "map",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-1",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-1",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-1",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-1",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-8",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-8",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-8",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "research-8",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1
+      },
+      "errors": 0
+    },
+    {
+      "name": "thesis",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "columnGap": 24,
+        "rowGap": 12
+      },
+      "errors": 0
+    },
+    {
+      "name": "thesis",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "columnGap": 32,
+        "rowGap": 32
+      },
+      "errors": 0
+    },
+    {
+      "name": "thesis",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "columnGap": 32,
+        "rowGap": 32
+      },
+      "errors": 0
+    },
+    {
+      "name": "thesis",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "columnGap": 32,
+        "rowGap": 32
+      },
+      "errors": 0
+    },
+    {
+      "name": "system",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [],
+          "fullBleed": false,
+          "viewport": 390,
+          "core": []
+        }
+      },
+      "errors": 0
+    },
+    {
+      "name": "system",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [],
+          "fullBleed": false,
+          "viewport": 768,
+          "core": []
+        }
+      },
+      "errors": 0
+    },
+    {
+      "name": "system",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [],
+          "fullBleed": false,
+          "viewport": 1024,
+          "core": []
+        }
+      },
+      "errors": 0
+    },
+    {
+      "name": "system",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [],
+          "fullBleed": false,
+          "viewport": 1440,
+          "core": []
+        }
+      },
+      "errors": 0
+    },
+    {
+      "name": "journal",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "journal",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "journal",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "journal",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": false
+      },
+      "errors": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 390,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            }
+          ],
+          "fullBleed": true,
+          "viewport": 390,
+          "core": [
+            {
+              "top": 1602.65625,
+              "width": 390,
+              "fontSize": 18
+            },
+            {
+              "top": 1870.140625,
+              "width": 390,
+              "fontSize": 22
+            },
+            {
+              "top": 2103.140625,
+              "width": 390,
+              "fontSize": 18
+            }
+          ]
+        }
+      },
+      "errors": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 768,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            }
+          ],
+          "fullBleed": true,
+          "viewport": 768,
+          "core": [
+            {
+              "top": 1403.171875,
+              "width": 768,
+              "fontSize": 18
+            },
+            {
+              "top": 1584.0625,
+              "width": 768,
+              "fontSize": 22
+            },
+            {
+              "top": 1737.65625,
+              "width": 768,
+              "fontSize": 18
+            }
+          ]
+        }
+      },
+      "errors": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 1024,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            }
+          ],
+          "fullBleed": true,
+          "viewport": 1024,
+          "core": [
+            {
+              "top": 1300.28125,
+              "width": 1024,
+              "fontSize": 18
+            },
+            {
+              "top": 1447.875,
+              "width": 1024,
+              "fontSize": 22
+            },
+            {
+              "top": 1565.171875,
+              "width": 1024,
+              "fontSize": 18
+            }
+          ]
+        }
+      },
+      "errors": 0
+    },
+    {
+      "name": "wuwei",
+      "width": 1440,
+      "overflow": 0,
+      "visual": {
+        "applicable": true,
+        "found": true,
+        "border": "1px",
+        "background": "rgb(229, 229, 226)",
+        "columnGap": 1,
+        "rowGap": 1,
+        "black": {
+          "found": true,
+          "background": "rgb(10, 10, 10)",
+          "foreground": "rgb(250, 250, 249)",
+          "ink": "rgb(10, 10, 10)",
+          "paper": "rgb(250, 250, 249)",
+          "items": [
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            },
+            {
+              "background": "rgb(10, 10, 10)",
+              "hasText": true
+            }
+          ],
+          "fullBleed": true,
+          "viewport": 1440,
+          "core": [
+            {
+              "top": 1296.03125,
+              "width": 350,
+              "fontSize": 22
+            },
+            {
+              "top": 1296.03125,
+              "width": 700,
+              "fontSize": 40
+            },
+            {
+              "top": 1296.03125,
+              "width": 350,
+              "fontSize": 22
+            }
+          ]
+        }
+      },
+      "errors": 0
+    }
+  ],
+  "failures": []
+}

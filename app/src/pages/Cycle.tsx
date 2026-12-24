@@ -121,6 +121,20 @@ export default function Cycle() {
               </article>
             ))}
           </div>
+          <div className="hairline-t pt-8 md:pt-10 mb-10">
+            <Label className="block mb-3">{CYCLE_DYNAMICS.reflexivity.en}</Label>
+            <h4 className="font-serif-sc font-bold text-xl md:text-2xl mb-4">{CYCLE_DYNAMICS.reflexivity.title}</h4>
+            <p className="max-w-4xl text-sm leading-loose ink-3 mb-8">{CYCLE_DYNAMICS.reflexivity.note}</p>
+            <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+              {CYCLE_DYNAMICS.reflexivity.checks.map((item) => (
+                <article key={item.name} className="bg-paper p-6 md:p-8">
+                  <h5 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h5>
+                  <p className="text-sm font-medium leading-relaxed water mb-5">{item.question}</p>
+                  <p className="text-sm leading-loose ink-2">{item.reading}</p>
+                </article>
+              ))}
+            </div>
+          </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
             {CYCLE_DYNAMICS.states.map((item) => (
               <article key={item.name} className="bg-paper p-5 md:p-6">
@@ -300,8 +314,8 @@ export default function Cycle() {
 
       {/* ── 三层共振与复盘 ──────────────────── */}
       <section className="pb-20 md:pb-28">
-        <SectionHead no="Ⅴ" zh="三层共振" en="TRIPLE RESONANCE" note="先大盘，后板块，再个股；必须 ≥2 层共振，禁止 3 层逆向" />
-        <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-14 md:mb-20">
+        <SectionHead no="Ⅴ" zh="对象三层共振" en="TRIPLE RESONANCE" note="先大盘，后板块，再个股；必须 ≥2 层共振，禁止 3 层逆向" />
+        <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-6">
           {CYCLE_RESONANCE.map((r, i) => (
             <div key={r.level} className="bg-paper p-6 md:p-10">
               <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')} · {r.role}</span>
@@ -310,6 +324,11 @@ export default function Cycle() {
             </div>
           ))}
         </div>
+        <p className="max-w-4xl text-sm leading-loose ink-3 mb-14 md:mb-20">
+          这里检查的是交易对象之间的配合；同一标的大、中、小时间尺度的调整、传导与冲突，在
+          <a href="#/system" className="water hover:opacity-70 transition-opacity">系统页的时间三周期</a>
+          中单独检查。
+        </p>
 
         <div className="max-w-5xl">
           <h3 className="font-serif-sc font-bold text-xl md:text-2xl leading-snug mb-10">{CYCLE_REVIEW.title}</h3>

@@ -1,0 +1,138 @@
+{
+  "runAt": "2026-12-23T04:29:29.548Z",
+  "browser": "159.0.8154.108",
+  "viewports": [
+    {
+      "width": 320,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": [],
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "brokenImages": [],
+      "marks": 154,
+      "strokes": 5,
+      "plum": {
+        "src": "ink/plum-sparse.png",
+        "complete": true,
+        "naturalWidth": 1024
+      }
+    },
+    {
+      "width": 375,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": [],
+      "scrollWidth": 375,
+      "innerWidth": 375,
+      "brokenImages": [],
+      "marks": 154,
+      "strokes": 5,
+      "plum": {
+        "src": "ink/plum-sparse.png",
+        "complete": true,
+        "naturalWidth": 1024
+      }
+    },
+    {
+      "width": 768,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": [],
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "brokenImages": [],
+      "marks": 154,
+      "strokes": 5,
+      "plum": {
+        "src": "ink/plum-sparse.png",
+        "complete": true,
+        "naturalWidth": 1024
+      }
+    },
+    {
+      "width": 1024,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": [],
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "brokenImages": [],
+      "marks": 154,
+      "strokes": 5,
+      "plum": {
+        "src": "ink/plum-sparse.png",
+        "complete": true,
+        "naturalWidth": 1024
+      }
+    },
+    {
+      "width": 1280,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": [],
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "brokenImages": [],
+      "marks": 154,
+      "strokes": 5,
+      "plum": {
+        "src": "ink/plum-sparse.png",
+        "complete": true,
+        "naturalWidth": 1024
+      }
+    },
+    {
+      "width": 1440,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": [],
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "brokenImages": [],
+      "marks": 154,
+      "strokes": 5,
+      "plum": {
+        "src": "ink/plum-sparse.png",
+        "complete": true,
+        "naturalWidth": 1024
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "width": 375,
+      "observation": {
+        "date": "2026.09.30",
+        "label": "2026.09.30 · 1 条观察",
+        "escapeCloses": true,
+        "scrollLockRestored": true
+      },
+      "watch": {
+        "date": "2026.11.16",
+        "label": "2026.11.16 · 华为云 CloudRobo 发布会",
+        "escapeCloses": true,
+        "scrollLockRestored": true
+      },
+      "thesisLink": "#/thesis/memory-cycle",
+      "thesisNavigation": true
+    },
+    {
+      "width": 1440,
+      "observation": {
+        "date": "2026.09.30",
+        "label": "2026.09.30 · 1 条观察",
+        "escapeCloses": true,
+        "scrollLockRestored": true
+      },
+      "watch": {
+        "date": "2026.11.16",
+        "label": "2026.11.16 · 华为云 CloudRobo 发布会",
+        "escapeCloses": true,
+        "scrollLockRestored": true
+      },
+      "thesisLink": "#/thesis/memory-cycle",
+      "thesisNavigation": true
+    }
+  ]
+}

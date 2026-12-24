@@ -242,7 +242,7 @@ export default function Home() {
         <HeroInk dotRef={dotRef} />
         {/* 寒梅：作者对当下市场的多空表态（无竖签，留白让读者自参） */}
         <div
-          className="pointer-events-none absolute right-2 bottom-6 md:right-8 md:bottom-10 z-[5] select-none"
+          className="pointer-events-none absolute right-4 bottom-8 md:right-8 md:bottom-10 z-[5] select-none"
           aria-hidden="true"
         >
           <img
@@ -280,7 +280,7 @@ export default function Home() {
       {/* ── ① Research · 当前值得探索的研究（Flip：表面 → 隐藏变量 → EXPLORE） ── */}
       <section className="hairline-t">
         <div className="max-w-[1400px] mx-auto px-5 md:px-10 py-20 md:py-28">
-          <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-5" data-reveal>
+          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-4 md:gap-5" data-reveal>
             {RESEARCH_CARDS.map((c) => (
               <FlipCard
                 key={c.name}
@@ -291,7 +291,7 @@ export default function Home() {
                     <span className="font-serif-sc font-bold text-xl md:text-2xl tracking-tight leading-snug block mb-4">
                       {c.frontTitle}
                     </span>
-                    <span className="text-sm ink-2 leading-relaxed block">{c.frontBody}</span>
+                    <span className="text-[15px] ink-2 leading-[1.85] block">{c.frontBody}</span>
                   </>
                 }
                 back={
@@ -337,7 +337,7 @@ export default function Home() {
                       type="button"
                       aria-pressed={on}
                       onClick={() => setPolarity((cur) => (cur === s ? null : s))}
-                      className={`w-20 text-left cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--cinnabar))] ${
+                      className={`w-20 min-h-11 text-left cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--cinnabar))] ${
                         on ? 'font-bold' : 'ink-3 hover:text-[rgb(var(--ink))]'
                       } transition-colors`}
                       style={on ? { color: meta.color } : undefined}
@@ -488,9 +488,10 @@ export default function Home() {
               </p>
               <button
                 type="button"
+                autoFocus
                 onClick={() => setSelectedDay(null)}
                 aria-label="关闭"
-                className="font-mono-num text-xs tracking-widest ink-3 hover:text-[rgb(var(--ink))] transition-colors cursor-pointer"
+                className="min-w-16 min-h-11 -mt-2 -mr-2 px-2 font-mono-num text-xs tracking-widest ink-3 hover:text-[rgb(var(--ink))] transition-colors cursor-pointer"
               >
                 关闭 ×
               </button>

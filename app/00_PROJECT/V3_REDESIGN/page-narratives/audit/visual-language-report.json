@@ -1,0 +1,440 @@
+{
+  "checks": [
+    {
+      "name": "home",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 8150,
+      "afterHeight": 8150
+    },
+    {
+      "name": "home",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 8147,
+      "afterHeight": 8147
+    },
+    {
+      "name": "home",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 8149,
+      "afterHeight": 8149
+    },
+    {
+      "name": "home",
+      "width": 768,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 6801,
+      "afterHeight": 6801
+    },
+    {
+      "name": "home",
+      "width": 1024,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 6400,
+      "afterHeight": 6400
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 6268,
+      "afterHeight": 6268
+    },
+    {
+      "name": "world",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4582,
+      "afterHeight": 4582
+    },
+    {
+      "name": "world",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4370,
+      "afterHeight": 4370
+    },
+    {
+      "name": "world",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4327,
+      "afterHeight": 4327
+    },
+    {
+      "name": "world",
+      "width": 768,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4219,
+      "afterHeight": 4219
+    },
+    {
+      "name": "world",
+      "width": 1024,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 3260,
+      "afterHeight": 3260
+    },
+    {
+      "name": "world",
+      "width": 1440,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 3089,
+      "afterHeight": 3089
+    },
+    {
+      "name": "research",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 19428,
+      "afterHeight": 19428
+    },
+    {
+      "name": "research",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 17866,
+      "afterHeight": 17866
+    },
+    {
+      "name": "research",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 17207,
+      "afterHeight": 17207
+    },
+    {
+      "name": "research",
+      "width": 768,
+      "intended": 204,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 14874,
+      "afterHeight": 14874
+    },
+    {
+      "name": "research",
+      "width": 1024,
+      "intended": 204,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 12529,
+      "afterHeight": 12529
+    },
+    {
+      "name": "research",
+      "width": 1440,
+      "intended": 204,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 11698,
+      "afterHeight": 11698
+    },
+    {
+      "name": "thesis",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 17100,
+      "afterHeight": 17100
+    },
+    {
+      "name": "thesis",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 14745,
+      "afterHeight": 14745
+    },
+    {
+      "name": "thesis",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 14410,
+      "afterHeight": 14410
+    },
+    {
+      "name": "thesis",
+      "width": 768,
+      "intended": 113,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 9484,
+      "afterHeight": 9562
+    },
+    {
+      "name": "thesis",
+      "width": 1024,
+      "intended": 113,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 8636,
+      "afterHeight": 8714
+    },
+    {
+      "name": "thesis",
+      "width": 1440,
+      "intended": 113,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 8636,
+      "afterHeight": 8714
+    },
+    {
+      "name": "system",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 25157,
+      "afterHeight": 25157
+    },
+    {
+      "name": "system",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 23249,
+      "afterHeight": 23249
+    },
+    {
+      "name": "system",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 22691,
+      "afterHeight": 22691
+    },
+    {
+      "name": "system",
+      "width": 768,
+      "intended": 27,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 16515,
+      "afterHeight": 16515
+    },
+    {
+      "name": "system",
+      "width": 1024,
+      "intended": 27,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 14183,
+      "afterHeight": 14183
+    },
+    {
+      "name": "system",
+      "width": 1440,
+      "intended": 27,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 13610,
+      "afterHeight": 13610
+    },
+    {
+      "name": "journal",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4928,
+      "afterHeight": 4928
+    },
+    {
+      "name": "journal",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4733,
+      "afterHeight": 4733
+    },
+    {
+      "name": "journal",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4645,
+      "afterHeight": 4645
+    },
+    {
+      "name": "journal",
+      "width": 768,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 4084,
+      "afterHeight": 4084
+    },
+    {
+      "name": "journal",
+      "width": 1024,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 3405,
+      "afterHeight": 3405
+    },
+    {
+      "name": "journal",
+      "width": 1440,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 3264,
+      "afterHeight": 3264
+    },
+    {
+      "name": "wuwei",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 9469,
+      "afterHeight": 9469
+    },
+    {
+      "name": "wuwei",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 8718,
+      "afterHeight": 8718
+    },
+    {
+      "name": "wuwei",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 8576,
+      "afterHeight": 8576
+    },
+    {
+      "name": "wuwei",
+      "width": 768,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 6362,
+      "afterHeight": 6362
+    },
+    {
+      "name": "wuwei",
+      "width": 1024,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 5411,
+      "afterHeight": 5411
+    },
+    {
+      "name": "wuwei",
+      "width": 1440,
+      "intended": 0,
+      "unexpected": [],
+      "horizontal": [],
+      "errors": [],
+      "beforeHeight": 5233,
+      "afterHeight": 5233
+    }
+  ],
+  "failures": [],
+  "sticky": {
+    "initial": {
+      "position": "sticky",
+      "titleTop": 96,
+      "titleBottom": 132,
+      "sectionBottom": 717.25
+    },
+    "settled": {
+      "position": "sticky",
+      "titleTop": 96,
+      "titleBottom": 132,
+      "sectionBottom": 717.25
+    },
+    "passed": true
+  }
+}

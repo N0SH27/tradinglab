@@ -1,0 +1,2199 @@
+{
+  "runAt": "2026-12-23T05:11:44.472Z",
+  "browser": "159.0.8154.108",
+  "pages": [
+    {
+      "name": "home",
+      "route": "/",
+      "desktop": {
+        "title": "观察变化，而非预测未来。",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 6274,
+        "mainHeight": 5298,
+        "h1": {
+          "top": 96,
+          "width": 1320,
+          "height": 276
+        },
+        "footer": {
+          "top": 5426,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "",
+        "sections": [
+          {
+            "top": 0,
+            "height": 852,
+            "className": "relative max-w-[1400px] mx-auto px-5 md:px-10 min-h-[80vh] flex flex-col justify-center pt-24 pb-10 md:pb-12"
+          },
+          {
+            "top": 852,
+            "height": 925,
+            "className": "hairline-t"
+          },
+          {
+            "top": 1777,
+            "height": 970,
+            "className": "hairline-t"
+          },
+          {
+            "top": 2748,
+            "height": 584,
+            "className": "hairline-t"
+          },
+          {
+            "top": 3331,
+            "height": 908,
+            "className": "hairline-t"
+          },
+          {
+            "top": 4239,
+            "height": 455,
+            "className": "hairline-t"
+          },
+          {
+            "top": 4694,
+            "height": 604,
+            "className": "bg-ivory -mx-0"
+          }
+        ],
+        "h2": [],
+        "hairlineTop": 6,
+        "hairlineBottom": 5,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "观察变化，而非预测未来。",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 8026,
+        "mainHeight": 6250,
+        "h1": {
+          "top": 112,
+          "width": 350,
+          "height": 97
+        },
+        "footer": {
+          "top": 6346,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "",
+        "sections": [
+          {
+            "top": 0,
+            "height": 675,
+            "className": "relative max-w-[1400px] mx-auto px-5 md:px-10 min-h-[80vh] flex flex-col justify-center pt-24 pb-10 md:pb-12"
+          },
+          {
+            "top": 675,
+            "height": 2041,
+            "className": "hairline-t"
+          },
+          {
+            "top": 2716,
+            "height": 1136,
+            "className": "hairline-t"
+          },
+          {
+            "top": 3852,
+            "height": 349,
+            "className": "hairline-t"
+          },
+          {
+            "top": 4201,
+            "height": 1231,
+            "className": "hairline-t"
+          },
+          {
+            "top": 5432,
+            "height": 360,
+            "className": "hairline-t"
+          },
+          {
+            "top": 5792,
+            "height": 458,
+            "className": "bg-ivory -mx-0"
+          }
+        ],
+        "h2": [],
+        "hairlineTop": 6,
+        "hairlineBottom": 5,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "world",
+      "route": "/map",
+      "desktop": {
+        "title": "产业地图",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3088,
+        "mainHeight": 2112,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 2240,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [],
+        "h2": [],
+        "hairlineTop": 1,
+        "hairlineBottom": 0,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "产业地图",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 4327,
+        "mainHeight": 2551,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 2647,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [],
+        "h2": [],
+        "hairlineTop": 1,
+        "hairlineBottom": 0,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "cycle",
+      "route": "/cycle",
+      "desktop": {
+        "title": "周期",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 12187,
+        "mainHeight": 11211,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 11339,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 581,
+            "height": 3616,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 4197,
+            "height": 1214,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 5410,
+            "height": 970,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 6380,
+            "height": 2150,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 8530,
+            "height": 1368,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 9897,
+            "height": 759,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 10656,
+            "height": 555,
+            "className": "pb-8"
+          }
+        ],
+        "h2": [
+          {
+            "text": "交易周期",
+            "top": 683,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "预期 × 现实",
+            "top": 4218,
+            "width": 170,
+            "height": 36
+          },
+          {
+            "text": "产业七阶段",
+            "top": 5431,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "从产业事实到交易确认",
+            "top": 6401,
+            "width": 308,
+            "height": 36
+          },
+          {
+            "text": "对象三层共振",
+            "top": 8551,
+            "width": 185,
+            "height": 36
+          },
+          {
+            "text": "题材的生命",
+            "top": 9918,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "四面权重",
+            "top": 10677,
+            "width": 123,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 66,
+        "hairlineBottom": 19,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "周期",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 23923,
+        "mainHeight": 22148,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 22244,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 491,
+            "height": 8467,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 8958,
+            "height": 2004,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 10962,
+            "height": 1869,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 12831,
+            "height": 4626,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 17456,
+            "height": 2401,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 19857,
+            "height": 1664,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 21521,
+            "height": 627,
+            "className": "pb-8"
+          }
+        ],
+        "h2": [
+          {
+            "text": "交易周期",
+            "top": 569,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "预期 × 现实",
+            "top": 8979,
+            "width": 133,
+            "height": 64
+          },
+          {
+            "text": "产业七阶段",
+            "top": 10983,
+            "width": 123,
+            "height": 32
+          },
+          {
+            "text": "从产业事实到交易确认",
+            "top": 12852,
+            "width": 154,
+            "height": 64
+          },
+          {
+            "text": "对象三层共振",
+            "top": 17477,
+            "width": 148,
+            "height": 32
+          },
+          {
+            "text": "题材的生命",
+            "top": 19878,
+            "width": 123,
+            "height": 32
+          },
+          {
+            "text": "四面权重",
+            "top": 21542,
+            "width": 98,
+            "height": 32
+          }
+        ],
+        "hairlineTop": 66,
+        "hairlineBottom": 19,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "dimensions",
+      "route": "/dimensions",
+      "desktop": {
+        "title": "四象",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 5430,
+        "mainHeight": 4454,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 4582,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 553,
+            "height": 1702,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 2255,
+            "height": 557,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 2811,
+            "height": 1145,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 3956,
+            "height": 498,
+            "className": "hairline-t py-16 md:py-24"
+          }
+        ],
+        "h2": [
+          {
+            "text": "收敛与背离",
+            "top": 2276,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "反方向的钟",
+            "top": 2832,
+            "width": 154,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 7,
+        "hairlineBottom": 15,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "四象",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 8238,
+        "mainHeight": 6462,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 6558,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 439,
+            "height": 3355,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 3794,
+            "height": 1294,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 5087,
+            "height": 827,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 5914,
+            "height": 548,
+            "className": "hairline-t py-16 md:py-24"
+          }
+        ],
+        "h2": [
+          {
+            "text": "收敛与背离",
+            "top": 3815,
+            "width": 114,
+            "height": 64
+          },
+          {
+            "text": "反方向的钟",
+            "top": 5108,
+            "width": 123,
+            "height": 32
+          }
+        ],
+        "hairlineTop": 7,
+        "hairlineBottom": 15,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "thesis",
+      "route": "/thesis",
+      "desktop": {
+        "title": "命题",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3312,
+        "mainHeight": 2336,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 2464,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 553,
+            "height": 1501,
+            "className": "pb-16 md:pb-24"
+          },
+          {
+            "top": 2054,
+            "height": 283,
+            "className": "pb-10"
+          }
+        ],
+        "h2": [
+          {
+            "text": "当前命题",
+            "top": 553,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "存档",
+            "top": 2054,
+            "width": 62,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 8,
+        "hairlineBottom": 1,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "命题",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 5423,
+        "mainHeight": 3647,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 3743,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 439,
+            "height": 2854,
+            "className": "pb-16 md:pb-24"
+          },
+          {
+            "top": 3293,
+            "height": 355,
+            "className": "pb-10"
+          }
+        ],
+        "h2": [
+          {
+            "text": "当前命题",
+            "top": 439,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "存档",
+            "top": 3293,
+            "width": 48,
+            "height": 64
+          }
+        ],
+        "hairlineTop": 8,
+        "hairlineBottom": 1,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "research",
+      "route": "/research",
+      "desktop": {
+        "title": "研报",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 2598,
+        "mainHeight": 1622,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 1750,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10 pb-24",
+        "sections": [],
+        "h2": [],
+        "hairlineTop": 0,
+        "hairlineBottom": 8,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "研报",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 3591,
+        "mainHeight": 1816,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 1912,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10 pb-24",
+        "sections": [],
+        "h2": [],
+        "hairlineTop": 0,
+        "hairlineBottom": 8,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "method",
+      "route": "/method",
+      "desktop": {
+        "title": "方法",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 9036,
+        "mainHeight": 8060,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 8188,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 525,
+            "height": 1204,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 1729,
+            "height": 636,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 2364,
+            "height": 1890,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 4254,
+            "height": 2553,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 6807,
+            "height": 798,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 7605,
+            "height": 455,
+            "className": "hairline-t py-20 md:py-28"
+          }
+        ],
+        "h2": [
+          {
+            "text": "研究循环",
+            "top": 627,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "观察的准入",
+            "top": 1750,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "信号的时序",
+            "top": 2385,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "证据与证伪",
+            "top": 4275,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "修正纪律",
+            "top": 6828,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "行为约束层",
+            "top": 7739,
+            "width": 154,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 22,
+        "hairlineBottom": 27,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "方法",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 14491,
+        "mainHeight": 12716,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 12812,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 387,
+            "height": 1890,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 2276,
+            "height": 1118,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 3394,
+            "height": 3641,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 7035,
+            "height": 4268,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 11303,
+            "height": 938,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 12241,
+            "height": 475,
+            "className": "hairline-t py-20 md:py-28"
+          }
+        ],
+        "h2": [
+          {
+            "text": "研究循环",
+            "top": 465,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "观察的准入",
+            "top": 2297,
+            "width": 123,
+            "height": 32
+          },
+          {
+            "text": "信号的时序",
+            "top": 3415,
+            "width": 119,
+            "height": 64
+          },
+          {
+            "text": "证据与证伪",
+            "top": 7056,
+            "width": 117,
+            "height": 64
+          },
+          {
+            "text": "修正纪律",
+            "top": 11324,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "行为约束层",
+            "top": 12343,
+            "width": 120,
+            "height": 64
+          }
+        ],
+        "hairlineTop": 22,
+        "hairlineBottom": 27,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "framework",
+      "route": "/framework",
+      "desktop": {
+        "title": "框架",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 6513,
+        "mainHeight": 5537,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 5665,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 525,
+            "height": 1749,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 2273,
+            "height": 1014,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 3287,
+            "height": 713,
+            "className": "hairline-t py-20 md:py-28"
+          },
+          {
+            "top": 4000,
+            "height": 865,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 4865,
+            "height": 673,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          }
+        ],
+        "h2": [
+          {
+            "text": "操作地图",
+            "top": 627,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "双循环",
+            "top": 2294,
+            "width": 92,
+            "height": 36
+          },
+          {
+            "text": "决策：信念与行动之间",
+            "top": 3421,
+            "width": 308,
+            "height": 36
+          },
+          {
+            "text": "行动接口",
+            "top": 4021,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "复盘与修正的边界",
+            "top": 4967,
+            "width": 246,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 22,
+        "hairlineBottom": 10,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "框架",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 9804,
+        "mainHeight": 8028,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 8124,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 387,
+            "height": 3111,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 3497,
+            "height": 1648,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 5145,
+            "height": 867,
+            "className": "hairline-t py-20 md:py-28"
+          },
+          {
+            "top": 6012,
+            "height": 1089,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 7101,
+            "height": 927,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          }
+        ],
+        "h2": [
+          {
+            "text": "操作地图",
+            "top": 465,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "双循环",
+            "top": 3518,
+            "width": 74,
+            "height": 32
+          },
+          {
+            "text": "决策：信念与行动之间",
+            "top": 5247,
+            "width": 241,
+            "height": 64
+          },
+          {
+            "text": "行动接口",
+            "top": 6033,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "复盘与修正的边界",
+            "top": 7179,
+            "width": 176,
+            "height": 64
+          }
+        ],
+        "hairlineTop": 22,
+        "hairlineBottom": 10,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "system",
+      "route": "/system",
+      "desktop": {
+        "title": "系统",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 13824,
+        "mainHeight": 12848,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 12976,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 553,
+            "height": 1021,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 1574,
+            "height": 984,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 2557,
+            "height": 506,
+            "className": "hairline-t py-20 md:py-32"
+          },
+          {
+            "top": 3063,
+            "height": 1551,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 4613,
+            "height": 865,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 5478,
+            "height": 1280,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 6758,
+            "height": 1190,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 7948,
+            "height": 2362,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 10310,
+            "height": 1333,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 11643,
+            "height": 686,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 12329,
+            "height": 519,
+            "className": "hairline-t py-16 md:py-24"
+          }
+        ],
+        "h2": [
+          {
+            "text": "七层金字塔",
+            "top": 655,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "机器为什么这样造",
+            "top": 1595,
+            "width": 246,
+            "height": 36
+          },
+          {
+            "text": "市场状态机",
+            "top": 3084,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "趋势生命周期",
+            "top": 4634,
+            "width": 185,
+            "height": 36
+          },
+          {
+            "text": "盘面信号的分层",
+            "top": 5499,
+            "width": 215,
+            "height": 36
+          },
+          {
+            "text": "触发器库",
+            "top": 6779,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "对象三层共振",
+            "top": 7969,
+            "width": 185,
+            "height": 36
+          },
+          {
+            "text": "执行复盘",
+            "top": 10331,
+            "width": 123,
+            "height": 36
+          },
+          {
+            "text": "演进",
+            "top": 11664,
+            "width": 62,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 31,
+        "hairlineBottom": 41,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "系统",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 22688,
+        "mainHeight": 20913,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 21009,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 413,
+            "height": 1572,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 1985,
+            "height": 1623,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 3608,
+            "height": 580,
+            "className": "hairline-t py-20 md:py-32"
+          },
+          {
+            "top": 4188,
+            "height": 2573,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 6760,
+            "height": 1616,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 8376,
+            "height": 2061,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 10437,
+            "height": 1865,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 12302,
+            "height": 4544,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 16845,
+            "height": 2047,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 18893,
+            "height": 1422,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 20315,
+            "height": 598,
+            "className": "hairline-t py-16 md:py-24"
+          }
+        ],
+        "h2": [
+          {
+            "text": "七层金字塔",
+            "top": 491,
+            "width": 123,
+            "height": 32
+          },
+          {
+            "text": "机器为什么这样造",
+            "top": 2006,
+            "width": 182,
+            "height": 64
+          },
+          {
+            "text": "市场状态机",
+            "top": 4209,
+            "width": 123,
+            "height": 32
+          },
+          {
+            "text": "趋势生命周期",
+            "top": 6781,
+            "width": 148,
+            "height": 32
+          },
+          {
+            "text": "盘面信号的分层",
+            "top": 8397,
+            "width": 172,
+            "height": 32
+          },
+          {
+            "text": "触发器库",
+            "top": 10458,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "对象三层共振",
+            "top": 12323,
+            "width": 148,
+            "height": 32
+          },
+          {
+            "text": "执行复盘",
+            "top": 16866,
+            "width": 98,
+            "height": 32
+          },
+          {
+            "text": "演进",
+            "top": 18914,
+            "width": 49,
+            "height": 32
+          }
+        ],
+        "hairlineTop": 31,
+        "hairlineBottom": 41,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "journal-ledger",
+      "route": "/journal",
+      "desktop": {
+        "title": "日志",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3264,
+        "mainHeight": 2288,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 2416,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 525,
+            "height": 1100,
+            "className": "border-t border-[rgb(var(--line))] py-12 md:py-16"
+          },
+          {
+            "top": 1625,
+            "height": 344,
+            "className": "py-4 md:py-8"
+          }
+        ],
+        "h2": [],
+        "hairlineTop": 0,
+        "hairlineBottom": 6,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "日志",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 4668,
+        "mainHeight": 2893,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 2989,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 387,
+            "height": 1770,
+            "className": "border-t border-[rgb(var(--line))] py-12 md:py-16"
+          },
+          {
+            "top": 2157,
+            "height": 456,
+            "className": "py-4 md:py-8"
+          }
+        ],
+        "h2": [],
+        "hairlineTop": 0,
+        "hairlineBottom": 6,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "essays",
+      "route": "/essays",
+      "desktop": {
+        "title": "文集",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3148,
+        "mainHeight": 2172,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 2300,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [],
+        "h2": [],
+        "hairlineTop": 0,
+        "hairlineBottom": 7,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "文集",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 4250,
+        "mainHeight": 2475,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 2571,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [],
+        "h2": [],
+        "hairlineTop": 0,
+        "hairlineBottom": 7,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "wuwei",
+      "route": "/wuwei",
+      "desktop": {
+        "title": "无为",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 5234,
+        "mainHeight": 4258,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 4386,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 525,
+            "height": 1366,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 1891,
+            "height": 1677,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 3568,
+            "height": 690,
+            "className": "hairline-t py-20 md:py-28"
+          }
+        ],
+        "h2": [
+          {
+            "text": "止损的艺术",
+            "top": 627,
+            "width": 154,
+            "height": 36
+          },
+          {
+            "text": "情绪不是拿来克服的，是拿来管理的",
+            "top": 1912,
+            "width": 492,
+            "height": 36
+          },
+          {
+            "text": "生活是操作系统，交易是运行其上的高风险程序",
+            "top": 3702,
+            "width": 646,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 10,
+        "hairlineBottom": 0,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "无为",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 8576,
+        "mainHeight": 6801,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 6897,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 387,
+            "height": 2208,
+            "className": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+          },
+          {
+            "top": 2595,
+            "height": 3224,
+            "className": "pb-20 md:pb-28"
+          },
+          {
+            "top": 5819,
+            "height": 982,
+            "className": "hairline-t py-20 md:py-28"
+          }
+        ],
+        "h2": [
+          {
+            "text": "止损的艺术",
+            "top": 465,
+            "width": 123,
+            "height": 32
+          },
+          {
+            "text": "情绪不是拿来克服的，是拿来管理的",
+            "top": 2616,
+            "width": 230,
+            "height": 64
+          },
+          {
+            "text": "生活是操作系统，交易是运行其上的高风险程序",
+            "top": 5921,
+            "width": 266,
+            "height": 96
+          }
+        ],
+        "hairlineTop": 10,
+        "hairlineBottom": 0,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "manifesto",
+      "route": "/manifesto",
+      "desktop": {
+        "title": "宣言",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3728,
+        "mainHeight": 2752,
+        "h1": {
+          "top": 213,
+          "width": 1320,
+          "height": 120
+        },
+        "footer": {
+          "top": 2880,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 497,
+            "height": 333,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 border-t border-[rgb(var(--line))]"
+          },
+          {
+            "top": 830,
+            "height": 337,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 1167,
+            "height": 305,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 1472,
+            "height": 305,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 1777,
+            "height": 277,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 2054,
+            "height": 333,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          }
+        ],
+        "h2": [
+          {
+            "text": "创造与交易",
+            "top": 614,
+            "width": 413,
+            "height": 40
+          },
+          {
+            "text": "计划与应变",
+            "top": 947,
+            "width": 413,
+            "height": 40
+          },
+          {
+            "text": "概率与确定性",
+            "top": 1284,
+            "width": 413,
+            "height": 40
+          },
+          {
+            "text": "价格即共识",
+            "top": 1589,
+            "width": 413,
+            "height": 40
+          },
+          {
+            "text": "风险优先",
+            "top": 1894,
+            "width": 413,
+            "height": 40
+          },
+          {
+            "text": "道法自然",
+            "top": 2171,
+            "width": 413,
+            "height": 40
+          }
+        ],
+        "hairlineTop": 6,
+        "hairlineBottom": 0,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "宣言",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 5681,
+        "mainHeight": 3906,
+        "h1": {
+          "top": 165,
+          "width": 350,
+          "height": 48
+        },
+        "footer": {
+          "top": 4002,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 361,
+            "height": 535,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 border-t border-[rgb(var(--line))]"
+          },
+          {
+            "top": 895,
+            "height": 527,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 1422,
+            "height": 531,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 1952,
+            "height": 563,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 2515,
+            "height": 491,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 3005,
+            "height": 567,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          }
+        ],
+        "h2": [
+          {
+            "text": "创造与交易",
+            "top": 454,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "计划与应变",
+            "top": 988,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "概率与确定性",
+            "top": 1515,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "价格即共识",
+            "top": 2045,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "风险优先",
+            "top": 2608,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "道法自然",
+            "top": 3098,
+            "width": 350,
+            "height": 33
+          }
+        ],
+        "hairlineTop": 6,
+        "hairlineBottom": 0,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "thesis-detail",
+      "route": "/thesis/memory-cycle",
+      "desktop": {
+        "title": "存储周期：价格还在涨，股价已经不跟了",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 8210,
+        "mainHeight": 7234,
+        "h1": {
+          "top": 246,
+          "width": 768,
+          "height": 96
+        },
+        "footer": {
+          "top": 7362,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 638,
+            "height": 277,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 915,
+            "height": 436,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-4xl"
+          },
+          {
+            "top": 1351,
+            "height": 462,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 1813,
+            "height": 1398,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 3210,
+            "height": 3569,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 6779,
+            "height": 301,
+            "className": "hairline-t pt-12 md:pt-16 pb-20 max-w-3xl"
+          }
+        ],
+        "h2": [],
+        "hairlineTop": 7,
+        "hairlineBottom": 2,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "存储周期：价格还在涨，股价已经不跟了",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 14119,
+        "mainHeight": 12343,
+        "h1": {
+          "top": 149,
+          "width": 350,
+          "height": 75
+        },
+        "footer": {
+          "top": 12439,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "max-w-[1400px] mx-auto px-5 md:px-10",
+        "sections": [
+          {
+            "top": 614,
+            "height": 373,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 987,
+            "height": 639,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-4xl"
+          },
+          {
+            "top": 1626,
+            "height": 622,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 2247,
+            "height": 2597,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 4844,
+            "height": 7060,
+            "className": "hairline-t pt-12 md:pt-16 pb-14 max-w-3xl"
+          },
+          {
+            "top": 11904,
+            "height": 285,
+            "className": "hairline-t pt-12 md:pt-16 pb-20 max-w-3xl"
+          }
+        ],
+        "h2": [],
+        "hairlineTop": 7,
+        "hairlineBottom": 2,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    },
+    {
+      "name": "research-long",
+      "route": "/research/report-8",
+      "desktop": {
+        "title": "物理 AI：从硬件量产到泛化闭环",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 11906,
+        "mainHeight": 10930,
+        "h1": {
+          "top": 209,
+          "width": 1320,
+          "height": 240
+        },
+        "footer": {
+          "top": 11058,
+          "width": 1440,
+          "height": 848
+        },
+        "mainClass": "report-page max-w-[1400px] mx-auto px-5 md:px-10 pb-24",
+        "sections": [
+          {
+            "top": 586,
+            "height": 580,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 is-revealed"
+          },
+          {
+            "top": 1166,
+            "height": 645,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 1811,
+            "height": 953,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 2763,
+            "height": 913,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 3676,
+            "height": 1084,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 4760,
+            "height": 919,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 5679,
+            "height": 859,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 6538,
+            "height": 726,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 7264,
+            "height": 697,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 7961,
+            "height": 525,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 8486,
+            "height": 990,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 9476,
+            "height": 783,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 10258,
+            "height": 493,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          }
+        ],
+        "h2": [
+          {
+            "text": "导读 · 研究四格",
+            "top": 666,
+            "width": 413,
+            "height": 36
+          },
+          {
+            "text": "5MIN · 核心论证",
+            "top": 1247,
+            "width": 413,
+            "height": 36
+          },
+          {
+            "text": "01观 · 物理 AI 不是一台更复杂的机器",
+            "top": 1892,
+            "width": 413,
+            "height": 72
+          },
+          {
+            "text": "02常 · 什么才算有效数据",
+            "top": 2844,
+            "width": 413,
+            "height": 36
+          },
+          {
+            "text": "03泛化闭环 · 从一次成功到跨场景复用",
+            "top": 3757,
+            "width": 413,
+            "height": 72
+          },
+          {
+            "text": "04场景付费 · 技术价值如何变成预算",
+            "top": 4841,
+            "width": 413,
+            "height": 72
+          },
+          {
+            "text": "05从订单到现金 · 两道验证不能合并",
+            "top": 5760,
+            "width": 413,
+            "height": 72
+          },
+          {
+            "text": "06判定坐标 · 不给当前位置预写答案",
+            "top": 6619,
+            "width": 413,
+            "height": 72
+          },
+          {
+            "text": "07价值归属 · 量产之后利润留在哪里",
+            "top": 7345,
+            "width": 413,
+            "height": 72
+          },
+          {
+            "text": "08玄 · 仍然不可见",
+            "top": 8042,
+            "width": 413,
+            "height": 36
+          },
+          {
+            "text": "09知止 · 什么会让我改变",
+            "top": 8567,
+            "width": 413,
+            "height": 36
+          },
+          {
+            "text": "10损 · 五个最小跟踪变量",
+            "top": 9557,
+            "width": 413,
+            "height": 36
+          },
+          {
+            "text": "修订记录",
+            "top": 10339,
+            "width": 413,
+            "height": 36
+          }
+        ],
+        "hairlineTop": 18,
+        "hairlineBottom": 32,
+        "brokenImages": []
+      },
+      "mobile": {
+        "title": "物理 AI：从硬件量产到泛化闭环",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 17175,
+        "mainHeight": 15399,
+        "h1": {
+          "top": 161,
+          "width": 350,
+          "height": 96
+        },
+        "footer": {
+          "top": 15495,
+          "width": 390,
+          "height": 1680
+        },
+        "mainClass": "report-page max-w-[1400px] mx-auto px-5 md:px-10 pb-24",
+        "sections": [
+          {
+            "top": 386,
+            "height": 976,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 is-revealed"
+          },
+          {
+            "top": 1362,
+            "height": 1082,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 2443,
+            "height": 1177,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 3621,
+            "height": 1311,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 4931,
+            "height": 1346,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 6277,
+            "height": 1380,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 7657,
+            "height": 1260,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 8916,
+            "height": 1054,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 9971,
+            "height": 1090,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 11061,
+            "height": 794,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 11855,
+            "height": 1331,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 13186,
+            "height": 1324,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          },
+          {
+            "top": 14509,
+            "height": 679,
+            "className": "grid md:grid-cols-12 gap-6 md:gap-10 py-14 md:py-20 hairline-t"
+          }
+        ],
+        "h2": [
+          {
+            "text": "导读 · 研究四格",
+            "top": 442,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "5MIN · 核心论证",
+            "top": 1419,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "01观 · 物理 AI 不是一台更复杂的机器",
+            "top": 2500,
+            "width": 350,
+            "height": 66
+          },
+          {
+            "text": "02常 · 什么才算有效数据",
+            "top": 3678,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "03泛化闭环 · 从一次成功到跨场景复用",
+            "top": 4988,
+            "width": 350,
+            "height": 66
+          },
+          {
+            "text": "04场景付费 · 技术价值如何变成预算",
+            "top": 6334,
+            "width": 350,
+            "height": 66
+          },
+          {
+            "text": "05从订单到现金 · 两道验证不能合并",
+            "top": 7714,
+            "width": 350,
+            "height": 66
+          },
+          {
+            "text": "06判定坐标 · 不给当前位置预写答案",
+            "top": 8973,
+            "width": 350,
+            "height": 66
+          },
+          {
+            "text": "07价值归属 · 量产之后利润留在哪里",
+            "top": 10028,
+            "width": 350,
+            "height": 66
+          },
+          {
+            "text": "08玄 · 仍然不可见",
+            "top": 11118,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "09知止 · 什么会让我改变",
+            "top": 11912,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "10损 · 五个最小跟踪变量",
+            "top": 13243,
+            "width": 350,
+            "height": 33
+          },
+          {
+            "text": "修订记录",
+            "top": 14566,
+            "width": 350,
+            "height": 33
+          }
+        ],
+        "hairlineTop": 18,
+        "hairlineBottom": 32,
+        "brokenImages": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localFailures": []
+    }
+  ]
+}

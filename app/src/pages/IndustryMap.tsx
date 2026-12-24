@@ -332,7 +332,7 @@ export default function IndustryMap() {
                   aria-label="使用说明"
                   aria-expanded={infoOpen}
                   onClick={toggleInfo}
-                  className="block cursor-pointer text-[rgb(var(--ink-3))] hover:text-[rgb(var(--ink))] transition-colors"
+                  className="flex h-11 w-11 -m-3 items-center justify-center cursor-pointer text-[rgb(var(--ink-3))] hover:text-[rgb(var(--ink))] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--cinnabar))]"
                 >
                   <svg width="21" height="21" viewBox="0 0 21 21" fill="none" aria-hidden="true">
                     <circle cx="10.5" cy="10.5" r="9.5" stroke="currentColor" strokeWidth="1" />
@@ -405,9 +405,10 @@ export default function IndustryMap() {
                   >
                     <button
                       type="button"
+                      autoFocus
                       aria-label="关闭使用说明"
                       onClick={closeInfo}
-                      className="absolute top-3.5 right-3.5 p-1 cursor-pointer text-[rgb(var(--ink-3))] hover:text-[rgb(var(--ink))] transition-colors"
+                      className="absolute top-1 right-1 flex h-11 w-11 items-center justify-center cursor-pointer text-[rgb(var(--ink-3))] hover:text-[rgb(var(--ink))] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--cinnabar))]"
                     >
                       <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
                         <path d="M1 1l11 11M12 1L1 12" stroke="currentColor" strokeWidth="1.2" />

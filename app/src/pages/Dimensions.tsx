@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { FOUR_DIMENSIONS, COUNTERCLOCKWISE, DIMENSIONS_NOTE } from '../data/content'
+import { FOUR_DIMENSIONS, CONVERGENCE_DIVERGENCE, COUNTERCLOCKWISE, DIMENSIONS_NOTE } from '../data/content'
 import { Label, PageHead, SectionHead, PolarityTag } from '../components/Bits'
 
 /* 反方向的钟：黑色块依 01 → 09 行进，再回到 01 从头循环。
@@ -34,11 +34,15 @@ export default function Dimensions() {
               </div>
               <p className="font-serif-sc font-bold text-lg md:text-xl mb-5">{d.essence}</p>
               <p className="text-sm md:text-base leading-loose ink-2 mb-8">{d.body}</p>
-              <ul className="space-y-3">
-                {d.rules.map((r, i) => (
-                  <li key={i} className="flex gap-3 text-sm leading-relaxed ink-2 hairline-b pb-3 last:border-0">
-                    <span className={`mt-1.5 shrink-0 w-1.5 h-1.5 ${d.polarity === 'yang' ? 'bg-ink' : 'border border-[rgb(var(--water))]'}`} />
-                    <span>{r}</span>
+              <ul>
+                {d.rules.map((r) => (
+                  <li key={r.clue} className="flex gap-3 hairline-b py-5 first:pt-0 last:border-0 last:pb-0">
+                    <span className={`mt-2 shrink-0 w-1.5 h-1.5 ${d.polarity === 'yang' ? 'bg-ink' : 'border border-[rgb(var(--water))]'}`} />
+                    <div>
+                      <p className="text-sm font-medium leading-relaxed mb-3">{r.clue}</p>
+                      <p className="text-xs leading-relaxed ink-2 mb-2"><span className="ink font-medium">成立：</span>{r.condition}</p>
+                      <p className="text-xs leading-relaxed ink-3"><span className="ink-2 font-medium">反证：</span>{r.counter}</p>
+                    </div>
                   </li>
                 ))}
               </ul>
@@ -46,9 +50,26 @@ export default function Dimensions() {
           ))}
         </div>
         <p className="mt-6 text-sm leading-loose ink-2 max-w-3xl">
-          读法：量价可测，时空不可测。可测的阳面给你入场的位置，不可测的阴面决定你该不该在场。
-          当时空要素强于量价时，往往预示股价向好的质变——阴，有时比阳更有决定权。
+          读法：量价记录已经发生的交易，时空提供位置与尺度。四者共同形成观察，不单独生成行动授权；任何经验线索都要写出成立条件与反证。
         </p>
+      </section>
+
+      {/* ── 收敛与背离 ────────────────────── */}
+      <section className="pb-20 md:pb-28">
+        <SectionHead no="◇" zh={CONVERGENCE_DIVERGENCE.title} en={CONVERGENCE_DIVERGENCE.en} note={CONVERGENCE_DIVERGENCE.note} />
+        <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+          {CONVERGENCE_DIVERGENCE.items.map((item, i) => (
+            <article key={item.name} className="bg-paper p-6 md:p-8">
+              <div className="flex items-baseline justify-between gap-4 hairline-b pb-4 mb-5">
+                <h3 className="font-serif-sc font-bold text-2xl">{item.name}</h3>
+                <Label>{String(i + 1).padStart(2, '0')}</Label>
+              </div>
+              <p className="font-serif-sc font-bold text-lg water mb-4">{item.alias}</p>
+              <p className="text-sm leading-loose ink-2 mb-6">{item.reading}</p>
+              <p className="pt-4 hairline-t text-xs leading-relaxed ink-3">{item.checks}</p>
+            </article>
+          ))}
+        </div>
       </section>
 
       {/* ── 反方向的钟 ────────────────────── */}
@@ -93,23 +114,23 @@ export default function Dimensions() {
         </div>
       </section>
 
-      {/* ── 关键量价法则 ──────────────────── */}
+      {/* ── 关键量价关系 ──────────────────── */}
       <section className="hairline-t py-16 md:py-24">
         <div className="max-w-4xl space-y-10">
           <div>
-            <Label className="block mb-3">法则一</Label>
-            <p className="font-serif-sc font-bold text-2xl md:text-4xl leading-snug">脚踩巨量翻倍涨</p>
+            <Label className="block mb-3">关系一</Label>
+            <p className="font-serif-sc font-bold text-2xl md:text-4xl leading-snug">历史巨量区，需要重新确认</p>
             <p className="mt-4 text-sm md:text-base leading-loose ink-2 max-w-2xl">
-              当时间和空间（均线价格）将历史放量的位置踩在脚下，股价将产生质的飞跃——天量见天价。
-              历史巨量代表曾经的多空分歧；经过时间沉淀站稳之后，分歧转为一致，虚的阻力位转化为实的支撑位。
+              历史放量留下过多空分歧与筹码记忆，但突破不等于站稳。只有时间沉淀、成交和回踩承接共同确认，
+              才能把压力转为支撑作为有效解释；“脚踩巨量”只是观察起点，不是涨幅承诺。
             </p>
           </div>
           <div>
-            <Label className="block mb-3">法则二</Label>
-            <p className="font-serif-sc font-bold text-2xl md:text-4xl leading-snug">有量要有价，量价要配合</p>
+            <Label className="block mb-3">关系二</Label>
+            <p className="font-serif-sc font-bold text-2xl md:text-4xl leading-snug">量价配合，由后续反馈裁决</p>
             <p className="mt-4 text-sm md:text-base leading-loose ink-2 max-w-2xl">
-              天量之后是天价，天价之后防回调。放量滞涨是危险信号，巨量不涨先退场。
-              承接要看关键位置——关键位置决定了趋势与结构的边界。
+              量价齐升、放量滞涨和天量都只是线索，要结合位置、真实流通、广度与价格效率。
+              没有“天量之后必有天价”的固定顺序；关键位置定义结构边界，失效条件决定何时退出。
             </p>
           </div>
         </div>

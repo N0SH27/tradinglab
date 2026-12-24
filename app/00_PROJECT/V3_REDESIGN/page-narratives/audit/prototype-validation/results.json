@@ -1,0 +1,2303 @@
+{
+  "metrics": {
+    "home": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 6672,
+          "h1": "观察变化，\n而非预测未来",
+          "h2Count": 1,
+          "sectionCount": 7,
+          "buttons": 56
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 6453,
+          "h1": "观察变化，\n而非预测未来",
+          "h2Count": 1,
+          "sectionCount": 7,
+          "buttons": 56
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 6354,
+          "h1": "观察变化，\n而非预测未来",
+          "h2Count": 1,
+          "sectionCount": 7,
+          "buttons": 56
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 5298,
+          "h1": "观察变化，\n而非预测未来",
+          "h2Count": 1,
+          "sectionCount": 7,
+          "buttons": 56
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 5448,
+          "h1": "观察变化，\n而非预测未来",
+          "h2Count": 1,
+          "sectionCount": 7,
+          "buttons": 56
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 5458,
+          "h1": "观察变化，\n而非预测未来",
+          "h2Count": 1,
+          "sectionCount": 7,
+          "buttons": 56
+        }
+      }
+    },
+    "world": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 6322,
+          "h1": "一条产业链不是一张名单，而是一组相互等待的 S 曲线。节点越大，产业权重越高；黑实为产业阳、白空为产业阴、半实为转换中——朱砂描边代表估值透支，深水蓝描边代表估值出清。点击任一环节，查看它的观察档案。",
+          "h2Count": 18,
+          "sectionCount": 4,
+          "buttons": 31
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 6090,
+          "h1": "一条产业链不是一张名单，而是一组相互等待的 S 曲线。节点越大，产业权重越高；黑实为产业阳、白空为产业阴、半实为转换中——朱砂描边代表估值透支，深水蓝描边代表估值出清。点击任一环节，查看它的观察档案。",
+          "h2Count": 18,
+          "sectionCount": 4,
+          "buttons": 31
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 6012,
+          "h1": "一条产业链不是一张名单，而是一组相互等待的 S 曲线。节点越大，产业权重越高；黑实为产业阳、白空为产业阴、半实为转换中——朱砂描边代表估值透支，深水蓝描边代表估值出清。点击任一环节，查看它的观察档案。",
+          "h2Count": 18,
+          "sectionCount": 4,
+          "buttons": 31
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 6111,
+          "h1": "一条产业链不是一张名单，而是一组相互等待的 S 曲线。节点越大，产业权重越高；黑实为产业阳、白空为产业阴、半实为转换中——朱砂描边代表估值透支，深水蓝描边代表估值出清。点击任一环节，查看它的观察档案。",
+          "h2Count": 18,
+          "sectionCount": 4,
+          "buttons": 31
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 4809,
+          "h1": "一条产业链不是一张名单，而是一组相互等待的 S 曲线。节点越大，产业权重越高；黑实为产业阳、白空为产业阴、半实为转换中——朱砂描边代表估值透支，深水蓝描边代表估值出清。点击任一环节，查看它的观察档案。",
+          "h2Count": 18,
+          "sectionCount": 4,
+          "buttons": 31
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 4535,
+          "h1": "一条产业链不是一张名单，而是一组相互等待的 S 曲线。节点越大，产业权重越高；黑实为产业阳、白空为产业阴、半实为转换中——朱砂描边代表估值透支，深水蓝描边代表估值出清。点击任一环节，查看它的观察档案。",
+          "h2Count": 18,
+          "sectionCount": 4,
+          "buttons": 31
+        }
+      }
+    },
+    "research": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 12866,
+          "h1": "Anthropic：AI 如何重构工作与就业",
+          "h2Count": 8,
+          "sectionCount": 8,
+          "buttons": 0
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 11757,
+          "h1": "Anthropic：AI 如何重构工作与就业",
+          "h2Count": 8,
+          "sectionCount": 8,
+          "buttons": 0
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 11571,
+          "h1": "Anthropic：AI 如何重构工作与就业",
+          "h2Count": 8,
+          "sectionCount": 8,
+          "buttons": 0
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 8816,
+          "h1": "Anthropic：AI 如何重构工作与就业",
+          "h2Count": 8,
+          "sectionCount": 8,
+          "buttons": 0
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 9027,
+          "h1": "Anthropic：AI 如何重构工作与就业",
+          "h2Count": 8,
+          "sectionCount": 8,
+          "buttons": 0
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 8370,
+          "h1": "Anthropic：AI 如何重构工作与就业",
+          "h2Count": 8,
+          "sectionCount": 8,
+          "buttons": 0
+        }
+      },
+      "sequenceFrames": 10
+    },
+    "thesis": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 26659,
+          "h1": "国产算力：从\"可用\"到\"必须用\"",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 0
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 24048,
+          "h1": "国产算力：从\"可用\"到\"必须用\"",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 0
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 23624,
+          "h1": "国产算力：从\"可用\"到\"必须用\"",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 0
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 17082,
+          "h1": "国产算力：从\"可用\"到\"必须用\"",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 0
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 14703,
+          "h1": "国产算力：从\"可用\"到\"必须用\"",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 0
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 13687,
+          "h1": "国产算力：从\"可用\"到\"必须用\"",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 0
+        }
+      },
+      "sequenceFrames": 16
+    },
+    "system": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 23483,
+          "h1": "先识别状态，\n再决定行动。",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 4
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 21696,
+          "h1": "先识别状态，\n再决定行动。",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 4
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 21325,
+          "h1": "先识别状态，\n再决定行动。",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 4
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 16297,
+          "h1": "先识别状态，\n再决定行动。",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 4
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 16496,
+          "h1": "先识别状态，\n再决定行动。",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 4
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 16243,
+          "h1": "先识别状态，\n再决定行动。",
+          "h2Count": 10,
+          "sectionCount": 12,
+          "buttons": 4
+        }
+      },
+      "sequenceFrames": 19
+    },
+    "journal": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 19089,
+          "h1": "思想不是雕像，\n是河流。",
+          "h2Count": 0,
+          "sectionCount": 32,
+          "buttons": 0
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 18678,
+          "h1": "思想不是雕像，\n是河流。",
+          "h2Count": 0,
+          "sectionCount": 32,
+          "buttons": 0
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 18661,
+          "h1": "思想不是雕像，\n是河流。",
+          "h2Count": 0,
+          "sectionCount": 32,
+          "buttons": 0
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 18667,
+          "h1": "思想不是雕像，\n是河流。",
+          "h2Count": 0,
+          "sectionCount": 32,
+          "buttons": 0
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 17304,
+          "h1": "思想不是雕像，\n是河流。",
+          "h2Count": 0,
+          "sectionCount": 32,
+          "buttons": 0
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 17047,
+          "h1": "思想不是雕像，\n是河流。",
+          "h2Count": 0,
+          "sectionCount": 32,
+          "buttons": 0
+        }
+      }
+    },
+    "ledger": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 16329,
+          "h1": "存储周期：价格还在涨，股价已经不跟了",
+          "h2Count": 3,
+          "sectionCount": 4,
+          "buttons": 0
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 15139,
+          "h1": "存储周期：价格还在涨，股价已经不跟了",
+          "h2Count": 3,
+          "sectionCount": 4,
+          "buttons": 0
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 14856,
+          "h1": "存储周期：价格还在涨，股价已经不跟了",
+          "h2Count": 3,
+          "sectionCount": 4,
+          "buttons": 0
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 13207,
+          "h1": "存储周期：价格还在涨，股价已经不跟了",
+          "h2Count": 3,
+          "sectionCount": 4,
+          "buttons": 0
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 12930,
+          "h1": "存储周期：价格还在涨，股价已经不跟了",
+          "h2Count": 3,
+          "sectionCount": 4,
+          "buttons": 0
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 12818,
+          "h1": "存储周期：价格还在涨，股价已经不跟了",
+          "h2Count": 3,
+          "sectionCount": 4,
+          "buttons": 0
+        }
+      }
+    },
+    "wuwei": {
+      "widths": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "height": 9463,
+          "h1": "无为",
+          "h2Count": 2,
+          "sectionCount": 6,
+          "buttons": 0
+        },
+        "375": {
+          "innerWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "height": 8784,
+          "h1": "无为",
+          "h2Count": 2,
+          "sectionCount": 6,
+          "buttons": 0
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "height": 8388,
+          "h1": "无为",
+          "h2Count": 2,
+          "sectionCount": 6,
+          "buttons": 0
+        },
+        "768": {
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "height": 7721,
+          "h1": "无为",
+          "h2Count": 2,
+          "sectionCount": 6,
+          "buttons": 0
+        },
+        "1024": {
+          "innerWidth": 1024,
+          "scrollWidth": 1024,
+          "bodyScrollWidth": 1024,
+          "height": 8487,
+          "h1": "无为",
+          "h2Count": 2,
+          "sectionCount": 6,
+          "buttons": 0
+        },
+        "1440": {
+          "innerWidth": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "height": 8487,
+          "h1": "无为",
+          "h2Count": 2,
+          "sectionCount": 6,
+          "buttons": 0
+        }
+      }
+    }
+  },
+  "links": [
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/research/report-2",
+      "originalRoute": "#/research/report-2"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/research/report-1",
+      "originalRoute": "#/research/report-1"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/research/report-3",
+      "originalRoute": "#/research/report-3"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/research/report-4",
+      "originalRoute": "#/research/report-4"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/research/report-5",
+      "originalRoute": "#/research/report-5"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/research/report-6",
+      "originalRoute": "#/research/report-6"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/thesis/ai-app",
+      "originalRoute": "#/thesis/ai-app"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "#/thesis/innovative-drug",
+      "originalRoute": "#/thesis/innovative-drug"
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "home",
+      "file": "index.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "#/essays/thesis-writing-os",
+      "originalRoute": "#/essays/thesis-writing-os"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "#/thesis/optical-module",
+      "originalRoute": "#/thesis/optical-module"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "#/essays/thesis-writing-os",
+      "originalRoute": "#/essays/thesis-writing-os"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "#/thesis/ai-app",
+      "originalRoute": "#/thesis/ai-app"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "#/thesis/ai-app",
+      "originalRoute": "#/thesis/ai-app"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "#/essays/thesis-writing-os",
+      "originalRoute": "#/essays/thesis-writing-os"
+    },
+    {
+      "page": "world",
+      "file": "world.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "https://anthropic.com/research/employment-at-anthropic",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "https://github.com/user-attachments/files/34213652/anthropic-employment.pdf",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "#/after-hours/research/company-business",
+      "originalRoute": "#/after-hours/research/company-business"
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "research",
+      "file": "research.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "world.html",
+      "originalRoute": "#/map"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "world.html",
+      "originalRoute": "#/map"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "world.html",
+      "originalRoute": "#/map"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "#/thesis/ai-app",
+      "originalRoute": "#/thesis/ai-app"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "#/thesis/newenergy",
+      "originalRoute": "#/thesis/newenergy"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "#/thesis/optical-module",
+      "originalRoute": "#/thesis/optical-module"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "#/thesis/rare-earth",
+      "originalRoute": "#/thesis/rare-earth"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "#/thesis/innovative-drug",
+      "originalRoute": "#/thesis/innovative-drug"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "#/thesis/innovative-drug-value-capture",
+      "originalRoute": "#/thesis/innovative-drug-value-capture"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "ledger.html#revision-rev-compute-20261206",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "thesis",
+      "file": "thesis.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "#/essays/casino-boss",
+      "originalRoute": "#/essays/casino-boss"
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "wuwei.html",
+      "originalRoute": "#/wuwei"
+    },
+    {
+      "page": "system",
+      "file": "system.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261220",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261213",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261206",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261130",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261129",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261122",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261115",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261108",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261107",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261102",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261025",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261018",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261011",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20261004",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260927",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260921",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260920",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260913",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260906",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260904",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260830",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260809",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260803",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260731",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260729",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260728",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260705",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260625",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#entry-20260521",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/ai-app",
+      "originalRoute": "#/thesis/ai-app"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/innovative-drug",
+      "originalRoute": "#/thesis/innovative-drug"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/newenergy",
+      "originalRoute": "#/thesis/newenergy"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/ai-app",
+      "originalRoute": "#/thesis/ai-app"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/innovative-drug",
+      "originalRoute": "#/thesis/innovative-drug"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/optical-module",
+      "originalRoute": "#/thesis/optical-module"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/optical-module",
+      "originalRoute": "#/thesis/optical-module"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/optical-module",
+      "originalRoute": "#/thesis/optical-module"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/rare-earth",
+      "originalRoute": "#/thesis/rare-earth"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/newenergy",
+      "originalRoute": "#/thesis/newenergy"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html#latest",
+      "originalRoute": ""
+    },
+    {
+      "page": "journal",
+      "file": "journal.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/ai-app",
+      "originalRoute": "#/thesis/ai-app"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/innovative-drug",
+      "originalRoute": "#/thesis/innovative-drug"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/optical-module",
+      "originalRoute": "#/thesis/optical-module"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/innovative-drug-value-capture",
+      "originalRoute": "#/thesis/innovative-drug-value-capture"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "ledger.html#latest",
+      "originalRoute": "#/thesis/memory-cycle"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "thesis.html",
+      "originalRoute": "#/thesis/compute"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/newenergy",
+      "originalRoute": "#/thesis/newenergy"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "#/thesis/robot",
+      "originalRoute": "#/thesis/robot"
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "thesis.html#history",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "journal.html#entry-20261220",
+      "originalRoute": ""
+    },
+    {
+      "page": "ledger",
+      "file": "ledger.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "world.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "research.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "thesis.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "system.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "journal.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "ledger.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "wuwei.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "index.html",
+      "originalRoute": ""
+    },
+    {
+      "page": "wuwei",
+      "file": "wuwei.html",
+      "href": "index.html",
+      "originalRoute": ""
+    }
+  ],
+  "ids": {
+    "index.html": [
+      "home-title",
+      "home-description",
+      "home-dao",
+      "home-plum",
+      "home-research-title",
+      "home-research-grid",
+      "lens-title",
+      "lens-status",
+      "xiao-title",
+      "now-title",
+      "home-now-months",
+      "home-now-grid",
+      "changes-title",
+      "home-changes-list",
+      "home-counts",
+      "home-wuwei-line",
+      "day-dialog",
+      "day-dialog-date",
+      "day-dialog-content"
+    ],
+    "world.html": [
+      "world-title",
+      "world-caption-note",
+      "world-map",
+      "world-status",
+      "world-howto",
+      "world-panels",
+      "world-essay-link",
+      "era-title",
+      "world-era-title",
+      "world-era-track",
+      "world-era-note",
+      "node-archive",
+      "archive-title",
+      "world-node-archive",
+      "path-title",
+      "world-trail",
+      "world-reset"
+    ],
+    "research.html": [
+      "research-mast-left",
+      "research-mast-right",
+      "research-title",
+      "research-question",
+      "research-meta",
+      "research-source",
+      "research-sections",
+      "s1",
+      "five-min",
+      "labor-demand",
+      "productivity",
+      "attention",
+      "hiring-response",
+      "business-model",
+      "limitations",
+      "research-back"
+    ],
+    "thesis.html": [
+      "thesis-top",
+      "thesis-industry",
+      "thesis-title",
+      "thesis-belief-value",
+      "thesis-belief-note",
+      "thesis-although",
+      "thesis-but",
+      "evidence",
+      "evidence-title",
+      "thesis-yang",
+      "thesis-yin",
+      "assumptions-title",
+      "thesis-assumptions",
+      "thesis-invalidation",
+      "review-heading",
+      "thesis-next-review",
+      "history",
+      "history-title",
+      "thesis-history-list",
+      "evidence-list-title",
+      "thesis-evidence-list",
+      "thesis-counter",
+      "thesis-probability-note",
+      "map-title",
+      "thesis-map-list",
+      "index",
+      "index-title",
+      "thesis-registry-intro",
+      "thesis-index-list",
+      "thesis-archive-note",
+      "thesis-ending-title",
+      "thesis-ending-value",
+      "thesis-ending-meta",
+      "thesis-ledger-link"
+    ],
+    "system.html": [
+      "system-title",
+      "system-intro",
+      "states",
+      "state-title",
+      "system-state-selector",
+      "state-status",
+      "system-state-panels",
+      "system-state-note",
+      "layers-title",
+      "system-layer-list",
+      "system-closure",
+      "system-essentials",
+      "system-adaptation",
+      "system-lifecycle",
+      "system-tape",
+      "system-trigger",
+      "system-execution",
+      "system-review-content",
+      "evolution-title",
+      "system-evolution-list",
+      "principles-title",
+      "system-principles",
+      "system-motto",
+      "system-ending-links"
+    ],
+    "journal.html": [
+      "journal-year",
+      "journal-title",
+      "journal-title-note",
+      "journal-shelf",
+      "revision-title",
+      "journal-revisions",
+      "journal-entries",
+      "entry-20261220",
+      "entry-20261213",
+      "entry-20261206",
+      "entry-20261130",
+      "entry-20261129",
+      "entry-20261122",
+      "entry-20261115",
+      "entry-20261108",
+      "entry-20261107",
+      "entry-20261102",
+      "entry-20261025",
+      "entry-20261018",
+      "entry-20261011",
+      "entry-20261004",
+      "entry-20260927",
+      "entry-20260921",
+      "entry-20260920",
+      "entry-20260913",
+      "entry-20260906",
+      "entry-20260904",
+      "entry-20260830",
+      "entry-20260809",
+      "entry-20260803",
+      "entry-20260731",
+      "entry-20260729",
+      "entry-20260728",
+      "entry-20260705",
+      "entry-20260625",
+      "entry-20260521",
+      "journal-quote",
+      "journal-signature"
+    ],
+    "ledger.html": [
+      "latest",
+      "ledger-latest-meta",
+      "ledger-title",
+      "ledger-previous",
+      "ledger-current",
+      "why-title",
+      "ledger-reason",
+      "ledger-latest-evidence",
+      "ledger-latest-note",
+      "ledger-delta-label",
+      "ledger-history",
+      "ledger-count",
+      "history-title",
+      "ledger-events",
+      "revision-rev-memory-cycle-20261220",
+      "revision-rev-compute-20261206",
+      "revision-rev-ai-app-20261130",
+      "revision-rev-compute-20261130",
+      "revision-rev-innovative-drug-20261130",
+      "revision-rev-memory-cycle-20261130",
+      "revision-rev-optical-module-20261130",
+      "revision-rev-robot-20261130",
+      "revision-rev-memory-cycle-20261107",
+      "revision-rev-robot-20260921",
+      "revision-rev-innovative-drug-value-capture-20260904",
+      "revision-rev-robot-20260904",
+      "revision-rev-robot-20260904-2",
+      "revision-rev-memory-cycle-20260830",
+      "revision-rev-compute-20260731",
+      "revision-rev-newenergy-20260705",
+      "revision-rev-robot-20260625",
+      "boundary-title"
+    ],
+    "wuwei.html": [
+      "wuwei-title",
+      "wuwei-intro",
+      "wuwei-opening-quote",
+      "stop-title",
+      "stop-intro",
+      "wuwei-three",
+      "wuwei-truths",
+      "emotion-en",
+      "emotion-title",
+      "wuwei-emotion-list",
+      "life-en",
+      "life-title",
+      "wuwei-life-copy"
+    ]
+  },
+  "interactions": {
+    "home": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回",
+      "NOW 方格：动态 154 格，51 个活跃日期",
+      "日期弹层：点击打开、关闭按钮与 Escape 关闭、焦点返回",
+      "阴阳 Lens：阳、转换、阴三态均更新路径和按钮状态"
+    ],
+    "world": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回",
+      "WORLD：15 个节点逐个打开，HBM／电力入路径，重置有效"
+    ],
+    "research": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回"
+    ],
+    "thesis": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回"
+    ],
+    "system": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回",
+      "SYSTEM：趋势多、震荡、趋势空、情绪冰点四态切换有效"
+    ],
+    "journal": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回",
+      "JOURNAL：卷宗鼠标展开、键盘收起有效"
+    ],
+    "ledger": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回"
+    ],
+    "wuwei": [
+      "共享菜单：Enter 展开、Escape 关闭、焦点返回"
+    ]
+  },
+  "overflow": [],
+  "brokenImages": [],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "badResponses": [],
+  "requestFailures": [],
+  "missingAnchors": [],
+  "placeholderLinks": [],
+  "unknownButtons": []
+}

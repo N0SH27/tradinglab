@@ -1,0 +1,882 @@
+{
+  "checks": [
+    {
+      "name": "home",
+      "width": 390,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 768,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 1024,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "map",
+      "width": 390,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "map",
+      "width": 768,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "map",
+      "width": 1024,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "map",
+      "width": 1440,
+      "additions": 0,
+      "coordinates": [],
+      "chapters": 0,
+      "strokes": 0,
+      "chapterCodes": [],
+      "overflow": 0,
+      "errors": [],
+      "geometryChanges": 0
+    },
+    {
+      "name": "research",
+      "width": 390,
+      "additions": 2,
+      "coordinates": [
+        "导读",
+        "核心论证",
+        "证伪边界"
+      ],
+      "chapters": 13,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "05",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "13"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "research",
+      "width": 768,
+      "additions": 2,
+      "coordinates": [
+        "导读",
+        "核心论证",
+        "证伪边界"
+      ],
+      "chapters": 13,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "05",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "13"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "research",
+      "width": 1024,
+      "additions": 2,
+      "coordinates": [
+        "导读",
+        "核心论证",
+        "证伪边界"
+      ],
+      "chapters": 13,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "05",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "13"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "research",
+      "width": 1440,
+      "additions": 2,
+      "coordinates": [
+        "导读",
+        "核心论证",
+        "证伪边界"
+      ],
+      "chapters": 13,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "05",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "13"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "thesis",
+      "width": 390,
+      "additions": 2,
+      "coordinates": [
+        "当前判断",
+        "改变判断",
+        "修正留痕"
+      ],
+      "chapters": 7,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "thesis",
+      "width": 768,
+      "additions": 2,
+      "coordinates": [
+        "当前判断",
+        "改变判断",
+        "修正留痕"
+      ],
+      "chapters": 7,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "thesis",
+      "width": 1024,
+      "additions": 2,
+      "coordinates": [
+        "当前判断",
+        "改变判断",
+        "修正留痕"
+      ],
+      "chapters": 7,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "thesis",
+      "width": 1440,
+      "additions": 2,
+      "coordinates": [
+        "当前判断",
+        "改变判断",
+        "修正留痕"
+      ],
+      "chapters": 7,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "system",
+      "width": 390,
+      "additions": 2,
+      "coordinates": [
+        "识别状态",
+        "决定行动",
+        "执行复盘"
+      ],
+      "chapters": 11,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "心",
+        "Ⅲ",
+        "Ⅳ",
+        "Ⅴ",
+        "Ⅵ",
+        "Ⅶ",
+        "Ⅷ",
+        "Ⅸ",
+        "守"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "system",
+      "width": 768,
+      "additions": 2,
+      "coordinates": [
+        "识别状态",
+        "决定行动",
+        "执行复盘"
+      ],
+      "chapters": 11,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "心",
+        "Ⅲ",
+        "Ⅳ",
+        "Ⅴ",
+        "Ⅵ",
+        "Ⅶ",
+        "Ⅷ",
+        "Ⅸ",
+        "守"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "system",
+      "width": 1024,
+      "additions": 2,
+      "coordinates": [
+        "识别状态",
+        "决定行动",
+        "执行复盘"
+      ],
+      "chapters": 11,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "心",
+        "Ⅲ",
+        "Ⅳ",
+        "Ⅴ",
+        "Ⅵ",
+        "Ⅶ",
+        "Ⅷ",
+        "Ⅸ",
+        "守"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "system",
+      "width": 1440,
+      "additions": 2,
+      "coordinates": [
+        "识别状态",
+        "决定行动",
+        "执行复盘"
+      ],
+      "chapters": 11,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "心",
+        "Ⅲ",
+        "Ⅳ",
+        "Ⅴ",
+        "Ⅵ",
+        "Ⅶ",
+        "Ⅷ",
+        "Ⅸ",
+        "守"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "journal",
+      "width": 390,
+      "additions": 2,
+      "coordinates": [
+        "最新修正",
+        "季度卷宗",
+        "作者落款"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "journal",
+      "width": 768,
+      "additions": 2,
+      "coordinates": [
+        "最新修正",
+        "季度卷宗",
+        "作者落款"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "journal",
+      "width": 1024,
+      "additions": 2,
+      "coordinates": [
+        "最新修正",
+        "季度卷宗",
+        "作者落款"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "journal",
+      "width": 1440,
+      "additions": 2,
+      "coordinates": [
+        "最新修正",
+        "季度卷宗",
+        "作者落款"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "01",
+        "02",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "wuwei",
+      "width": 390,
+      "additions": 2,
+      "coordinates": [
+        "止损",
+        "情绪",
+        "生活"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "wuwei",
+      "width": 768,
+      "additions": 2,
+      "coordinates": [
+        "止损",
+        "情绪",
+        "生活"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "wuwei",
+      "width": 1024,
+      "additions": 2,
+      "coordinates": [
+        "止损",
+        "情绪",
+        "生活"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "name": "wuwei",
+      "width": 1440,
+      "additions": 2,
+      "coordinates": [
+        "止损",
+        "情绪",
+        "生活"
+      ],
+      "chapters": 3,
+      "strokes": 0,
+      "chapterCodes": [
+        "Ⅰ",
+        "Ⅱ",
+        "03"
+      ],
+      "overflow": 0,
+      "errors": []
+    }
+  ],
+  "interactions": [
+    {
+      "name": "research-390-coordinate",
+      "passed": true,
+      "label": "03证伪边界",
+      "target": "invalidation",
+      "scrollY": 12111,
+      "targetTop": 95.8125,
+      "targetBottom": 1481.5625,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "none"
+    },
+    {
+      "name": "research-1440-coordinate",
+      "passed": true,
+      "label": "03证伪边界",
+      "target": "invalidation",
+      "scrollY": 8794,
+      "targetTop": 96.046875,
+      "targetBottom": 1074.046875,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "block"
+    },
+    {
+      "name": "research-1440-chapters",
+      "passed": true,
+      "total": 13,
+      "read": 12,
+      "current": 1,
+      "lastCurrent": true,
+      "ariaCurrent": 1,
+      "progress": "13 / 13",
+      "currentCoordinates": 1,
+      "railVisible": true
+    },
+    {
+      "name": "research-1440-keyboard-label",
+      "passed": true,
+      "visibility": "visible",
+      "opacity": "1",
+      "focusVisible": true
+    },
+    {
+      "name": "research-1440-reduced-motion",
+      "passed": true,
+      "railDuration": "0s",
+      "dotDuration": "0s",
+      "nameDuration": "0s",
+      "coordinateDuration": "0s",
+      "dotTransform": "none"
+    },
+    {
+      "name": "thesis-390-coordinate",
+      "passed": true,
+      "label": "03修正留痕",
+      "target": "reading-thesis-06",
+      "scrollY": 3694,
+      "targetTop": 96.1875,
+      "targetBottom": 1342.6875,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "none"
+    },
+    {
+      "name": "thesis-1440-coordinate",
+      "passed": true,
+      "label": "03修正留痕",
+      "target": "reading-thesis-06",
+      "scrollY": 2780,
+      "targetTop": 96.265625,
+      "targetBottom": 936.265625,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "block"
+    },
+    {
+      "name": "thesis-1440-chapters",
+      "passed": true,
+      "total": 7,
+      "read": 6,
+      "current": 1,
+      "lastCurrent": true,
+      "ariaCurrent": 1,
+      "progress": "07 / 07",
+      "currentCoordinates": 1,
+      "railVisible": true
+    },
+    {
+      "name": "thesis-1440-keyboard-label",
+      "passed": true,
+      "visibility": "visible",
+      "opacity": "1",
+      "focusVisible": true
+    },
+    {
+      "name": "thesis-1440-reduced-motion",
+      "passed": true,
+      "railDuration": "0s",
+      "dotDuration": "0s",
+      "nameDuration": "0s",
+      "coordinateDuration": "0s",
+      "dotTransform": "none"
+    },
+    {
+      "name": "system-390-coordinate",
+      "passed": true,
+      "label": "03执行复盘",
+      "target": "reading-system-10",
+      "scrollY": 17110,
+      "targetTop": 96.203125,
+      "targetBottom": 2184.4375,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "none"
+    },
+    {
+      "name": "system-1440-coordinate",
+      "passed": true,
+      "label": "03执行复盘",
+      "target": "reading-system-10",
+      "scrollY": 10419,
+      "targetTop": 96.21875,
+      "targetBottom": 1442.8125,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "block"
+    },
+    {
+      "name": "system-1440-chapters",
+      "passed": true,
+      "total": 11,
+      "read": 10,
+      "current": 1,
+      "lastCurrent": true,
+      "ariaCurrent": 1,
+      "progress": "11 / 11",
+      "currentCoordinates": 1,
+      "railVisible": true
+    },
+    {
+      "name": "system-1440-keyboard-label",
+      "passed": true,
+      "visibility": "visible",
+      "opacity": "1",
+      "focusVisible": true
+    },
+    {
+      "name": "system-1440-reduced-motion",
+      "passed": true,
+      "railDuration": "0s",
+      "dotDuration": "0s",
+      "nameDuration": "0s",
+      "coordinateDuration": "0s",
+      "dotTransform": "none"
+    },
+    {
+      "name": "journal-390-coordinate",
+      "passed": true,
+      "label": "03作者落款",
+      "target": "reading-journal-04",
+      "scrollY": 2736,
+      "targetTop": 95.796875,
+      "targetBottom": 375.796875,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "none"
+    },
+    {
+      "name": "journal-1440-coordinate",
+      "passed": true,
+      "label": "03作者落款",
+      "target": "reading-journal-04",
+      "scrollY": 2238,
+      "targetTop": 96.125,
+      "targetBottom": 450.125,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "block"
+    },
+    {
+      "name": "journal-1440-chapters",
+      "passed": true,
+      "total": 3,
+      "read": 2,
+      "current": 1,
+      "lastCurrent": true,
+      "ariaCurrent": 1,
+      "progress": "03 / 03",
+      "currentCoordinates": 1,
+      "railVisible": true
+    },
+    {
+      "name": "journal-1440-keyboard-label",
+      "passed": true,
+      "visibility": "visible",
+      "opacity": "1",
+      "focusVisible": true
+    },
+    {
+      "name": "journal-1440-reduced-motion",
+      "passed": true,
+      "railDuration": "0s",
+      "dotDuration": "0s",
+      "nameDuration": "0s",
+      "coordinateDuration": "0s",
+      "dotTransform": "none"
+    },
+    {
+      "name": "wuwei-390-coordinate",
+      "passed": true,
+      "label": "03生活",
+      "target": "reading-wuwei-04",
+      "scrollY": 6079,
+      "targetTop": 95.90625,
+      "targetBottom": 1077.90625,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "none"
+    },
+    {
+      "name": "wuwei-1440-coordinate",
+      "passed": true,
+      "label": "03生活",
+      "target": "reading-wuwei-04",
+      "scrollY": 3613,
+      "targetTop": 95.875,
+      "targetBottom": 889.875,
+      "viewport": 1000,
+      "current": 1,
+      "currentCoordinates": 1,
+      "lastCoordinateCurrent": true,
+      "railVisible": true,
+      "railDisplay": "block"
+    },
+    {
+      "name": "wuwei-1440-chapters",
+      "passed": true,
+      "total": 3,
+      "read": 2,
+      "current": 1,
+      "lastCurrent": true,
+      "ariaCurrent": 1,
+      "progress": "03 / 03",
+      "currentCoordinates": 1,
+      "railVisible": true
+    },
+    {
+      "name": "wuwei-1440-keyboard-label",
+      "passed": true,
+      "visibility": "visible",
+      "opacity": "1",
+      "focusVisible": true
+    },
+    {
+      "name": "wuwei-1440-reduced-motion",
+      "passed": true,
+      "railDuration": "0s",
+      "dotDuration": "0s",
+      "nameDuration": "0s",
+      "coordinateDuration": "0s",
+      "dotTransform": "none"
+    },
+    {
+      "name": "journal-archive-open-hides-chapters",
+      "passed": true,
+      "visibility": "hidden",
+      "opacity": "0",
+      "pointerEvents": "none"
+    },
+    {
+      "name": "journal-archive-close-restores-chapters",
+      "passed": true,
+      "visibility": "visible",
+      "opacity": "1",
+      "pointerEvents": "auto",
+      "visibleClass": true
+    }
+  ],
+  "failures": [],
+  "summary": {
+    "checks": 28,
+    "interactions": 27,
+    "passedInteractions": 27,
+    "failures": 0
+  }
+}

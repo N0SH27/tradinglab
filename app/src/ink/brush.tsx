@@ -481,7 +481,7 @@ function drawCalliChar(
   ctx.restore()
   ctx.restore()
 }
-export function EdgeStroke({ ch }: { ch: string }) {
+export function EdgeStroke({ ch, mobileSoft = false }: { ch: string; mobileSoft?: boolean }) {
   const ref = useRef<HTMLCanvasElement>(null)
   const [on, setOn] = useState(reducedMotion())
   useEffect(() => {
@@ -569,7 +569,7 @@ export function EdgeStroke({ ch }: { ch: string }) {
       <canvas
         ref={ref}
         aria-hidden="true"
-        className={`pointer-events-none fixed right-0 top-0 z-[-1] h-screen transition-opacity duration-[1400ms] ${on ? 'opacity-100' : 'opacity-0'}`}
+        className={`pointer-events-none fixed right-0 top-0 z-[-1] h-screen transition-opacity duration-[1400ms] motion-reduce:transition-none ${on ? (mobileSoft ? 'opacity-100 max-md:opacity-60' : 'opacity-100') : 'opacity-0'}`}
       />
     </>
   )

@@ -2,7 +2,7 @@ import {
   SYSTEM_PYRAMID, SYSTEM_THREE, SYSTEM_CASINO, SYSTEM_EVOLUTION,
   SYSTEM_PRINCIPLES, MARKET_STATES, SITE,
   SYSTEM_ESSENTIALS, TREND_LIFECYCLE, TAPE_SIGNALS, TRIGGER_SPECS, IF_THEN,
-  EXECUTION_RESONANCE, POSITION_DISCIPLINE, SYSTEM_ADAPTATION, TRADING_REVIEW,
+  EXECUTION_RESONANCE, TIME_RESONANCE, POSITION_DISCIPLINE, SYSTEM_ADAPTATION, TRADING_REVIEW,
 } from '../data/content'
 import { Label, PageHead, SectionHead } from '../components/Bits'
 
@@ -120,6 +120,15 @@ export default function System() {
           <Label className="block mb-3">{SYSTEM_ADAPTATION.en}</Label>
           <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{SYSTEM_ADAPTATION.title}</h3>
           <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{SYSTEM_ADAPTATION.note}</p>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-6">
+            {SYSTEM_ADAPTATION.chain.map((step, i) => (
+              <div key={step} className="bg-paper p-4 md:p-5">
+                <span className="font-mono-num tnum text-[10px] ink-3 block mb-3">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-serif-sc font-bold text-base">{step}</span>
+              </div>
+            ))}
+          </div>
+          <p className="max-w-4xl text-sm leading-loose ink-2 mb-8">{SYSTEM_ADAPTATION.chainNote}</p>
           <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
             {SYSTEM_ADAPTATION.items.map((item) => (
               <article key={item.name} className="bg-paper p-6 md:p-8">
@@ -227,7 +236,7 @@ export default function System() {
         </div>
       </section>
 
-      {/* ── Ⅶ · 执行：三层共振 + 仓位与级别 ── */}
+      {/* ── Ⅶ · 执行：对象分层 + 时间三周期 + 仓位与级别 ── */}
       <section className="pb-20 md:pb-28">
         <SectionHead no="Ⅶ" zh={EXECUTION_RESONANCE.title} en={EXECUTION_RESONANCE.en} note={EXECUTION_RESONANCE.rule} />
         <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
@@ -240,6 +249,33 @@ export default function System() {
           ))}
         </div>
         <p className="max-w-4xl text-base leading-loose ink-2 mb-16">{EXECUTION_RESONANCE.note}</p>
+
+        <div className="hairline-t pt-12 md:pt-16 mb-16">
+          <Label className="block mb-3">{TIME_RESONANCE.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{TIME_RESONANCE.title}</h3>
+          <p className="max-w-4xl font-serif-sc text-lg font-bold leading-relaxed mb-5">{TIME_RESONANCE.rule}</p>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{TIME_RESONANCE.note}</p>
+          <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {TIME_RESONANCE.scales.map((scale) => (
+              <article key={scale.name} className="bg-paper p-6 md:p-8">
+                <Label className="block mb-4">{scale.role}</Label>
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{scale.name}</h4>
+                <p className="text-sm leading-loose ink-2">{scale.desc}</p>
+              </article>
+            ))}
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {TIME_RESONANCE.states.map((state, i) => (
+              <article key={state.name} className="bg-paper p-5 md:p-6">
+                <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')}</span>
+                <h4 className="font-serif-sc font-bold text-lg leading-snug mb-4">{state.name}</h4>
+                <p className="text-xs leading-relaxed ink-2 mb-5">{state.condition}</p>
+                <p className="pt-4 hairline-t text-xs leading-relaxed ink-3">{state.action}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+
         <div className="max-w-4xl">
           <Label className="block mb-2">{POSITION_DISCIPLINE.en}</Label>
           <h3 className="font-serif-sc font-bold text-2xl mb-8">{POSITION_DISCIPLINE.title}</h3>

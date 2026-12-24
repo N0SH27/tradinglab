@@ -1,0 +1,381 @@
+/*
+ * 当前版本：恢复原网格外框，并以两处黑底组织长文阅读节奏。
+ * 只调整原元素的字体、留白、颜色与既有边框；不新增 DOM、文字、目录或装饰。
+ * 首页、产业地图、梅花与书法背景不受影响；移除本文件即可独立撤回。
+ */
+
+/* 全内容页：中文题名自然收束，正文避免孤字与长短突兀。 */
+html[data-reading-route]:not([data-reading-route="original"]) #page-root > main :is(h2, h3) {
+  text-wrap: balance;
+}
+
+html[data-reading-route]:not([data-reading-route="original"]) #page-root > main :is(p, li) {
+  text-wrap: pretty;
+}
+
+html[data-reading-route]:not([data-reading-route="original"]) #page-root > main > div > header > p,
+html[data-reading-route="research"] .report-page > header > p {
+  max-width: 44rem;
+  line-height: 1.9;
+}
+
+/* 既有章节序成为真正的章节题名，而不是放大卡片标题。 */
+html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 {
+  margin-bottom: 3rem;
+}
+
+html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 h2 {
+  font-size: 1.75rem;
+  line-height: 1.35;
+  letter-spacing: 0.015em;
+}
+
+html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 > div > span:last-child {
+  max-width: 34rem;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+
+/* RESEARCH · 长标题按词组换行；包裹层不改变文字与逐字落墨动画。 */
+html[data-reading-route="research"] .report-page > header > h1 {
+  text-wrap: balance;
+}
+
+html[data-reading-route="research"] .report-page > header > h1 .vs-title-phrase {
+  display: inline-block;
+  white-space: pre;
+}
+
+/* RESEARCH · 研究四格与跟踪变量：恢复原有外框，只优化格内阅读。 */
+
+html[data-reading-route="research"] .report-page > section > div:last-child > div.grid.gap-px > div > span.label-sm {
+  margin-bottom: 0.75rem;
+}
+
+html[data-reading-route="research"] .report-page > section > div:last-child > div.grid.gap-px > div > span:nth-child(2) {
+  font-size: 1.125rem;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+
+html[data-reading-route="research"] .report-page > section > div:last-child > div.grid.gap-px > div > p {
+  line-height: 1.9;
+}
+
+html[data-reading-route="research"] .report-page > section > div.space-y-7 > * + * {
+  margin-top: 2rem;
+}
+
+html[data-reading-route="research"] .report-page > section > div:first-child > h2 {
+  font-size: 1.875rem;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+}
+
+html[data-reading-route="research"] .report-page pre {
+  padding: 1rem 0;
+  border: 0;
+  line-height: 1.9;
+}
+
+/* 返回研究索引：从按钮收为一个明确的文字出口。 */
+html[data-reading-route="research"] .report-page > div:last-child > a.btn-line,
+html[data-reading-route="thesis"] article > div.hairline-t.py-14 > a.btn-line {
+  padding: 0.5rem 0;
+  border: 0;
+  background: transparent;
+  color: rgb(var(--ink));
+  text-underline-offset: 0.45em;
+  transition: color 240ms var(--ease-touch);
+}
+
+html[data-reading-route="research"] .report-page > div:last-child > a.btn-line:is(:hover, :focus-visible),
+html[data-reading-route="thesis"] article > div.hairline-t.py-14 > a.btn-line:is(:hover, :focus-visible) {
+  border: 0;
+  background: transparent;
+  color: rgb(var(--cinnabar));
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+/* THESIS · 指标与阴阳论据：只保留阅读所需的分组和间距。 */
+html[data-reading-route="thesis"] article > header > div.grid.gap-px {
+  gap: 0.75rem 1.5rem;
+  padding: 0.75rem 0;
+  border: 0;
+  border-top: 1px solid rgb(var(--line));
+  border-bottom: 1px solid rgb(var(--line));
+  background: transparent;
+}
+
+html[data-reading-route="thesis"] article > header > div.grid.gap-px > div {
+  padding: 0.75rem 0;
+}
+
+html[data-reading-route="thesis"] article > section > div.grid.gap-px {
+  gap: 2.5rem;
+  border: 0;
+  background: transparent;
+}
+
+html[data-reading-route="thesis"] article > section > div.grid.gap-px > div {
+  padding: 0;
+}
+
+html[data-reading-route="thesis"] article > section > div.grid.gap-px > div > ul {
+  display: grid;
+  gap: 1.25rem;
+}
+
+/* SYSTEM / WUWEI · 表格、卡阵与分栏全部保留原有外框和格线。 */
+
+/* JOURNAL · 修正记录优先读“题名 → 变化 → 原因”，日期退为稳定坐标。 */
+html[data-reading-route="journal"] section a.ink-row {
+  row-gap: 0.875rem;
+}
+
+html[data-reading-route="journal"] section a.ink-row > span:nth-child(2) {
+  line-height: 1.55;
+}
+
+html[data-reading-route="journal"] section a.ink-row > span:nth-child(3) {
+  letter-spacing: -0.035em;
+}
+
+html[data-reading-route="journal"] section a.ink-row > span:last-child {
+  line-height: 1.9;
+}
+
+/* WUWEI · 长段落收紧到舒适行宽，题眼与六条真相仍用原有顺序。 */
+html[data-reading-route="wuwei"] #page-root > main section > div.max-w-4xl > div.space-y-8 {
+  max-width: 46rem;
+}
+
+@media (max-width: 767px) {
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 > div > div {
+    flex-wrap: wrap;
+    row-gap: 0.75rem;
+  }
+
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 h2 {
+    min-width: 0;
+    flex: 1 1 auto;
+    white-space: normal;
+    text-wrap: pretty;
+  }
+
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 > div > div > .label-sm {
+    flex: 1 1 100%;
+    line-height: 1.7;
+  }
+
+  html[data-reading-route="thesis"] article > header > div.grid.gap-px > div:nth-child(3) > span:last-child {
+    font-size: 0.8125rem;
+    line-height: 1.7;
+    letter-spacing: 0.04em;
+  }
+}
+
+@media (min-width: 768px) {
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 {
+    margin-bottom: 4rem;
+  }
+
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > main section > div.hairline-t.pt-5 h2 {
+    font-size: clamp(1.875rem, 2.4vw, 2.375rem);
+  }
+
+  /* 研究报告：拉长章节之间的呼吸，但不改变双栏和原内容顺序。 */
+  html[data-reading-route="research"] .report-page > section {
+    padding-top: 5.5rem;
+    padding-bottom: 5.5rem;
+  }
+
+  html[data-reading-route="research"] .report-page > section > div:last-child > div.grid.gap-px > div > span:nth-child(2) {
+    font-size: 1.25rem;
+  }
+
+  html[data-reading-route="research"] .report-page > section > div:first-child > h2 {
+    font-size: clamp(1.875rem, 2.35vw, 2.375rem);
+  }
+
+  html[data-reading-route="research"] .report-page table :is(th, td) {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  /* 命题：核心判断是页内唯一的大段落，其余证据仍回到正文。 */
+  html[data-reading-route="thesis"] article > header > div.grid.gap-px {
+    grid-template-columns: 0.8fr 1fr 1.35fr 1.15fr;
+    gap: 2rem;
+    padding: 1rem 0;
+  }
+
+  html[data-reading-route="thesis"] article > section > div.grid.gap-px {
+    gap: 4rem;
+  }
+
+  html[data-reading-route="thesis"] article > section > p.font-serif-sc.font-bold.text-lg {
+    max-width: 43rem;
+    font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+    line-height: 1.7;
+  }
+
+  html[data-reading-route="system"] #page-root > main section.pb-20,
+  html[data-reading-route="wuwei"] #page-root > main section.pb-20 {
+    padding-bottom: clamp(6.5rem, 8vw, 8rem);
+  }
+
+  html[data-reading-route="system"] #page-root > main section ol.space-y-6 > li,
+  html[data-reading-route="wuwei"] #page-root > main section ol.space-y-6 > li {
+    line-height: 1.9;
+  }
+
+  /* 日志：数值是行内的视觉锚点，解释文字仍保持安静。 */
+  html[data-reading-route="journal"] section a.ink-row {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  html[data-reading-route="journal"] section a.ink-row > span:last-child {
+    font-size: 0.9375rem;
+  }
+}
+
+/* 黑白节奏试验 · 只借用出版物跨页的停顿，不新增图形、符号或内容。 */
+html[data-reading-route="system"] #page-root > main section.hairline-t.py-20 {
+  margin-right: -1.25rem;
+  margin-left: -1.25rem;
+  padding-right: 1.25rem;
+  padding-left: 1.25rem;
+  border-top-color: rgb(var(--ink));
+  background: rgb(var(--ink));
+  color: rgb(var(--paper));
+}
+
+html[data-reading-route="system"] #page-root > main section.hairline-t.py-20 .label-sm,
+html[data-reading-route="system"] #page-root > main section.hairline-t.py-20 .ink-3 {
+  color: rgb(var(--paper) / 0.62);
+}
+
+html[data-reading-route="system"] #page-root > main section.hairline-t.py-20 .ink-2 {
+  color: rgb(var(--paper) / 0.74);
+}
+
+html[data-reading-route="system"] #page-root > main section.hairline-t.py-20 p.font-serif-sc.font-black {
+  color: rgb(var(--paper));
+}
+
+html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 {
+  max-width: none;
+  margin-right: -1.25rem;
+  margin-left: -1.25rem;
+  background: rgb(var(--ink));
+}
+
+html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div {
+  padding: 2rem 1.25rem;
+  border-top: 1px solid rgb(var(--paper) / 0.18);
+  background: rgb(var(--ink));
+  color: rgb(var(--paper));
+}
+
+html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div > span {
+  color: rgb(var(--paper) / 0.55);
+}
+
+html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div > p {
+  color: rgb(var(--paper) / 0.78);
+}
+
+html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:is(:nth-child(2), :nth-child(4)) > p {
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.85;
+  color: rgb(var(--paper));
+}
+
+html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(3) > p {
+  font-size: 1.375rem;
+  color: rgb(var(--paper));
+}
+
+@media (min-width: 768px) {
+  html[data-reading-route="system"] #page-root > main section.hairline-t.py-20 {
+    margin-right: -2.5rem;
+    margin-left: -2.5rem;
+    padding-right: 2.5rem;
+    padding-left: 2.5rem;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 {
+    margin-right: -2.5rem;
+    margin-left: -2.5rem;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div {
+    padding: 2.5rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  /* 1 为引入；2、3、4 横向构成核心组；5、6 回到双倍行宽收束。 */
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(1) {
+    grid-column: 1 / -1;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(2) {
+    grid-column: 1 / span 3;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(3) {
+    grid-column: 4 / span 6;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(4) {
+    grid-column: 10 / span 3;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(5) {
+    grid-column: 1 / span 6;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(6) {
+    grid-column: 7 / span 6;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:is(:nth-child(2), :nth-child(3), :nth-child(4)) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.75rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(3) {
+    justify-content: center;
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:is(:nth-child(2), :nth-child(4)) > p {
+    font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+  }
+
+  html[data-reading-route="wuwei"] #page-root > main section.hairline-t.pt-14 .max-w-4xl.space-y-0 > div:nth-child(3) > p {
+    font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+    line-height: 1.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-reading-route="research"] .report-page > div:last-child > a.btn-line,
+  html[data-reading-route="thesis"] article > div.hairline-t.py-14 > a.btn-line {
+    transition: none;
+  }
+}

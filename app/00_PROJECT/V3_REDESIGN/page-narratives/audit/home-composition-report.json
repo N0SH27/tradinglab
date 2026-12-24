@@ -1,0 +1,359 @@
+{
+  "checks": [
+    {
+      "name": "no-horizontal-overflow",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "home-route-is-isolated",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "title-line-break-preserved",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "six-research-cards-preserved",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "original-title-has-no-experimental-mask",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-plum-is-static",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "original-hero-layout-restored",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "plum-only-slightly-enlarged",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "original-plum-position-restored",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "card-faces-do-not-overflow",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "no-browser-errors",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "original-text-preserved",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "original-links-preserved",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "original-images-and-plum-src-preserved",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "original-headings-preserved",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "no-extra-dom-added",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "mobile-single-column-grid",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "name": "no-horizontal-overflow",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "home-route-is-isolated",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "title-line-break-preserved",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "six-research-cards-preserved",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "original-title-has-no-experimental-mask",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-plum-is-static",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "original-hero-layout-restored",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "plum-only-slightly-enlarged",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "original-plum-position-restored",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "card-faces-do-not-overflow",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "no-browser-errors",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "tablet-two-column-grid",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "name": "no-horizontal-overflow",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "home-route-is-isolated",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "title-line-break-preserved",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "six-research-cards-preserved",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "original-title-has-no-experimental-mask",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-plum-is-static",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "original-hero-layout-restored",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "plum-only-slightly-enlarged",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "original-plum-position-restored",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "card-faces-do-not-overflow",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "no-browser-errors",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "tablet-two-column-grid",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "name": "no-horizontal-overflow",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "home-route-is-isolated",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "title-line-break-preserved",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "six-research-cards-preserved",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "original-title-has-no-experimental-mask",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-plum-is-static",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "original-hero-layout-restored",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "plum-only-slightly-enlarged",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "original-plum-position-restored",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "card-faces-do-not-overflow",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "no-browser-errors",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "original-text-preserved",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "original-links-preserved",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "original-images-and-plum-src-preserved",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "original-headings-preserved",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "no-extra-dom-added",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "wide-narrow-narrow-first-row",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "narrow-narrow-wide-second-row",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "name": "first-card-flips-to-back",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "explore-target-preserved",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "first-card-flips-back",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "explore-link-navigates",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "plum-breathes-without-pointer",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "plum-does-not-follow-pointer",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "live-reduced-motion-change-stops-plum",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "leaving-home-removes-all-home-markers",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "leaving-home-resets-and-detaches-plum",
+      "width": null,
+      "passed": true
+    },
+    {
+      "name": "interaction-browser-errors",
+      "width": null,
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "interactions": [
+    "flip-open",
+    "flip-close",
+    "explore-navigation",
+    "plum-breath",
+    "plum-no-pointer",
+    "reduced-motion-live",
+    "route-cleanup"
+  ]
+}

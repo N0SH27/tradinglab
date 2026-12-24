@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TradingLabb HOME 页面叙事原型，保留品牌序章、真实观察日历、普通箭头与账本派生梅花。">
+  <title>HOME · TradingLabb 页面叙事原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/brand.css">
+  <script src="assets/prototypes.js" defer></script>
+  <script type="module" src="assets/content.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header shell"><div class="site-header__inner"><a class="brand" href="index.html" aria-label="TradingLabb 首页原型"><span class="brand__name">TradingLabb</span><span class="brand__author">HSN</span></a><details class="prototype-menu"><summary>PAGE INDEX <span class="prototype-note">DRAFT</span></summary><ol class="prototype-menu__list"><li><a href="index.html" aria-current="page">HOME <span>品牌序章</span></a></li><li><a href="world.html">WORLD <span>世界图景</span></a></li><li><a href="research.html">RESEARCH <span>独立出版物</span></a></li><li><a href="thesis.html">THESIS <span>判断档案</span></a></li><li><a href="system.html">SYSTEM <span>操作秩序</span></a></li><li><a href="journal.html">JOURNAL <span>时间档案</span></a></li><li><a href="ledger.html">LEDGER <span>认知账本</span></a></li><li><a href="wuwei.html">WUWEI <span>无为</span></a></li></ol></details></div></header>
+  <main>
+    <section class="home-hero shell" aria-labelledby="home-title">
+      <div><h1 class="home-hero__title" id="home-title">观察变化，<br>而非预测未来</h1><div class="home-hero__copy" id="home-description"></div><p class="home-hero__dao" id="home-dao"></p></div>
+      <img class="home-plum" id="home-plum" src="assets/plum-sparse.png" alt="由真实账本派生的状态梅花" width="190" height="220">
+    </section>
+    <section class="home-research" aria-labelledby="home-research-title"><div class="shell"><p class="micro muted" id="home-research-title">RESEARCH · 当前值得探索的研究</p><div class="home-research__grid" id="home-research-grid"></div></div></section>
+    <section class="home-lens" aria-labelledby="lens-title"><div class="shell home-lens__grid"><div><p class="micro muted">POLARITY LENS</p><h2 class="section-title" id="lens-title" style="margin-top:24px">变化，<br>不是线性的。</h2><p class="muted" style="margin-top:20px">我不预测拐点，只观察阴阳消长的速度。</p><div class="lens-controls" role="group" aria-label="阴阳视图滤镜"><button class="lens-button" type="button" data-lens="yang" aria-pressed="false"><span>阳</span><span>YANG</span></button><button class="lens-button" type="button" data-lens="turn" aria-pressed="false"><span>转换</span><span>TURN</span></button><button class="lens-button" type="button" data-lens="yin" aria-pressed="false"><span>阴</span><span>YIN</span></button></div><p class="micro muted" id="lens-status" role="status" style="margin-top:16px">完整切片</p></div><div class="lens-visual" aria-label="阴阳状态的路径切片示意图"><svg viewBox="0 0 700 380" role="img" aria-labelledby="xiao-title"><title id="xiao-title">不同状态的路径密度变化</title><g data-lens-path="yin" class="lens-path" fill="none" stroke="oklch(45% 0.05 237)" stroke-width="1"><path d="M40 270 C180 120 310 350 670 120"/><path d="M40 290 C180 140 310 370 670 140" opacity=".55"/><path d="M40 310 C180 160 310 390 670 160" opacity=".28"/></g><g data-lens-path="turn" class="lens-path" fill="none" stroke="oklch(52% 0.17 29)" stroke-width="1.2"><path d="M40 190 C190 30 410 350 670 170"/><circle cx="355" cy="208" r="7" fill="oklch(98.5% 0.002 90)"/></g><g data-lens-path="yang" class="lens-path" fill="none" stroke="oklch(3% 0 0)" stroke-width="1.4"><path d="M40 320 C210 290 420 90 670 52"/><path d="M40 335 C210 305 420 105 670 67" opacity=".5"/></g></svg></div></div></section>
+    <section class="home-now" aria-labelledby="now-title"><div class="shell"><p class="micro muted" id="now-title">NOW · 正在观察的变化</p><div class="now-grid-wrap"><div class="now-months micro" id="home-now-months" aria-hidden="true"></div><div class="now-grid" id="home-now-grid" data-now-grid aria-label="前五个月至后两个月的真实观察与验证锚点"></div></div><p class="prototype-note" style="margin-top:16px">墨格为已发生观察，朱砂空格为待验证锚点；点击有记录的日期阅读原文摘要。</p></div></section>
+    <section class="home-changes" aria-labelledby="changes-title"><div class="shell"><p class="micro muted" id="changes-title">WHAT CHANGED</p><div id="home-changes-list" style="margin-top:24px;border-top:1px solid var(--rule-quiet)"></div></div></section>
+    <section class="home-wuwei shell"><p class="micro muted" id="home-counts"></p><p id="home-wuwei-line" style="margin-top:24px"></p><a class="text-link micro muted" href="wuwei.html">WUWEI →</a></section>
+    <section class="home-ending shell"><p class="home-ending__seal">HSN</p><blockquote>反者道之动，<br>弱者道之用<span class="cinnabar">。</span></blockquote><p class="num small">HSN · TRADINGLABB</p></section>
+  </main>
+  <div class="day-dialog" id="day-dialog" role="dialog" aria-modal="true" aria-labelledby="day-dialog-date" hidden><div class="day-dialog__panel"><div class="day-dialog__head"><p class="micro muted" id="day-dialog-date"></p><button class="text-link small" type="button" data-close-day aria-label="关闭日期观察">关闭 ×</button></div><div class="day-dialog__content" id="day-dialog-content"></div><button class="day-dialog__scrim" type="button" data-close-day aria-label="关闭日期观察"></button></div></div>
+  <footer class="page-footer shell"><div class="page-footer__inner micro"><span>DRAFT · 未接入正式站</span><a href="world.html">下一原型 · WORLD →</a></div></footer>
+</body>
+</html>

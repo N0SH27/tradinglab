@@ -1,0 +1,463 @@
+{
+  "checks": [
+    {
+      "name": "home",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 8150,
+      "afterHeight": 8150
+    },
+    {
+      "name": "home",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 8147,
+      "afterHeight": 8147
+    },
+    {
+      "name": "home",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 8149,
+      "afterHeight": 8149
+    },
+    {
+      "name": "home",
+      "width": 768,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 6801,
+      "afterHeight": 6801
+    },
+    {
+      "name": "home",
+      "width": 1024,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 6400,
+      "afterHeight": 6400
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 6312,
+      "afterHeight": 6312
+    },
+    {
+      "name": "world",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 4582,
+      "afterHeight": 4582
+    },
+    {
+      "name": "world",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 4370,
+      "afterHeight": 4370
+    },
+    {
+      "name": "world",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 4327,
+      "afterHeight": 4327
+    },
+    {
+      "name": "world",
+      "width": 768,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 4219,
+      "afterHeight": 4219
+    },
+    {
+      "name": "world",
+      "width": 1024,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 3260,
+      "afterHeight": 3260
+    },
+    {
+      "name": "world",
+      "width": 1440,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 3089,
+      "afterHeight": 3089
+    },
+    {
+      "name": "research",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 19895,
+      "afterHeight": 19895
+    },
+    {
+      "name": "research",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 18305,
+      "afterHeight": 18305
+    },
+    {
+      "name": "research",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 17577,
+      "afterHeight": 17577
+    },
+    {
+      "name": "research",
+      "width": 768,
+      "intended": 103,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 15506,
+      "afterHeight": 15562
+    },
+    {
+      "name": "research",
+      "width": 1024,
+      "intended": 103,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 13142,
+      "afterHeight": 13176
+    },
+    {
+      "name": "research",
+      "width": 1440,
+      "intended": 102,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 12299,
+      "afterHeight": 12332
+    },
+    {
+      "name": "thesis",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 17071,
+      "afterHeight": 17071
+    },
+    {
+      "name": "thesis",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 14857,
+      "afterHeight": 14857
+    },
+    {
+      "name": "thesis",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 14499,
+      "afterHeight": 14499
+    },
+    {
+      "name": "thesis",
+      "width": 768,
+      "intended": 130,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 9698,
+      "afterHeight": 9742
+    },
+    {
+      "name": "thesis",
+      "width": 1024,
+      "intended": 130,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 8804,
+      "afterHeight": 8825
+    },
+    {
+      "name": "thesis",
+      "width": 1440,
+      "intended": 129,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 8804,
+      "afterHeight": 8825
+    },
+    {
+      "name": "system",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 25550,
+      "afterHeight": 25550
+    },
+    {
+      "name": "system",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 23689,
+      "afterHeight": 23689
+    },
+    {
+      "name": "system",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 23131,
+      "afterHeight": 23131
+    },
+    {
+      "name": "system",
+      "width": 768,
+      "intended": 117,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 16805,
+      "afterHeight": 16861
+    },
+    {
+      "name": "system",
+      "width": 1024,
+      "intended": 117,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 14458,
+      "afterHeight": 14492
+    },
+    {
+      "name": "system",
+      "width": 1440,
+      "intended": 116,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 14057,
+      "afterHeight": 14090
+    },
+    {
+      "name": "journal",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 5241,
+      "afterHeight": 5241
+    },
+    {
+      "name": "journal",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 4987,
+      "afterHeight": 4987
+    },
+    {
+      "name": "journal",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 4887,
+      "afterHeight": 4887
+    },
+    {
+      "name": "journal",
+      "width": 768,
+      "intended": 127,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 4490,
+      "afterHeight": 4546
+    },
+    {
+      "name": "journal",
+      "width": 1024,
+      "intended": 127,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 3759,
+      "afterHeight": 3792
+    },
+    {
+      "name": "journal",
+      "width": 1440,
+      "intended": 126,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 3664,
+      "afterHeight": 3698
+    },
+    {
+      "name": "wuwei",
+      "width": 320,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 9728,
+      "afterHeight": 9728
+    },
+    {
+      "name": "wuwei",
+      "width": 375,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 9047,
+      "afterHeight": 9047
+    },
+    {
+      "name": "wuwei",
+      "width": 390,
+      "intended": 0,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 8932,
+      "afterHeight": 8932
+    },
+    {
+      "name": "wuwei",
+      "width": 768,
+      "intended": 103,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 6649,
+      "afterHeight": 6705
+    },
+    {
+      "name": "wuwei",
+      "width": 1024,
+      "intended": 103,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 5718,
+      "afterHeight": 5752
+    },
+    {
+      "name": "wuwei",
+      "width": 1440,
+      "intended": 102,
+      "unexpected": [],
+      "geometry": [],
+      "errors": [],
+      "beforeHeight": 5479,
+      "afterHeight": 5512
+    }
+  ],
+  "interactions": [
+    {
+      "name": "system-related-link",
+      "passed": true,
+      "opacity": "1",
+      "color": "rgb(61, 90, 108)",
+      "href": "#/essays/casino-boss"
+    },
+    {
+      "name": "journal-thesis-link",
+      "passed": true,
+      "transform": "matrix(1, 0, 0, 1, 4, 0)",
+      "href": "#/thesis/memory-cycle"
+    },
+    {
+      "name": "journal-reduced-motion",
+      "passed": true,
+      "transform": "none"
+    },
+    {
+      "name": "thesis-map-link",
+      "passed": true,
+      "transform": "matrix(1, 0, 0, 1, 4, 0)",
+      "href": "#/map"
+    },
+    {
+      "name": "thesis-journal-path",
+      "passed": true,
+      "hash": "#/journal"
+    }
+  ],
+  "failures": [],
+  "sticky": {
+    "passed": true,
+    "position": "sticky",
+    "titleTop": 96,
+    "titleBottom": 143.375,
+    "sectionBottom": 777.375
+  }
+}

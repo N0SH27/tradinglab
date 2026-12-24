@@ -1,0 +1,64 @@
+/* 首页实验：首屏维持原排版；只保留研究卡节奏与梅花轻微呼吸。 */
+html[data-page-route='home'] .home-research-grid[data-reveal] {
+  transform: none;
+}
+
+html[data-page-route='home'] .home-plum {
+  transform-origin: 50% 100%;
+}
+
+html[data-page-route='home'] .home-plum img {
+  height: 112px;
+}
+
+@media (min-width: 768px) {
+  html[data-page-route='home'] .home-plum img {
+    height: clamp(158px, 11.5vw, 168px);
+  }
+}
+
+@media (min-width: 1200px) {
+  html[data-page-route='home'] .home-research-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  html[data-page-route='home'] .home-research-card {
+    grid-column: span 3;
+    min-height: 360px;
+  }
+
+  html[data-page-route='home'] .home-research-card:nth-child(1),
+  html[data-page-route='home'] .home-research-card:nth-child(6) {
+    grid-column: span 6;
+  }
+
+  html[data-page-route='home'] .home-research-card:nth-child(1) > button > .font-serif-sc,
+  html[data-page-route='home'] .home-research-card:nth-child(6) > button > .font-serif-sc {
+    max-width: 22ch;
+    font-size: clamp(1.5rem, 2vw, 1.9rem);
+  }
+
+  html[data-page-route='home'] .home-research-card:nth-child(1) > button > .leading-\[1\.85\],
+  html[data-page-route='home'] .home-research-card:nth-child(6) > button > .leading-\[1\.85\] {
+    max-width: 48ch;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  html[data-page-route='home'] .home-research-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  html[data-page-route='home'] .home-research-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-page-route='home'] .home-plum {
+    transform: none !important;
+  }
+}

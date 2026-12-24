@@ -176,7 +176,7 @@ function ArchiveIndex({
                     type="button"
                     aria-pressed={active}
                     onClick={() => setCategory(item)}
-                    className={`group flex items-baseline justify-between gap-5 text-left md:py-2.5 transition-colors ${
+                    className={`group flex min-h-11 cursor-pointer items-baseline justify-between gap-5 py-2 text-left md:py-2.5 transition-colors ${
                       active ? 'ink' : 'ink-3 hover:text-[rgb(var(--ink))]'
                     }`}
                   >
@@ -400,12 +400,12 @@ export default function Essays() {
       />
 
       <div className="flex items-end justify-between gap-5 mb-7 md:mb-9">
-        <div className="flex items-baseline gap-7 md:gap-10" aria-label="文集呈现方式">
+        <div className="flex items-baseline gap-7 md:gap-10" role="group" aria-label="文集呈现方式">
           <button
             type="button"
             aria-pressed={view === 'stream'}
             onClick={() => setView('stream')}
-            className={`pb-3 border-b text-sm md:text-base tracking-[0.12em] transition-colors ${
+            className={`min-h-11 cursor-pointer pb-3 border-b text-sm md:text-base tracking-[0.12em] transition-colors ${
               view === 'stream' ? 'ink border-[rgb(var(--ink))]' : 'ink-3 border-transparent hover:text-[rgb(var(--ink))]'
             }`}
           >
@@ -415,7 +415,7 @@ export default function Essays() {
             type="button"
             aria-pressed={view === 'archive'}
             onClick={() => setView('archive')}
-            className={`pb-3 border-b text-sm md:text-base tracking-[0.12em] transition-colors ${
+            className={`min-h-11 cursor-pointer pb-3 border-b text-sm md:text-base tracking-[0.12em] transition-colors ${
               view === 'archive' ? 'ink border-[rgb(var(--ink))]' : 'ink-3 border-transparent hover:text-[rgb(var(--ink))]'
             }`}
           >

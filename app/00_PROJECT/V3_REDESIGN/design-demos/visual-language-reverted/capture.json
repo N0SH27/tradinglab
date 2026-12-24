@@ -1,0 +1,48 @@
+{
+  "runAt": "2026-12-23T04:40:07.538Z",
+  "browser": "159.0.8154.108",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 6268,
+        "brokenImages": [],
+        "plum": {
+          "src": "ink/plum-sparse.png",
+          "complete": true,
+          "naturalWidth": 1024
+        }
+      }
+    },
+    "mobile": {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 7999,
+        "brokenImages": [],
+        "plum": {
+          "src": "ink/plum-sparse.png",
+          "complete": true,
+          "naturalWidth": 1024
+        }
+      }
+    }
+  }
+}

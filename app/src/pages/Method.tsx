@@ -1,5 +1,5 @@
 import {
-  METHOD_LOOP, METHOD_GATE, METHOD_TIMING, METHOD_ATTRIBUTION, METHOD_EVIDENCE, METHOD_ANOMALY, METHOD_REVISION, METHOD_CONSTRAINT,
+  METHOD_LOOP, METHOD_GATE, METHOD_TIMING, METHOD_ATTRIBUTION, METHOD_DEDUCTION, METHOD_EVIDENCE, METHOD_ANOMALY, METHOD_REVISION, METHOD_CONSTRAINT,
 } from '../data/content'
 import { Label, PageHead, SectionHead } from '../components/Bits'
 
@@ -111,6 +111,21 @@ export default function Method() {
             ))}
           </div>
           <p className="max-w-4xl mt-8 text-sm leading-loose ink-2">{METHOD_ATTRIBUTION.proxies}</p>
+          <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+            <Label className="block mb-3">{METHOD_DEDUCTION.en}</Label>
+            <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{METHOD_DEDUCTION.title}</h3>
+            <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{METHOD_DEDUCTION.note}</p>
+            <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+              {METHOD_DEDUCTION.steps.map((step, i) => (
+                <article key={step.name} className="bg-paper p-5 md:p-6">
+                  <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')}</span>
+                  <h4 className="font-serif-sc font-bold text-xl mb-3">{step.name}</h4>
+                  <p className="text-sm font-medium leading-relaxed water mb-5">{step.question}</p>
+                  <p className="text-xs leading-relaxed ink-2">{step.reading}</p>
+                </article>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

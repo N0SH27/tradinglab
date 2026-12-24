@@ -1,0 +1,26 @@
+/*
+ * 原站长页阅读微调：不改内容、布局、色彩、字体、图形或交互。
+ * 仅覆盖桌面端既有 Tailwind 间距；移除本文件即可完整撤回。
+ */
+
+@media (min-width: 768px) {
+  /* SYSTEM：章节尾距 112px → 96px；章节标题下距 64px → 56px。 */
+  html[data-reading-route="system"] section.md\:pb-28 {
+    padding-bottom: 6rem;
+  }
+
+  html[data-reading-route="system"] section > .hairline-t.pt-5.mb-12.md\:mb-16 {
+    margin-bottom: 3.5rem;
+  }
+
+  /* RESEARCH：正文章节上下间距 80px → 72px，双栏结构保持原样。 */
+  html[data-reading-route="research"] .report-page > section.md\:py-20 {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+
+  /* THESIS：仅证据长列表的条目间距 16px → 12px，行高不变。 */
+  html[data-reading-route="thesis"] article > section > ul.space-y-4.mb-12 > li + li {
+    margin-top: 0.75rem;
+  }
+}

@@ -1,0 +1,848 @@
+{
+  "generatedAt": "2026-12-23T01:45:53.237Z",
+  "browser": "本机 Chrome / Playwright",
+  "screenshots": [
+    "phase6-research-desktop.png",
+    "phase6-report-desktop.png",
+    "phase6-thesis-desktop.png",
+    "phase6-thesis-detail-desktop.png",
+    "phase6-method-desktop.png",
+    "phase6-framework-desktop.png",
+    "phase6-system-desktop.png",
+    "phase6-wuwei-desktop.png",
+    "phase6-manifesto-desktop.png",
+    "phase6-research-mobile.png",
+    "phase6-report-mobile.png",
+    "phase6-thesis-mobile.png",
+    "phase6-thesis-detail-mobile.png",
+    "phase6-method-mobile.png",
+    "phase6-framework-mobile.png",
+    "phase6-system-mobile.png",
+    "phase6-wuwei-mobile.png",
+    "phase6-manifesto-mobile.png"
+  ],
+  "layouts": [
+    {
+      "name": "home",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "home",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 1,
+      "plumSource": "../../../public/ink/plum-sparse.png",
+      "plumNaturalSize": [
+        1024,
+        1024
+      ],
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "research",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "research",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "report",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "report",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "thesis",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "thesis",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "thesis-detail",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "thesis-detail",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "method",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "method",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "framework",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "framework",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "system",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "system",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "wuwei",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "wuwei",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "manifesto",
+      "width": 1440,
+      "height": 1000,
+      "visibleViews": 1,
+      "page": "manifesto",
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false,
+      "bodyFontSize": 18,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "home",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 1,
+      "plumSource": "../../../public/ink/plum-sparse.png",
+      "plumNaturalSize": [
+        1024,
+        1024
+      ],
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "research",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "research",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "report",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "report",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "thesis",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "thesis",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "thesis-detail",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "thesis-detail",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "method",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "method",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "framework",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "framework",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "system",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "system",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "wuwei",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "wuwei",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    },
+    {
+      "name": "manifesto",
+      "width": 375,
+      "height": 812,
+      "visibleViews": 1,
+      "page": "manifesto",
+      "viewportWidth": 375,
+      "scrollWidth": 375,
+      "horizontalOverflow": false,
+      "bodyFontSize": 16,
+      "minimumVisibleLabelSize": 12,
+      "plumCount": 0,
+      "plumSource": null,
+      "plumNaturalSize": null,
+      "plumTextOverlaps": [],
+      "visibleEdgeCharacters": 1,
+      "visibleSeals": 1,
+      "brokenImages": []
+    }
+  ],
+  "breakpointSweep": [
+    {
+      "name": "home",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "research",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "report",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis-detail",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "method",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "framework",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "system",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "wuwei",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "manifesto",
+      "width": 320,
+      "viewportWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "home",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "research",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "report",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis-detail",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "method",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "framework",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "system",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "wuwei",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "manifesto",
+      "width": 768,
+      "viewportWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "home",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "research",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "report",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis-detail",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "method",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "framework",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "system",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "wuwei",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "manifesto",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "home",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "research",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "report",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "thesis-detail",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "method",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "framework",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "system",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "wuwei",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "manifesto",
+      "width": 1280,
+      "viewportWidth": 1280,
+      "scrollWidth": 1280,
+      "horizontalOverflow": false
+    }
+  ],
+  "interactions": [
+    {
+      "name": "研究隐藏变量可展开",
+      "pass": true
+    },
+    {
+      "name": "研究索引摘要可展开",
+      "pass": true
+    },
+    {
+      "name": "阴阳仪阳状态筛选",
+      "pass": true
+    },
+    {
+      "name": "阴阳仪再次点击取消筛选",
+      "pass": true
+    },
+    {
+      "name": "洞箫节点支持键盘查看",
+      "pass": true
+    },
+    {
+      "name": "真实观察日期打开弹层",
+      "pass": true
+    },
+    {
+      "name": "弹层打开后焦点进入容器",
+      "pass": true
+    },
+    {
+      "name": "弹层 Tab 到达关闭按钮",
+      "pass": true
+    },
+    {
+      "name": "弹层 Tab 不逃逸",
+      "pass": true
+    },
+    {
+      "name": "弹层 Shift+Tab 不逃逸",
+      "pass": true
+    },
+    {
+      "name": "Escape 关闭弹层并恢复焦点",
+      "pass": true
+    },
+    {
+      "name": "只有四条真实记录可打开",
+      "pass": true,
+      "calendar": {
+        "clickableDates": [
+          "2026.12.18",
+          "2026.12.19",
+          "2026.12.21",
+          "2026.12.29"
+        ],
+        "staticWatchDates": [
+          "2026.12.31 · 前瞻 WatchDate，仅展示日期",
+          "2027.01.19 · 前瞻 WatchDate，仅展示日期",
+          "2027.01.31 · 前瞻 WatchDate，仅展示日期"
+        ],
+        "months": [
+          {
+            "name": "10月",
+            "column": "1 / span 4"
+          },
+          {
+            "name": "11月",
+            "column": "5 / span 4"
+          },
+          {
+            "name": "12月",
+            "column": "10 / span 4"
+          },
+          {
+            "name": "01月",
+            "column": "14 / span 4"
+          },
+          {
+            "name": "02月",
+            "column": "19 / span 4"
+          }
+        ]
+      }
+    },
+    {
+      "name": "桌面导航切换到研报",
+      "pass": true
+    },
+    {
+      "name": "浏览器后退返回首页",
+      "pass": true
+    },
+    {
+      "name": "报告阅读路径使用章节锚点",
+      "pass": true,
+      "reportHash": "#thirty-sec"
+    },
+    {
+      "name": "移动菜单打开并聚焦首项",
+      "pass": true
+    },
+    {
+      "name": "移动菜单 Escape 关闭并恢复焦点",
+      "pass": true
+    },
+    {
+      "name": "移动导航切换到无为",
+      "pass": true
+    },
+    {
+      "name": "Reduced Motion 禁用过渡与平滑滚动",
+      "pass": true,
+      "motion": {
+        "transition": "0s",
+        "scroll": "auto"
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "requestFailures": [
+    {
+      "context": "research",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLIiP-Q-87KaAaH7rzeAODp22mF0qmF4CSjmPC6A0Rg5g1igg1w.105.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "context": "research",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLIiP-Q-87KaAaH7rzeAODp22mF0qmF4CSjmPC6A0Rg5g1igg1w.28.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "context": "research",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLIiP-Q-87KaAaH7rzeAODp22mF0qmF4CSjmPC6A0Rg5g1igg1w.29.woff2",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "context": "research",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLIiP-Q-87KaAaH7rzeAODp22mF0qmF4CSjmPC6A0Rg5g1igg1w.29.woff2",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "summary": {
+    "screenshots": 20,
+    "layoutChecks": 20,
+    "breakpointChecks": 40,
+    "horizontalOverflowCount": 0,
+    "plumOverlapCount": 0,
+    "brokenImageCount": 0,
+    "interactionPass": true,
+    "consoleErrorCount": 0,
+    "pageErrorCount": 0,
+    "requestFailureCount": 4
+  }
+}

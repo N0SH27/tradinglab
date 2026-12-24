@@ -1,0 +1,984 @@
+{
+  "runAt": "2026-12-23T04:05:35.712Z",
+  "browser": "159.0.8154.108",
+  "routes": {
+    "manifesto-desktop": {
+      "name": "manifesto",
+      "route": "/manifesto",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "宣言",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3728,
+        "textLength": 1078,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 0,
+        "mainButtons": 0
+      }
+    },
+    "system-desktop": {
+      "name": "system",
+      "route": "/system",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "系统",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 13826,
+        "textLength": 6275,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 2,
+        "mainButtons": 0
+      }
+    },
+    "thesis-desktop": {
+      "name": "thesis",
+      "route": "/thesis",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "命题",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3316,
+        "textLength": 1714,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 9,
+        "mainButtons": 0
+      }
+    },
+    "map-desktop": {
+      "name": "map",
+      "route": "/map",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "产业地图",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3089,
+        "textLength": 4051,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 2,
+        "mainButtons": 2
+      }
+    },
+    "cycle-desktop": {
+      "name": "cycle",
+      "route": "/cycle",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "周期",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 12163,
+        "textLength": 7242,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    },
+    "dimensions-desktop": {
+      "name": "dimensions",
+      "route": "/dimensions",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "四象",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 5430,
+        "textLength": 2418,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 0,
+        "mainButtons": 0
+      }
+    },
+    "essays-desktop": {
+      "name": "essays",
+      "route": "/essays",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "文集",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3153,
+        "textLength": 617,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [
+          {
+            "label": "文库",
+            "width": 36,
+            "height": 44
+          }
+        ],
+        "mainLinks": 6,
+        "mainButtons": 3
+      }
+    },
+    "wuwei-desktop": {
+      "name": "wuwei",
+      "route": "/wuwei",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "无为",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 5233,
+        "textLength": 2072,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 0,
+        "mainButtons": 0
+      }
+    },
+    "framework-desktop": {
+      "name": "framework",
+      "route": "/framework",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "框架",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 6514,
+        "textLength": 2016,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 8,
+        "mainButtons": 0
+      }
+    },
+    "method-desktop": {
+      "name": "method",
+      "route": "/method",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "方法",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 9039,
+        "textLength": 4171,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 6,
+        "mainButtons": 0
+      }
+    },
+    "journal-desktop": {
+      "name": "journal",
+      "route": "/journal",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "日志",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 3264,
+        "textLength": 1222,
+        "images": [
+          {
+            "src": "ink/plum-bud-sm.png",
+            "complete": true,
+            "naturalWidth": 360
+          }
+        ],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 6,
+        "mainButtons": 4
+      }
+    },
+    "research-desktop": {
+      "name": "research",
+      "route": "/research",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "研报",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 2613,
+        "textLength": 523,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 8,
+        "mainButtons": 0
+      }
+    },
+    "thesis-detail-desktop": {
+      "name": "thesis-detail",
+      "route": "/thesis/compute",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "国产算力：从\"可用\"到\"必须用\"",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 8744,
+        "textLength": 8260,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 6,
+        "mainButtons": 0
+      }
+    },
+    "essay-detail-desktop": {
+      "name": "essay-detail",
+      "route": "/essays/key-person-risk",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "关键人物风险：当治理进入估值",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 4236,
+        "textLength": 1415,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 6,
+        "mainButtons": 0
+      }
+    },
+    "report-1-desktop": {
+      "name": "report-1",
+      "route": "/research/report-1",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "中国 AI 算力基础设施产业链研究",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 14109,
+        "textLength": 8729,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    },
+    "report-7-desktop": {
+      "name": "report-7",
+      "route": "/research/report-7",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "AI 债务危机：从资本开支到信用定价",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 11534,
+        "textLength": 5387,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    },
+    "report-8-desktop": {
+      "name": "report-8",
+      "route": "/research/report-8",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "物理 AI：从硬件量产到泛化闭环",
+        "edgeOpacity": "1",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 11906,
+        "textLength": 5231,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    },
+    "manifesto-mobile": {
+      "name": "manifesto",
+      "route": "/manifesto",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "宣言",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 5701,
+        "textLength": 1078,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 0,
+        "mainButtons": 0
+      }
+    },
+    "system-mobile": {
+      "name": "system",
+      "route": "/system",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "系统",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 23249,
+        "textLength": 6275,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 2,
+        "mainButtons": 0
+      }
+    },
+    "thesis-mobile": {
+      "name": "thesis",
+      "route": "/thesis",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "命题",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 5446,
+        "textLength": 1714,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 9,
+        "mainButtons": 0
+      }
+    },
+    "map-mobile": {
+      "name": "map",
+      "route": "/map",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "产业地图",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 4370,
+        "textLength": 4051,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 2,
+        "mainButtons": 2
+      }
+    },
+    "cycle-mobile": {
+      "name": "cycle",
+      "route": "/cycle",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "周期",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 24394,
+        "textLength": 7242,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    },
+    "dimensions-mobile": {
+      "name": "dimensions",
+      "route": "/dimensions",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "四象",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 8318,
+        "textLength": 2418,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 0,
+        "mainButtons": 0
+      }
+    },
+    "essays-mobile": {
+      "name": "essays",
+      "route": "/essays",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "文集",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 4319,
+        "textLength": 617,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [
+          {
+            "label": "文库",
+            "width": 31,
+            "height": 44
+          }
+        ],
+        "mainLinks": 6,
+        "mainButtons": 3
+      }
+    },
+    "wuwei-mobile": {
+      "name": "wuwei",
+      "route": "/wuwei",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "无为",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 8718,
+        "textLength": 2072,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 0,
+        "mainButtons": 0
+      }
+    },
+    "framework-mobile": {
+      "name": "framework",
+      "route": "/framework",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "框架",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 9933,
+        "textLength": 2016,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 8,
+        "mainButtons": 0
+      }
+    },
+    "method-mobile": {
+      "name": "method",
+      "route": "/method",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "方法",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 14836,
+        "textLength": 4171,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 6,
+        "mainButtons": 0
+      }
+    },
+    "journal-mobile": {
+      "name": "journal",
+      "route": "/journal",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "日志",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 4733,
+        "textLength": 1222,
+        "images": [
+          {
+            "src": "ink/plum-bud-sm.png",
+            "complete": true,
+            "naturalWidth": 360
+          }
+        ],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 6,
+        "mainButtons": 4
+      }
+    },
+    "research-mobile": {
+      "name": "research",
+      "route": "/research",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "研报",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 3627,
+        "textLength": 523,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 8,
+        "mainButtons": 0
+      }
+    },
+    "thesis-detail-mobile": {
+      "name": "thesis-detail",
+      "route": "/thesis/compute",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "国产算力：从\"可用\"到\"必须用\"",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 14745,
+        "textLength": 8260,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 5,
+        "mainButtons": 0
+      }
+    },
+    "essay-detail-mobile": {
+      "name": "essay-detail",
+      "route": "/essays/key-person-risk",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "关键人物风险：当治理进入估值",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 6090,
+        "textLength": 1415,
+        "images": [],
+        "reveals": [],
+        "smallButtons": [],
+        "mainLinks": 5,
+        "mainButtons": 0
+      }
+    },
+    "report-1-mobile": {
+      "name": "report-1",
+      "route": "/research/report-1",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "中国 AI 算力基础设施产业链研究",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 23873,
+        "textLength": 8729,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    },
+    "report-7-mobile": {
+      "name": "report-7",
+      "route": "/research/report-7",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "AI 债务危机：从资本开支到信用定价",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 17509,
+        "textLength": 5387,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    },
+    "report-8-mobile": {
+      "name": "report-8",
+      "route": "/research/report-8",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "localRequestFailures": [],
+      "localResponseErrors": [],
+      "metrics": {
+        "title": "物理 AI：从硬件量产到泛化闭环",
+        "edgeOpacity": "0.6",
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 17866,
+        "textLength": 5231,
+        "images": [],
+        "reveals": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "smallButtons": [],
+        "mainLinks": 1,
+        "mainButtons": 0
+      }
+    }
+  }
+}

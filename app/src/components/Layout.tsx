@@ -110,9 +110,12 @@ function Header({ path }: { path: string }) {
           )}
         </nav>
         <button
-          className="lg:hidden text-xs tracking-[0.2em] ink-2"
+          type="button"
+          className="lg:hidden min-h-11 px-2 -mr-2 text-xs tracking-[0.2em] ink-2"
           onClick={() => setOpen(!open)}
           aria-label="菜单"
+          aria-expanded={open}
+          aria-controls="mobile-navigation"
         >
           {open ? '关闭' : '菜单'}
         </button>
@@ -125,7 +128,7 @@ function Header({ path }: { path: string }) {
             onClick={() => setOpen(false)}
             aria-hidden="true"
           />
-          <nav className="relative z-50 lg:hidden hairline-t bg-paper max-h-[70vh] overflow-y-auto">
+          <nav id="mobile-navigation" aria-label="移动导航" className="relative z-50 lg:hidden hairline-t bg-paper max-h-[70vh] overflow-y-auto">
             {NAV.map((n) =>
               'children' in n ? (
                 <div key={n.label}>
@@ -246,7 +249,7 @@ export default function Layout({ path, children }: { path: string; children: Rea
   const mainRef = useRef<HTMLElement>(null)
   return (
     <div id="page-root" className="min-h-screen flex flex-col relative z-[1] bg-paper">
-      {edgeChar(path) && <EdgeStroke ch={edgeChar(path)!} />}
+      {edgeChar(path) && <EdgeStroke ch={edgeChar(path)!} mobileSoft />}
       <ScrollTitleIsland containerRef={mainRef} path={path} />
       <Header path={path} />
       <main ref={mainRef} className="flex-1">{children}</main>

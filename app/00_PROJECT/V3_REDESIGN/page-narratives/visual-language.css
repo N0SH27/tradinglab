@@ -1,0 +1,32 @@
+/*
+ * 当前版本视觉系统微调：宋体承担叙事，等宽字体承担证据与秩序。
+ * 不增加装饰、卡片、色彩或图像；书法字、梅花、图谱保持原样。
+ */
+
+@media (min-width: 768px) {
+  /* SYSTEM · 序列轴：不同宽度的章节数字共享同一条对齐基准。 */
+  html[data-reading-route="system"] section > .hairline-t.pt-5.mb-12.md\:mb-16 > div > div > span:first-child {
+    flex: 0 0 1.75rem;
+    text-align: right;
+  }
+
+  /* RESEARCH · 刊目：双栏不变，左栏章节题名随本段正文定位。 */
+  html[data-reading-route="research"] .report-page > section > div:first-child {
+    position: sticky;
+    top: 6rem;
+    align-self: start;
+  }
+
+  /* THESIS · 证据栏：数字右对齐，正文起点稳定，长列表不靠卡片分组。 */
+  html[data-reading-route="thesis"] article > section > ul.space-y-4.mb-12 > li > span:first-child {
+    flex: 0 0 1.5rem;
+    text-align: right;
+  }
+
+  /* 三页的数字使用同一排版口径，避免表格与证据中的数字跳动。 */
+  html[data-reading-route="system"] table,
+  html[data-reading-route="research"] .report-page table,
+  html[data-reading-route="thesis"] article > section > ul.space-y-4.mb-12 {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+}

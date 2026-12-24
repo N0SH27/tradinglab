@@ -1,0 +1,174 @@
+{
+  "checks": [
+    {
+      "name": "single-global-layer-created",
+      "passed": true
+    },
+    {
+      "name": "three-cursor-states-created",
+      "passed": true
+    },
+    {
+      "name": "layers-never-intercept-pointer",
+      "passed": true
+    },
+    {
+      "name": "layers-are-viewport-fixed",
+      "passed": true
+    },
+    {
+      "name": "small-plum-cursor-visible",
+      "passed": true
+    },
+    {
+      "name": "branch-is-default-state",
+      "passed": true
+    },
+    {
+      "name": "existing-plum-assets-loaded",
+      "passed": true
+    },
+    {
+      "name": "native-cursor-replaced-only-when-ready",
+      "passed": true
+    },
+    {
+      "name": "home-original-hero-has-no-double-global-trail",
+      "passed": true
+    },
+    {
+      "name": "pointer-down-shows-bloom",
+      "passed": true
+    },
+    {
+      "name": "pointer-up-restores-branch",
+      "passed": true
+    },
+    {
+      "name": "global-trail-draws-outside-original-hero",
+      "passed": true
+    },
+    {
+      "name": "card-click-still-works-through-global-layers",
+      "passed": true
+    },
+    {
+      "name": "card-flip-back-still-works",
+      "passed": true
+    },
+    {
+      "name": "explicit-wait-shows-taiji",
+      "passed": true
+    },
+    {
+      "name": "taiji-rotates-during-wait",
+      "passed": true
+    },
+    {
+      "name": "native-cursor-stays-replaced-during-wait",
+      "passed": true
+    },
+    {
+      "name": "wait-end-restores-branch",
+      "passed": true
+    },
+    {
+      "name": "instant-task-does-not-flash-taiji",
+      "passed": true
+    },
+    {
+      "name": "aria-busy-shows-taiji",
+      "passed": true
+    },
+    {
+      "name": "aria-busy-end-restores-branch",
+      "passed": true
+    },
+    {
+      "name": "real-pending-fetch-shows-taiji",
+      "passed": true
+    },
+    {
+      "name": "fetch-completion-restores-branch",
+      "passed": true
+    },
+    {
+      "name": "global-trail-works-on-journal",
+      "passed": true
+    },
+    {
+      "name": "global-trail-fades-and-stops",
+      "passed": true
+    },
+    {
+      "name": "route-change-clears-old-trail",
+      "passed": true
+    },
+    {
+      "name": "route-change-does-not-duplicate-layers",
+      "passed": true
+    },
+    {
+      "name": "global-trail-works-on-system",
+      "passed": true
+    },
+    {
+      "name": "cursor-stays-inside-viewport-at-right-edge",
+      "passed": true
+    },
+    {
+      "name": "window-blur-restores-native-cursor",
+      "passed": true
+    },
+    {
+      "name": "pointer-return-restores-custom-cursor",
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-disables-global-effects",
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-still-keeps-native-cursor",
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-stops-taiji-animation",
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-clears-existing-trail",
+      "passed": true
+    },
+    {
+      "name": "reduced-motion-does-not-restart-on-pointer",
+      "passed": true
+    },
+    {
+      "name": "no-browser-or-asset-errors",
+      "passed": true
+    },
+    {
+      "name": "coarse-pointer-creates-no-global-effects",
+      "passed": true
+    },
+    {
+      "name": "touch-keeps-native-cursor-and-no-overflow",
+      "passed": true
+    }
+  ],
+  "interactions": [
+    "home-branch-cursor",
+    "press-bloom-release",
+    "global-trail-outside-hero",
+    "card-open-close",
+    "explicit-wait-cycle",
+    "aria-busy-cycle",
+    "real-fetch-wait-cycle",
+    "journal-trail",
+    "system-trail",
+    "viewport-edge",
+    "reduced-motion-live"
+  ],
+  "failures": []
+}

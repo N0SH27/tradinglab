@@ -12,6 +12,7 @@ export const TOOL_GROUPS = [
       { title: 'CME FedWatch', institution: '芝商所', url: 'https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html', description: '由联邦基金期货价格推导会议利率概率，概率会随市场变化。' },
       { title: '收益率曲线与衰退概率', institution: '纽约联储', url: 'https://www.newyorkfed.org/research/capital_markets/ycfaq.html', description: '收益率曲线、期限利差和相关模型说明，模型结果不是确定预测。' },
       { title: 'G.17 工业生产', institution: '美联储', url: 'https://www.federalreserve.gov/releases/g17/current/', description: '工业生产和产能利用率的当前发布及历史数据入口。' },
+      { title: '中国金融四十人论坛', institution: 'CF40', url: 'https://www.cf40.org.cn/', description: '宏观经济、金融政策与改革研究，包含政策报告、工作论文与专题评论；阅读时区分研究观点与官方政策。' },
     ],
   },
   {

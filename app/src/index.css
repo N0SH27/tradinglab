@@ -302,8 +302,10 @@
 .gauge-box.hero p { font-size: 13.5px; font-weight: 700; color: rgb(var(--ink)); font-family: 'Noto Serif SC', serif; }
 .node-log { border-top: 1px solid rgb(var(--line)); padding-top: 12px; }
 .node-log > button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
+  min-width: 44px; min-height: 44px;
   font-size: 11px; letter-spacing: .22em; color: rgb(var(--ink-3)); }
 .node-log > button:hover { color: rgb(var(--ink)); }
+.node-log > button:focus-visible { outline: 2px solid rgb(var(--cinnabar)); outline-offset: 4px; }
 .node-log .arr { display: inline-block; transition: transform .25s; }
 .node-log.open .arr { transform: rotate(90deg); }
 .node-log .body { display: none; margin-top: 14px; }

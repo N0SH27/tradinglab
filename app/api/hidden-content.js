@@ -43,7 +43,7 @@ const PRIVATE_CONTENT = {
     {
       id: 'tools', index: '04', title: '实用工具', shortTitle: '实用工具', english: 'PRACTICAL TOOLS',
       summary: '从原始机构获取宏观、房地产、能源数据与投行研究，并保留用途、发布日期和访问权限说明。',
-      src: '/hidden/tools.jpg', format: '37 SOURCE LINKS / 4 DRAWERS',
+      src: '/hidden/tools.jpg', format: '38 SOURCE LINKS / 4 DRAWERS',
       groups: TOOL_GROUPS.map(group => ({ title: group.title, description: group.description })),
       editorial: '选自你提供的数据网站与机构研究清单。外部网站可能调整地址、访问权限与数据口径，使用时以原始机构说明为准。',
     },

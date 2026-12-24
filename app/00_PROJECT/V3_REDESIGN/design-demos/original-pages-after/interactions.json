@@ -1,0 +1,158 @@
+{
+  "runAt": "2026-12-23T04:06:59.114Z",
+  "browser": "159.0.8154.108",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "map": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "localRequestFailures": [],
+        "localResponseErrors": [],
+        "infoButton": {
+          "width": 44,
+          "height": 44
+        },
+        "closeButton": {
+          "width": 44,
+          "height": 44
+        },
+        "closeAutoFocused": true,
+        "escapeCloses": true,
+        "logButton": {
+          "width": 174.42,
+          "height": 44
+        },
+        "logToggle": true
+      },
+      "essays": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "localRequestFailures": [],
+        "localResponseErrors": [],
+        "streamButton": {
+          "width": 53.77,
+          "height": 44
+        },
+        "archiveButton": {
+          "width": 35.84,
+          "height": 44
+        },
+        "categoryButtons": [
+          {
+            "label": "全部11",
+            "width": 297,
+            "height": 44
+          },
+          {
+            "label": "研究04",
+            "width": 297,
+            "height": 44
+          },
+          {
+            "label": "世界观04",
+            "width": 297,
+            "height": 44
+          },
+          {
+            "label": "市场观01",
+            "width": 297,
+            "height": 44
+          },
+          {
+            "label": "系统01",
+            "width": 297,
+            "height": 44
+          },
+          {
+            "label": "心法01",
+            "width": 297,
+            "height": 44
+          }
+        ],
+        "selectedCategory": "研究04",
+        "categorySelects": true,
+        "streamReturns": true
+      }
+    },
+    "mobile": {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "map": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "localRequestFailures": [],
+        "localResponseErrors": [],
+        "infoButton": {
+          "width": 44,
+          "height": 44
+        },
+        "closeButton": {
+          "width": 44,
+          "height": 44
+        },
+        "closeAutoFocused": true,
+        "escapeCloses": true,
+        "logButton": {
+          "width": 174.42,
+          "height": 44
+        },
+        "logToggle": true
+      },
+      "essays": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "localRequestFailures": [],
+        "localResponseErrors": [],
+        "streamButton": {
+          "width": 47.05,
+          "height": 44
+        },
+        "archiveButton": {
+          "width": 31.38,
+          "height": 44
+        },
+        "categoryButtons": [
+          {
+            "label": "全部11",
+            "width": 61.91,
+            "height": 44
+          },
+          {
+            "label": "研究04",
+            "width": 61.91,
+            "height": 44
+          },
+          {
+            "label": "世界观04",
+            "width": 76.27,
+            "height": 44
+          },
+          {
+            "label": "市场观01",
+            "width": 76.27,
+            "height": 44
+          },
+          {
+            "label": "系统01",
+            "width": 61.91,
+            "height": 44
+          },
+          {
+            "label": "心法01",
+            "width": 61.91,
+            "height": 44
+          }
+        ],
+        "selectedCategory": "研究04",
+        "categorySelects": true,
+        "streamReturns": true
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "checks": {
+    "home": {
+      "fields": 203,
+      "items": 2,
+      "links": 13
+    },
+    "world": {
+      "fields": 194,
+      "items": 4,
+      "links": 1
+    },
+    "research": {
+      "fields": 95,
+      "items": 1,
+      "links": 3
+    },
+    "thesis": {
+      "fields": 147,
+      "items": 1,
+      "links": 0,
+      "timeline": 4,
+      "evidence": 28,
+      "nextReview": 4
+    },
+    "system": {
+      "fields": 235,
+      "items": 2,
+      "links": 0
+    },
+    "journal": {
+      "fields": 260,
+      "items": 108,
+      "links": 0,
+      "dates": 29,
+      "revisions": 6
+    },
+    "ledger": {
+      "fields": 117,
+      "items": 1,
+      "links": 0,
+      "revisions": 17
+    },
+    "wuwei": {
+      "fields": 53,
+      "items": 3,
+      "links": 0
+    }
+  },
+  "missing": [],
+  "attributeErrors": [],
+  "calendar": {
+    "cells": 154,
+    "start": "2026.09.28",
+    "end": "2027.02.28",
+    "expectedCells": 154,
+    "activeDays": 51,
+    "observationsChecked": 39,
+    "watchesChecked": 34
+  },
+  "summary": {
+    "fields": 1304,
+    "missing": 0,
+    "attributeErrors": 0
+  }
+}

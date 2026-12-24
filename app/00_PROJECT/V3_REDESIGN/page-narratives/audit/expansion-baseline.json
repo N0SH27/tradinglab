@@ -1,0 +1,147 @@
+{
+  "home": {
+    "title": "观察变化，而非预测未来。",
+    "height": 6268,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "观察变化，而非预测未来。",
+        "cls": "font-serif-sc font-black leading-[1.08] tracking-tight text-[clamp(2.8rem,9vw,8rem)]",
+        "section": "relative max-w-[1400px] mx-auto px-5 md:px-10 min-h-[80vh] flex flex-col justify-center pt-24 pb-10 md:pb-12"
+      }
+    ],
+    "sections": [
+      {
+        "id": "",
+        "cls": "relative max-w-[1400px] mx-auto px-5 md:px-10 min-h-[80vh] flex flex-col justify-center pt-24 pb-10 md:pb-12"
+      },
+      {
+        "id": "",
+        "cls": "hairline-t"
+      },
+      {
+        "id": "",
+        "cls": "hairline-t"
+      },
+      {
+        "id": "",
+        "cls": "hairline-t"
+      },
+      {
+        "id": "",
+        "cls": "hairline-t"
+      },
+      {
+        "id": "",
+        "cls": "hairline-t"
+      },
+      {
+        "id": "",
+        "cls": "bg-ivory -mx-0"
+      }
+    ]
+  },
+  "world": {
+    "title": "产业地图",
+    "height": 3089,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "产业地图",
+        "cls": "font-serif-sc font-black leading-none tracking-tight text-[clamp(3rem,10vw,7.5rem)]",
+        "section": ""
+      },
+      {
+        "tag": "H3",
+        "text": "算力芯片",
+        "cls": "font-serif-sc font-bold text-3xl md:text-4xl tracking-tight mb-1",
+        "section": ""
+      }
+    ],
+    "sections": []
+  },
+  "journal": {
+    "title": "日志",
+    "height": 3264,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "日志",
+        "cls": "font-serif-sc font-black leading-none tracking-tight text-[clamp(3rem,10vw,7.5rem)]",
+        "section": ""
+      }
+    ],
+    "sections": [
+      {
+        "id": "",
+        "cls": "border-t border-[rgb(var(--line))] py-12 md:py-16"
+      },
+      {
+        "id": "",
+        "cls": "py-4 md:py-8"
+      }
+    ]
+  },
+  "wuwei": {
+    "title": "无为",
+    "height": 5233,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "无为",
+        "cls": "font-serif-sc font-black leading-none tracking-tight text-[clamp(3rem,10vw,7.5rem)]",
+        "section": ""
+      },
+      {
+        "tag": "H2",
+        "text": "止损的艺术",
+        "cls": "font-serif-sc text-2xl md:text-3xl font-bold tracking-wide",
+        "section": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+      },
+      {
+        "tag": "H3",
+        "text": "承认自己错了",
+        "cls": "font-serif-sc font-bold text-xl mb-4",
+        "section": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+      },
+      {
+        "tag": "H3",
+        "text": "将浮亏变为实亏",
+        "cls": "font-serif-sc font-bold text-xl mb-4",
+        "section": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+      },
+      {
+        "tag": "H3",
+        "text": "接受本可以更少",
+        "cls": "font-serif-sc font-bold text-xl mb-4",
+        "section": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+      },
+      {
+        "tag": "H2",
+        "text": "情绪不是拿来克服的，是拿来管理的",
+        "cls": "font-serif-sc text-2xl md:text-3xl font-bold tracking-wide",
+        "section": "pb-20 md:pb-28"
+      },
+      {
+        "tag": "H2",
+        "text": "生活是操作系统，交易是运行其上的高风险程序",
+        "cls": "font-serif-sc text-2xl md:text-3xl font-bold tracking-wide",
+        "section": "hairline-t py-20 md:py-28"
+      }
+    ],
+    "sections": [
+      {
+        "id": "",
+        "cls": "hairline-t pt-14 md:pt-20 pb-20 md:pb-28"
+      },
+      {
+        "id": "",
+        "cls": "pb-20 md:pb-28"
+      },
+      {
+        "id": "",
+        "cls": "hairline-t py-20 md:py-28"
+      }
+    ]
+  }
+}

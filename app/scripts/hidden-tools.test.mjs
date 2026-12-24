@@ -21,13 +21,15 @@ const EXPECTED_RESEARCH_LINKS = [
   ['富国银行投资研究', 'https://www.wellsfargoadvisors.com/research-analysis.htm'],
 ]
 
-test('实用工具包含四组三十七个真实入口，新增机构研究顺序完整', () => {
+test('实用工具包含四组三十八个真实入口，新增机构研究顺序完整', () => {
   assert.deepEqual(TOOL_GROUPS.map(group => [group.id, group.links.length]), [
-    ['macro', 7], ['housing', 7], ['energy', 7], ['institutional-research', 16],
+    ['macro', 8], ['housing', 7], ['energy', 7], ['institutional-research', 16],
   ])
+  const macro = TOOL_GROUPS.find(group => group.id === 'macro')
+  assert.equal(macro.links.at(-1)?.url, 'https://www.cf40.org.cn/')
   const research = TOOL_GROUPS.find(group => group.id === 'institutional-research')
   assert.deepEqual(research.links.map(link => [link.title, link.url]), EXPECTED_RESEARCH_LINKS)
-  assert.equal(TOOL_GROUPS.reduce((total, group) => total + group.links.length, 0), 37)
+  assert.equal(TOOL_GROUPS.reduce((total, group) => total + group.links.length, 0), 38)
 })
 
 test('所有工具链接均为唯一 HTTPS 地址，展示信息完整且不含残缺协议', () => {
