@@ -1,8 +1,8 @@
 import {
   SYSTEM_PYRAMID, SYSTEM_THREE, SYSTEM_CASINO, SYSTEM_EVOLUTION,
   SYSTEM_PRINCIPLES, MARKET_STATES, SITE,
-  SYSTEM_ESSENTIALS, TREND_LIFECYCLE, TAPE_SIGNALS, TRIGGER_SPECS, IF_THEN,
-  EXECUTION_RESONANCE, TIME_RESONANCE, POSITION_DISCIPLINE, SYSTEM_ADAPTATION, TRADING_REVIEW,
+  SYSTEM_ESSENTIALS, TREND_LIFECYCLE, MAINLINE_ROLES, TAPE_SIGNALS, TRIGGER_SPECS, IF_THEN,
+  MODE_PLAYBOOK, EXECUTION_RESONANCE, TIME_RESONANCE, POSITION_DISCIPLINE, SYSTEM_ADAPTATION, TRADING_REVIEW,
 } from '../data/content'
 import { Label, PageHead, SectionHead } from '../components/Bits'
 
@@ -164,6 +164,30 @@ export default function System() {
             ))}
           </ol>
         </div>
+
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{MAINLINE_ROLES.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{MAINLINE_ROLES.title}</h3>
+          <p className="max-w-4xl font-serif-sc text-lg font-bold leading-relaxed mb-5">{MAINLINE_ROLES.rule}</p>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{MAINLINE_ROLES.note}</p>
+          <ol className="grid md:grid-cols-2 lg:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {MAINLINE_ROLES.confirmation.map((item, i) => (
+              <li key={item} className="bg-paper p-5 md:p-6">
+                <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')}</span>
+                <p className="text-xs leading-relaxed ink-2">{item}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {MAINLINE_ROLES.roles.map((role) => (
+              <article key={role.name} className="bg-paper p-5 md:p-6">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{role.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{role.relation}</p>
+                <p className="pt-4 hairline-t text-xs leading-relaxed ink-2">{role.watch}</p>
+              </article>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* ── Ⅴ · 盘面信号分层 ───────────────── */}
@@ -233,6 +257,30 @@ export default function System() {
               </li>
             ))}
           </ol>
+        </div>
+
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{MODE_PLAYBOOK.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{MODE_PLAYBOOK.title}</h3>
+          <p className="max-w-4xl font-serif-sc text-lg font-bold leading-relaxed mb-5">{MODE_PLAYBOOK.rule}</p>
+          <p className="max-w-4xl text-sm md:text-base leading-loose ink-3 mb-8">{MODE_PLAYBOOK.note}</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {MODE_PLAYBOOK.fields.map((field, i) => (
+              <article key={field.name} className="bg-paper p-5 md:p-6">
+                <span className="font-mono-num tnum text-xs ink-3 block mb-4">{String(i + 1).padStart(2, '0')}</span>
+                <h4 className="font-serif-sc font-bold text-lg mb-3">{field.name}</h4>
+                <p className="text-xs leading-relaxed ink-2">{field.desc}</p>
+              </article>
+            ))}
+          </div>
+          <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+            {MODE_PLAYBOOK.scenarios.map((scenario) => (
+              <article key={scenario.name} className="bg-paper p-6 md:p-8">
+                <h4 className="font-serif-sc font-bold text-xl mb-4">{scenario.name}</h4>
+                <p className="text-sm leading-loose ink-2">{scenario.action}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

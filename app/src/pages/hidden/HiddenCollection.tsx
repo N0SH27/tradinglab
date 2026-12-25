@@ -261,7 +261,7 @@ export default function HiddenCollection({ collection, investors, toolGroups, on
       )}
       {collection.id === 'investors' && (
         <section className="ah-investor-directory" aria-label="全部投资者档案">
-          <div className="ah-investor-directory-heading"><span>20 / PROFILE INDEX</span><p>姓名字卡代表论坛 ID，不代表已核实的真实身份或公开照片。</p></div>
+          <div className="ah-investor-directory-heading"><span>{investors.length} / PROFILE INDEX</span><p>公开人物使用注明来源的照片；其他档案使用姓名字卡，不据此推定真实身份。</p></div>
           <div className="ah-investor-directory-grid">
             {investors.map(profile => (
               <button type="button" onClick={() => onOpenInvestor(profile.id)} key={profile.id}>

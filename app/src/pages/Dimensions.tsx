@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { FOUR_DIMENSIONS, CONVERGENCE_DIVERGENCE, COUNTERCLOCKWISE, DIMENSIONS_NOTE } from '../data/content'
+import { FOUR_DIMENSIONS, CONVERGENCE_DIVERGENCE, BREAKOUT_ABSORPTION, COUNTERCLOCKWISE, DIMENSIONS_NOTE } from '../data/content'
 import { Label, PageHead, SectionHead, PolarityTag } from '../components/Bits'
 
 /* 反方向的钟：黑色块依 01 → 09 行进，再回到 01 从头循环。
@@ -68,6 +68,33 @@ export default function Dimensions() {
               <p className="text-sm leading-loose ink-2 mb-6">{item.reading}</p>
               <p className="pt-4 hairline-t text-xs leading-relaxed ink-3">{item.checks}</p>
             </article>
+          ))}
+        </div>
+      </section>
+
+      {/* ── 突破质量与分歧承接 ─────────────── */}
+      <section className="pb-20 md:pb-28">
+        <SectionHead no="⊹" zh={BREAKOUT_ABSORPTION.title} en={BREAKOUT_ABSORPTION.en} note="形态只是起点，后续反馈才是裁判" />
+        <p className="max-w-5xl text-sm md:text-base leading-loose ink-2 mb-10">{BREAKOUT_ABSORPTION.note}</p>
+        <div className="grid md:grid-cols-2 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-8">
+          {BREAKOUT_ABSORPTION.items.map((item, i) => (
+            <article key={item.name} className="bg-paper p-6 md:p-8">
+              <div className="flex items-baseline justify-between gap-4 hairline-b pb-4 mb-5">
+                <h3 className="font-serif-sc font-bold text-xl">{item.name}</h3>
+                <Label>{String(i + 1).padStart(2, '0')}</Label>
+              </div>
+              <p className="text-sm font-medium leading-relaxed water mb-5">{item.clue}</p>
+              <p className="text-xs leading-relaxed ink-2 mb-3"><span className="ink font-medium">成立：</span>{item.condition}</p>
+              <p className="text-xs leading-relaxed ink-3"><span className="ink-2 font-medium">反证：</span>{item.counter}</p>
+            </article>
+          ))}
+        </div>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))]">
+          {BREAKOUT_ABSORPTION.crossChecks.map((check, i) => (
+            <div key={check} className="bg-paper p-4 md:p-5">
+              <span className="font-mono-num tnum text-[10px] ink-3 block mb-3">{String(i + 1).padStart(2, '0')}</span>
+              <p className="text-xs leading-relaxed ink-2">{check}</p>
+            </div>
           ))}
         </div>
       </section>

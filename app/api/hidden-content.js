@@ -73,10 +73,10 @@ const PRIVATE_CONTENT = {
     },
     {
       id: 'investors', index: '07', title: '投资者框架与持仓思路', shortTitle: '投资者框架', english: 'INVESTOR PLAYBOOKS',
-      summary: '从公开人物与淘股吧论坛 ID 的历史资料中提炼决策方法，区分来源、编辑归纳与当前事实。',
-      src: '/hidden/investors.jpg', format: '20 PROFILES / SOURCED NOTES',
+      summary: '从公开人物、抖音创作者与淘股吧论坛 ID 的历史资料中提炼决策方法，区分来源、编辑归纳与当前事实。',
+      src: '/hidden/investors.jpg', format: `${INVESTORS.length} PROFILES / SOURCED NOTES`,
       groups: INVESTORS.map(profile => ({ title: profile.name, description: profile.focus, src: profile.src })),
-      editorial: '淘股吧是论坛，不是人物。论坛昵称使用姓名字卡，避免误配真人照片；历史观点不代表今日建议。',
+      editorial: '公开人物使用注明来源的照片；作者署名与论坛昵称使用姓名字卡，不据此推定真实身份。历史观点不代表今日建议。',
     },
   ],
   domains: [

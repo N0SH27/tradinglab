@@ -3,7 +3,7 @@ import {
   CYCLE_STAGES, CYCLE_INDUSTRIES, CYCLE_NOTE,
   TRADING_CYCLE, EXPECTATION_REALITY, CYCLE_REVIEW,
   CYCLE_RESONANCE, CYCLE_VERIFICATION, STRUCTURAL_WATCH, CYCLE_DYNAMICS,
-  THEME_LIFECYCLE, THEME_LEVELS, FACE_WEIGHTS,
+  THEME_LIFECYCLE, THEME_LEVELS, SENTIMENT_NODES, FACE_WEIGHTS,
 } from '../data/content'
 import { Label, PageHead, SectionHead, Taiji } from '../components/Bits'
 
@@ -387,6 +387,41 @@ export default function Cycle() {
               驱动力度：政策驱动 ＞ 行业事件驱动 ＞ 消息驱动。
               股市是货币政策的晴雨表——判断题材级别，先看政策的级别。
             </p>
+          </div>
+        </div>
+
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{SENTIMENT_NODES.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{SENTIMENT_NODES.title}</h3>
+          <p className="max-w-4xl font-serif-sc text-lg font-bold leading-relaxed mb-5">{SENTIMENT_NODES.rule}</p>
+          <p className="max-w-5xl text-sm md:text-base leading-loose ink-3 mb-8">{SENTIMENT_NODES.note}</p>
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {SENTIMENT_NODES.stages.map((stage, i) => (
+              <div key={stage} className="bg-paper p-5 md:p-6 text-center">
+                <span className="font-mono-num tnum text-[10px] ink-3 block mb-3">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-serif-sc font-bold text-xl">{stage}</span>
+              </div>
+            ))}
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {SENTIMENT_NODES.nodes.map((node) => (
+              <article key={node.name} className="bg-paper p-6 md:p-8">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{node.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{node.question}</p>
+                <p className="text-xs leading-relaxed ink-2">{node.reading}</p>
+              </article>
+            ))}
+          </div>
+          <div className="grid lg:grid-cols-12 gap-8">
+            <ol className="lg:col-span-8 grid md:grid-cols-2 gap-x-8">
+              {SENTIMENT_NODES.proxies.map((proxy, i) => (
+                <li key={proxy} className="flex gap-4 items-baseline hairline-t py-4 text-sm leading-relaxed ink-2">
+                  <span className="font-mono-num tnum text-xs ink-3 shrink-0">{String(i + 1).padStart(2, '0')}</span>
+                  <span>{proxy}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="lg:col-span-4 border-l-2 border-[rgb(var(--cinnabar))] pl-6 text-sm leading-loose ink-2">{SENTIMENT_NODES.boundary}</p>
           </div>
         </div>
       </section>

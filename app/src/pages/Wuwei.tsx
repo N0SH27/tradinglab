@@ -1,5 +1,5 @@
-import { STOP_LOSS, EMOTION, LIFE_OS } from '../data/content'
-import { PageHead, SectionHead } from '../components/Bits'
+import { STOP_LOSS, EMOTION, LAYERED_REVIEW, LIFE_OS } from '../data/content'
+import { Label, PageHead, SectionHead } from '../components/Bits'
 
 export default function Wuwei() {
   return (
@@ -49,6 +49,39 @@ export default function Wuwei() {
               <p className="text-sm md:text-base leading-loose ink-2">{p.v}</p>
             </div>
           ))}
+        </div>
+
+        <div className="hairline-t mt-12 md:mt-16 pt-12 md:pt-16">
+          <Label className="block mb-3">{LAYERED_REVIEW.en}</Label>
+          <h3 className="font-serif-sc font-bold text-2xl md:text-3xl mb-4">{LAYERED_REVIEW.title}</h3>
+          <p className="max-w-5xl text-sm md:text-base leading-loose ink-2 mb-8">{LAYERED_REVIEW.note}</p>
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {LAYERED_REVIEW.emotionFields.map((field, i) => (
+              <div key={field} className="bg-paper p-4 md:p-5">
+                <span className="font-mono-num tnum text-[10px] ink-3 block mb-3">{String(i + 1).padStart(2, '0')}</span>
+                <span className="text-sm font-medium">{field}</span>
+              </div>
+            ))}
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-10">
+            {LAYERED_REVIEW.errorTypes.map((error) => (
+              <article key={error.name} className="bg-paper p-6 md:p-8">
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{error.name}</h4>
+                <p className="text-sm font-medium leading-relaxed water mb-5">{error.question}</p>
+                <p className="text-xs leading-relaxed ink-2">{error.action}</p>
+              </article>
+            ))}
+          </div>
+          <div className="grid md:grid-cols-3 gap-px bg-[rgb(var(--line))] border border-[rgb(var(--line))] mb-8">
+            {LAYERED_REVIEW.cadence.map((item) => (
+              <article key={item.name} className="bg-paper p-6 md:p-8">
+                <Label className="block mb-4">{item.focus}</Label>
+                <h4 className="font-serif-sc font-bold text-xl mb-3">{item.name}</h4>
+                <p className="text-sm leading-loose ink-2">{item.detail}</p>
+              </article>
+            ))}
+          </div>
+          <p className="max-w-4xl border-l-2 border-[rgb(var(--cinnabar))] pl-6 text-sm md:text-base leading-loose ink-2">{LAYERED_REVIEW.changeRule}</p>
         </div>
       </section>
 

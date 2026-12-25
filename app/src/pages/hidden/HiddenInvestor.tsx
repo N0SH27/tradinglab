@@ -31,7 +31,7 @@ export default function HiddenInvestor({ profile, profiles, onBack, onOpenInvest
       <button type="button" className="ah-note-back" onClick={onBack}>← 投资者框架目录</button>
       <header className="ah-investor-header">
         <div className="ah-investor-portrait">
-          <img src={profile.src} alt={profile.kind === '公开人物' ? `${profile.name}公开照片` : `${profile.name}论坛 ID 姓名字卡`} />
+          <img src={profile.src} alt={profile.kind === '公开人物' ? `${profile.name}公开照片` : `${profile.name}姓名字卡`} />
         </div>
         <div className="ah-investor-title">
           <span className="ah-kicker">PLAYBOOK / {profile.index} · {profile.english}</span>
