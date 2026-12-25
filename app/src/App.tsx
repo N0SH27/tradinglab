@@ -67,8 +67,9 @@ function route(path: string): React.ReactNode {
 
 export default function App() {
   const path = useHashRoute()
+  const routePath = path.split('?')[0] || '/'
   const hiddenEntry = hasHiddenEntry()
-  const isHiddenPath = path === HIDDEN_ROUTE || path.startsWith(`${HIDDEN_ROUTE}/`)
+  const isHiddenPath = routePath === HIDDEN_ROUTE || routePath.startsWith(`${HIDDEN_ROUTE}/`)
 
   useEffect(() => {
     if (!isHiddenPath) trackPageView(path)
@@ -79,16 +80,16 @@ export default function App() {
     if (!hiddenEntry) return null
     return (
       <ErrorBoundary>
-        <Suspense fallback={null}><HiddenPage path={path} /></Suspense>
+        <Suspense fallback={null}><HiddenPage path={routePath} /></Suspense>
       </ErrorBoundary>
     )
   }
 
   return (
     <>
-      <Layout path={path}>
-        <ErrorBoundary key={path}>
-          <Suspense fallback={null}>{route(path)}</Suspense>
+      <Layout path={routePath}>
+        <ErrorBoundary key={routePath}>
+          <Suspense fallback={null}>{route(routePath)}</Suspense>
         </ErrorBoundary>
       </Layout>
       <InkTransition />
