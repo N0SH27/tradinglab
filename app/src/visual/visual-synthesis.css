@@ -1,0 +1,111 @@
+/*
+ * 当前版本第四轮：统一署名、归档留白与已有内容路径。
+ * 不新增文字、元素、图像、色彩或卡片；首页、产业地图与手机端保持原样。
+ * 独立文件、独立撤回。
+ */
+
+@media (min-width: 768px) {
+  /* 作者署名：内容页页首与页尾使用同一套轻量字距，不改变既有标志。 */
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > header.fixed a[href="#/"] > span.label-sm {
+    display: inline;
+    margin-left: 0.125rem;
+    letter-spacing: 0.16em;
+  }
+
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > footer > div.hairline-t .flex.items-center.gap-3.mb-4 > span.font-mono-num {
+    letter-spacing: 0.12em;
+  }
+
+  /* 知识树：减少分组框线，以字级和留白组织长期归档。 */
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > footer > div:first-child {
+    padding-top: 5.5rem;
+    padding-bottom: 5.5rem;
+  }
+
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > footer > div:first-child > div.grid.grid-cols-2 {
+    column-gap: 2rem;
+    row-gap: 3rem;
+  }
+
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > footer > div:first-child > div.grid.grid-cols-2 > div > div.font-serif-sc:first-child {
+    margin-bottom: 1rem;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  html[data-reading-route]:not([data-reading-route="original"]) #page-root > footer > div:first-child ul.space-y-2 > li {
+    line-height: 1.75;
+  }
+
+  /* JOURNAL：日期仍退后；悬停或键盘聚焦时，题名轻轻指向对应命题。 */
+  html[data-reading-route="journal"] section.border-t.py-12.md\:py-16 a.ink-row > span:first-child {
+    letter-spacing: 0.05em;
+  }
+
+  html[data-reading-route="journal"] section.border-t.py-12.md\:py-16 a.ink-row > span:nth-child(2) {
+    transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  html[data-reading-route="journal"] section.border-t.py-12.md\:py-16 a.ink-row:is(:hover, :focus-visible) > span:nth-child(2) {
+    transform: translateX(0.25rem);
+  }
+
+  /* SYSTEM：延伸阅读仍是原来的两个文字入口，只在指向时显现文本下划线。 */
+  html[data-reading-route="system"] section.hairline-t.py-16.md\:py-24 > div.mt-12.text-center a {
+    text-decoration-line: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.45em;
+    transition: opacity 220ms ease, text-decoration-color 220ms ease;
+  }
+
+  html[data-reading-route="system"] section.hairline-t.py-16.md\:py-24 > div.mt-12.text-center a:is(:hover, :focus-visible) {
+    opacity: 1;
+    text-decoration-color: currentColor;
+  }
+
+  /* THESIS：地图关系与页尾路径由框中按钮收为连续的文字索引。 */
+  html[data-reading-route="thesis"] article > section.hairline-t.pt-12.md\:pt-16.pb-20.max-w-3xl > div.border {
+    border: 0;
+  }
+
+  html[data-reading-route="thesis"] article > section.hairline-t.pt-12.md\:pt-16.pb-20.max-w-3xl > div.border > a.ink-hv {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  html[data-reading-route="thesis"] article > section.hairline-t.pt-12.md\:pt-16.pb-20.max-w-3xl > div.border > a.ink-hv > span:first-child {
+    transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  html[data-reading-route="thesis"] article > section.hairline-t.pt-12.md\:pt-16.pb-20.max-w-3xl > div.border > a.ink-hv:is(:hover, :focus-visible) > span:first-child {
+    transform: translateX(0.25rem);
+  }
+
+  html[data-reading-route="thesis"] article > div.hairline-t.py-14.flex.flex-wrap.gap-4 > a.btn-line {
+    padding: 0 0 0.375rem;
+    border: 0;
+    background: transparent;
+    color: rgb(var(--ink));
+    text-underline-offset: 0.45em;
+  }
+
+  html[data-reading-route="thesis"] article > div.hairline-t.py-14.flex.flex-wrap.gap-4 > a.btn-line:is(:hover, :focus-visible) {
+    background: transparent;
+    color: rgb(var(--cinnabar));
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+}
+
+@media (min-width: 768px) and (prefers-reduced-motion: reduce) {
+  html[data-reading-route="journal"] section.border-t.py-12.md\:py-16 a.ink-row:is(:hover, :focus-visible) > span:nth-child(2),
+  html[data-reading-route="thesis"] article > section.hairline-t.pt-12.md\:pt-16.pb-20.max-w-3xl > div.border > a.ink-hv:is(:hover, :focus-visible) > span:first-child {
+    transition: none;
+    transform: none;
+  }
+
+  html[data-reading-route="system"] section.hairline-t.py-16.md\:py-24 > div.mt-12.text-center a {
+    transition: none;
+  }
+}

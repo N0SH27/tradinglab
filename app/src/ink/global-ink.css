@@ -1,0 +1,116 @@
+/* 全站淡墨轨迹与三态光标：梅枝常态、点击盛放、等待太极。 */
+/* 旧游标容器不再挂载；保留防御规则，防止旧缓存节点造成横向溢出。 */
+.ink-cursor-dot,
+.ink-cursor-ring,
+.ink-cursor-spark {
+  display: none !important;
+}
+
+/* 仅在素材就绪、精细指针且未要求减少动态时替换系统光标。 */
+html.global-ink-custom-cursor,
+html.global-ink-custom-cursor * {
+  cursor: none !important;
+}
+
+.global-ink-trail {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.global-plum-follower {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 60;
+  width: 46px;
+  height: 46px;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  transform-origin: 50% 50%;
+  transition: opacity 240ms ease-in-out;
+}
+
+.global-cursor-layer {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+  transform-origin: 50% 50%;
+  transition: opacity 180ms ease-in-out, transform 260ms cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.global-cursor-branch {
+  transform: scale(1);
+}
+
+.global-cursor-bloom {
+  inset: -5px auto auto -9px;
+  width: 64px;
+  height: 56px;
+  transform: scale(0.9);
+}
+
+.global-cursor-wait {
+  inset: 7px;
+  width: 32px;
+  height: 32px;
+  overflow: visible;
+}
+
+.global-plum-follower[data-global-cursor-state="branch"] .global-cursor-branch {
+  opacity: 0.86;
+}
+
+.global-plum-follower[data-global-cursor-state="bloom"] .global-cursor-branch {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.global-plum-follower[data-global-cursor-state="bloom"] .global-cursor-bloom {
+  opacity: 0.96;
+  transform: scale(1);
+}
+
+.global-plum-follower[data-global-cursor-state="wait"] .global-cursor-branch,
+.global-plum-follower[data-global-cursor-state="wait"] .global-cursor-bloom {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.global-plum-follower[data-global-cursor-state="wait"] .global-cursor-wait {
+  opacity: 0.94;
+  animation: global-taiji-turn 1.8s linear infinite;
+}
+
+.global-ink-trail[hidden],
+.global-plum-follower[hidden] {
+  display: none !important;
+}
+
+@keyframes global-taiji-turn {
+  to { transform: rotate(360deg); }
+}
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .global-ink-trail,
+  .global-plum-follower {
+    display: none !important;
+  }
+
+  .global-plum-follower,
+  .global-cursor-layer,
+  .global-cursor-wait {
+    transition: none;
+    animation: none;
+  }
+}

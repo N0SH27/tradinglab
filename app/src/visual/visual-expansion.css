@@ -1,0 +1,61 @@
+/*
+ * 视觉系统第三轮：把微调扩展到 JOURNAL 与 WUWEI。
+ * 仅使用原有文字、字体、墨色与留白；不新增元素、卡片、框线或装饰。
+ * 独立文件、独立撤回；手机端不应用这些规则。
+ */
+
+@media (min-width: 768px) {
+  /* JOURNAL · 修订行：数字更醒目，原因正文仍保持安静。 */
+  html[data-reading-route="journal"] section.border-t.py-12.md\:py-16 a.ink-row {
+    padding-top: 2.25rem;
+    padding-bottom: 2.25rem;
+  }
+
+  html[data-reading-route="journal"] section.border-t.py-12.md\:py-16 a.ink-row > span:nth-child(3) {
+    font-size: clamp(1.5rem, 2.2vw, 2rem);
+    line-height: 1.25;
+    white-space: nowrap;
+  }
+
+  html[data-reading-route="journal"] section.border-t.py-12.md\:py-16 a.ink-row > span:last-child {
+    text-wrap: pretty;
+  }
+
+  /* JOURNAL · 结尾：让“修正记录”成为一次真正的收束。 */
+  html[data-reading-route="journal"] div.py-16.md\:py-24.flex.flex-col.items-center.text-center > p.font-serif-sc {
+    max-width: 22em;
+    font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  /* WUWEI · 章节题名：桌面端随屏宽舒展，不改动既有双语结构。 */
+  html[data-reading-route="wuwei"] section > div.hairline-t.pt-5.mb-12.md\:mb-16 h2.font-serif-sc {
+    font-size: clamp(1.875rem, 2.5vw, 2.25rem);
+    line-height: 1.35;
+    letter-spacing: 0.015em;
+    text-wrap: balance;
+  }
+
+  /* WUWEI · 核心心法：只放大第三条既有判断，其余五条真相保持原样。 */
+  html[data-reading-route="wuwei"] section.hairline-t.pt-14.md\:pt-20 .max-w-4xl.space-y-0 > div:nth-child(3) {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  html[data-reading-route="wuwei"] section.hairline-t.pt-14.md\:pt-20 .max-w-4xl.space-y-0 > div:nth-child(3) > p {
+    font-size: clamp(1.5rem, 2.3vw, 2rem);
+    line-height: 1.65;
+    text-wrap: balance;
+  }
+
+  /* WUWEI · 页尾：最后一段由普通正文收为较窄、较慢的阅读段落。 */
+  html[data-reading-route="wuwei"] section.hairline-t.py-20.md\:py-28 > div.max-w-4xl > div.space-y-8 > p:last-child {
+    max-width: 44rem;
+    margin-top: 3rem;
+    font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+    font-size: 1.25rem;
+    line-height: 1.9;
+    text-wrap: pretty;
+  }
+}
